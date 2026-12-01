@@ -1,59 +1,59 @@
 {
  "general": {
-  "updatedAt": "2026-12-01T12:52:57+00:00",
-  "resume": "L'actualité est marquée par des tensions géopolitiques persistantes, notamment des frappes russes meurtrières sur Kiev et la fermeture de la frontière estonienne avec la Russie. En France, la mobilisation sociale se poursuit avec des grèves dans la fonction publique, tandis que sur le plan politique, Robert Ménard a été condamné. Le secteur technologique subit une cyberattaque touchant Shadow et des annonces d'OpenAI concernant le contrôle des futures superintelligences.",
+  "updatedAt": "2026-12-01T16:59:05+00:00",
+  "resume": "L'actualité est marquée par des tensions politiques en France et à l'étranger, ainsi que par des avancées et des polémiques dans le secteur technologique. Sur le plan international, des drames migratoires et des conflits persistent, tandis que l'Europe cherche à renforcer son unité. En France, les négociations commerciales et la préparation de l'élection présidentielle de 2027 occupent le devant de la scène.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Guerre en Ukraine : au moins cinq morts à Kiev après une attaque russe en pleine journée",
-    "resume": "Une attaque russe de grande ampleur a visé Kiev en pleine journée, causant la mort d'au moins cinq personnes et faisant de nombreux blessés.",
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/veuillez-rester-en-securite-volodymyr-zelensky-previent-d-une-possible-attaque-russe-de-missiles-sur-kiev-et-d-autres-villes-d-ukraine_8308200.html#xtor=RSS-3-[lestitres]",
+    "titre": "Plus de 100 morts dans le naufrage d'un bateau de migrants au large de la Mauritanie",
+    "resume": "Un bateau transportant des migrants a fait naufrage au large de la Mauritanie, entraînant la mort de plus de 100 personnes.",
+    "source": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-plus-de-100-morts-dans-le-naufrage-d-un-bateau-de-migrants-au-large-de-la-mauritanie",
     "date": "1 déc.",
     "impact": "flat",
     "categorie": "Monde"
    },
    {
-    "titre": "Shadow, le PC dans le cloud, est à l’arrêt depuis deux jours après une cyberattaque",
-    "resume": "Le service de PC dans le cloud Shadow est paralysé depuis deux jours suite à une cyberattaque ciblant ses serveurs équipés de cartes graphiques.",
-    "source": "Frandroid",
-    "url": "https://www.frandroid.com/produits-android/console/cloud-gaming/3348431_shadow-le-pc-dans-le-cloud-est-a-larret-depuis-deux-jours-apres-une-cyberattaque",
-    "date": "1 déc.",
-    "impact": "flat",
-    "categorie": "Tech"
-   },
-   {
-    "titre": "EN DIRECT, mobilisation du 1ᵉʳ décembre | « Les cortèges s’essoufflent. Il y a de la lassitude mais aussi de la peur » : suivez les manifestations avec nos envoyés spéciaux",
-    "resume": "Une nouvelle journée de mobilisation syndicale a eu lieu en France pour demander la revalorisation des salaires dans la fonction publique.",
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-a-paris-lyon-marseille-toulouse-et-lille-suivez-les-manifestations-avec-nos-envoyes-speciaux_6816914_3224.html",
-    "date": "1 déc.",
-    "impact": "flat",
-    "categorie": "France"
-   },
-   {
-    "titre": "Refus de marier une personne sous OQTF: Robert Ménard condamné à 10.000 euros d'amende et un an d'inéligibilité",
-    "resume": "Le maire de Béziers, Robert Ménard, a été condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de marier une personne sous OQTF.",
+    "titre": "Début des négociations commerciales: une hausse estimée à 4%, voici les produits qui seront les plus impactés",
+    "resume": "Les négociations commerciales entre industriels et distributeurs ont débuté, avec une hausse moyenne des prix alimentaires estimée à 4% pour 2027.",
     "source": "BFMTV",
-    "url": "https://www.bfmtv.com/police-justice/proces/refus-de-marier-une-personne-sous-oqtf-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite_AN-202612010515.html",
+    "url": "https://rmc.bfmtv.com/conso/alimentation/debut-des-negociations-commerciales-une-hausse-estimee-a-4-voici-les-produits-qui-seront-les-plus-impactes_AV-202612010700.html",
     "date": "1 déc.",
     "impact": "flat",
-    "categorie": "France"
+    "categorie": "Économie"
    },
    {
-    "titre": "OpenAI préférerait « ne jamais créer de superintelligence » plutôt que de perdre le contrôle, et veut brider ses IA avec un « QI »",
-    "resume": "OpenAI propose d'établir des règles communes pour brider l'intelligence artificielle, préférant ne pas créer de superintelligence plutôt que d'en perdre le contrôle.",
-    "source": "Numerama",
-    "url": "https://www.numerama.com/tech/2388633-openai-prefererait-ne-jamais-creer-de-superintelligence-plutot-que-de-perdre-le-controle-et-veut-brider-ses-ia-avec-un-qi.html",
+    "titre": "Auditionné par le Congrès américain, le patron de Nvidia assure ne pas avoir transmis d'informations sensibles à sa maîtresse chinoise",
+    "resume": "Le patron de Nvidia a été auditionné par le Congrès américain concernant des soupçons de transmission d'informations sensibles à sa maîtresse chinoise.",
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/internet/nvidia/auditionne-par-le-congres-americain-le-patron-de-nvidia-assure-ne-pas-avoir-transmis-d-informations-sensibles-a-sa-maitresse-chinoise_8309712.html#xtor=RSS-3-[lestitres]",
     "date": "1 déc.",
     "impact": "flat",
     "categorie": "Tech"
    },
    {
-    "titre": "Estonie : la frontière avec la Russie fermée sur fond de tension",
-    "resume": "L'Estonie a fermé ses postes-frontières avec la Russie pour au moins six mois, dénonçant une tentative de sabotage attribuée à Moscou.",
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-estonie-la-fronti%C3%A8re-avec-la-russie-ferm%C3%A9e-sur-fond-de-tension",
+    "titre": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner organisé entre les candidats du centre et de la droite à la présidentielle",
+    "resume": "Les principaux candidats de la droite et du centre pour la présidentielle française ne sont pas parvenus à un accord sur un système de départage.",
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-[lestitres]",
+    "date": "1 déc.",
+    "impact": "flat",
+    "categorie": "France"
+   },
+   {
+    "titre": "Nouvelle frappe russe massive en Ukraine, les ponts et les transports dans le viseur",
+    "resume": "La Russie a mené une nouvelle frappe massive en Ukraine, ciblant notamment les transports et provoquant des explosions à Kiev.",
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/europe/20261201-nouvelle-frappe-russe-massive-en-ukraine-les-ponts-et-les-transports-dans-le-viseur",
+    "date": "1 déc.",
+    "impact": "flat",
+    "categorie": "Monde"
+   },
+   {
+    "titre": "Une nouvelle frontière bientôt effacée en Europe: Chypre remplit désormais toutes les conditions pour rejoindre l'espace Schengen",
+    "resume": "Chypre remplit désormais les conditions pour rejoindre l'espace Schengen, ce qui permettrait de voyager sans passeport vers ce pays.",
+    "source": "BFMTV",
+    "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/une-nouvelle-frontiere-bientot-effacee-en-europe-chypre-remplit-desormais-toutes-les-conditions-pour-rejoindre-l-espace-schengen_AV-202612010643.html",
     "date": "1 déc.",
     "impact": "flat",
     "categorie": "Monde"
@@ -63,8 +63,8 @@
   "modele": "gemini-3.1-flash-live-preview"
  },
  "crypto": {
-  "updatedAt": "2026-12-01T12:52:57+00:00",
-  "resume": "Le Bitcoin tente de rebondir au-dessus des 60 000 dollars après avoir enregistré son pire mois de novembre depuis 2018, marqué par des sorties records pour les ETF américains. L'actualité est également dominée par l'effondrement du jeton lié à Donald Trump et des débats sur la résistance de la cryptographie face à l'intelligence artificielle. Malgré la baisse des cours, les grandes adresses accumulent massivement du Bitcoin.",
+  "updatedAt": "2026-12-01T16:59:05+00:00",
+  "resume": "Après avoir enregistré sa pire performance mensuelle depuis 2022 en novembre, le Bitcoin rebondit autour des 60 000 dollars, soutenu par l'accumulation des grandes adresses. Le marché reste toutefois volatil, marqué par des sorties persistantes des ETF Bitcoin et des problèmes techniques récurrents sur la plateforme Binance. En parallèle, l'industrie explore des solutions face aux futures menaces de l'informatique quantique sur la sécurité cryptographique.",
   "chiffres": [
    {
     "label": "Bitcoin (BTC)",
@@ -93,50 +93,50 @@
   ],
   "items": [
    {
-    "titre": "Les ETF Bitcoin signent leur pire mois jamais enregistré avec 6,2 milliards de dollars de sorties",
-    "resume": "Les ETF Bitcoin au comptant aux États-Unis ont connu leur pire mois historique en novembre, avec 6,2 milliards de dollars de sorties de capitaux.",
-    "source": "TradingView",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56X2p6b01QY0U4RmM2b0lBMUF3OEYzaXhUb282STVxbXFvRWU2RXFuNGlaNnVaTTRWWFhmUVRSRlZoWFE1WkFWSXJHVWdmMk5ENkhjTjZra0dCSGhmbUNnR0c1V0tNZkozVG1KM243MA?oc=5",
-    "date": "1 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Le cours du Bitcoin rebondit à 61 000 $ après sa pire perte mensuelle depuis juin 2022",
-    "resume": "Le cours du Bitcoin a rebondi pour repasser la barre des 61 000 dollars suite à sa plus forte baisse mensuelle depuis juin 2022.",
-    "source": "TradingView",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FMHVKM2RsdnRmV2M2Z1hwWlFwZGxFdGphVXdzTW5BQmRmSUM4a2dDc2Jfa09ILXBoWlU2c3NVX3JQQUx6NnRxWVpfQWxqa25sTllKZjVyeUdJdzJvWTc1N29oM3hMSHlSMnB4c3dqYw?oc=5",
-    "date": "1 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "La cryptomonnaie de Donald Trump s'effondre de 97 % et les investisseurs perdent 1,8 milliard de dollars",
-    "resume": "La cryptomonnaie associée à Donald Trump a perdu 97 % de sa valeur, entraînant des pertes importantes pour les investisseurs.",
-    "source": "ABC Bourse",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObmMzRUJ0RXZiaXhXeEtRWnhSczNLZG82MmFUbnVLMkZWRGpPZ2lZR3Fkb1JwMHhTS2ZjakF5cVgzbTd6Y1I0c3ZYSGxKcUVRYzBwR1Z2Z0ExeERKR1VZMUVwWFo2TEM5TXhXNmh0YllkUEFpQXVMdHNqd01ObjNUZjBrM1BraGhUbVB3Mmx6aERXeWI5VXJidnpEWm04Mi1YbnN5SW5faU5nbmZqVjlCSVAyNjR6OTVyVTFN?oc=5",
-    "date": "1 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Bitcoin : Malgré la chute, les baleines accumulent 7,3 milliards $",
-    "resume": "Les investisseurs détenant de grandes quantités de Bitcoin ont accumulé l'équivalent de 7,3 milliards de dollars entre septembre et novembre malgré la chute des prix.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/bitcoin-malgre-la-chute-les-baleines-accumulent-73-milliards/",
-    "date": "1 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "Bitcoin : Le premier ETF conforme à la charia entre en Bourse",
-    "resume": "La Malaisie s'apprête à lancer le premier ETF Bitcoin au comptant conforme à la charia, ouvrant le marché à de nouveaux investisseurs.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/bitcoin-le-premier-etf-conforme-a-la-charia-entre-en-bourse/",
-    "date": "1 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "Voici ce que l’annonce d’Anthropic signifie pour Bitcoin",
-    "resume": "Une annonce d'Anthropic concernant l'intelligence artificielle a suscité des craintes théoriques sur la sécurité cryptographique du Bitcoin, bien que jugées sans danger réel immédiat.",
+    "titre": "Bitcoin signe son pire mois de novembre depuis 2018, et pourtant les whales accumulent",
+    "resume": "Le Bitcoin a clôturé novembre avec une baisse significative, sa pire performance pour ce mois depuis 2018, mais les investisseurs importants profitent de cette chute pour accumuler.",
     "source": "Cryptoast",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Uclg5Q2xHQXVxV0FiTW5BeFoxWVNISnZZeXlUSW5lRWduM28tUlVNX3htOUlDTTVJM3Q5M0JWbEpBYjQwVm1TYzBiM1lTNnd3eFFoRGRZSlhheFlSUlNkRmNqQjRRb1RwWjFVXzBJQV9tS2lETVJSSA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkp6S2pWeXlFUkI2cU43YlZuSkw3TjNlaVVhRllzOGlEUy1leXlNOUZheklVUUg0cXdPNEZ3TlZzYmtWRXhJQzAxSldJbXctNlFha2dUNXZqbWRLQWt0UFpNMjZBR1pOVEc1aFZpQ2g5MFdwNGpYUUNTSEZ3RENRd3o2dVNxZHFlaFpENEdUeWRoWnR6dXFadHVqZmJGZzdzUlpKLVRWVUVUajA?oc=5",
+    "date": "1 déc.",
+    "impact": "flat"
+   },
+   {
+    "titre": "Bitcoin : 5,8 Md$ de sorties d'ETF pèsent sur la reprise 📉",
+    "resume": "Les fonds indiciels (ETF) Bitcoin cotés aux États-Unis subissent une pression vendeuse continue, avec des sorties de capitaux massives s'élevant à plusieurs milliards de dollars.",
+    "source": "XTB.com",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tNmlVbDBBdnlUY3dGR2I1V1JCVE0yTjJpa2drMGp2UzhGT0IxZ01Nekh5OFNnWHVLSEpob1VENWZvdXJzTEZEMnZEcHB4X0FKalBreGVTd2p5c0IwODUwU25VZDR4QUJJai1ueEtfeXRlN09VYXdNU0Z3?oc=5",
+    "date": "1 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Les retraits sur Binance à nouveau en baisse, les utilisateurs n’ont pas accès à leurs fonds",
+    "resume": "La plateforme d'échange Binance a de nouveau suspendu temporairement les retraits en raison d'un problème technique, bloquant l'accès aux fonds des utilisateurs.",
+    "source": "BeInCrypto FR",
+    "url": "https://fr.beincrypto.com/binance-retraits-encore-panne-probleme-technique/",
+    "date": "1 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Ethereum : Justin Drake défend les signatures à base de hachage",
+    "resume": "Des recherches menées par Anthropic sur des algorithmes quantiques poussent les développeurs d'Ethereum à accélérer les travaux sur la sécurité post-quantique.",
+    "source": "Cointribune",
+    "url": "https://www.cointribune.com/ethereum-justin-drake-defend-les-signatures-a-base-de-hachage/",
+    "date": "1 déc.",
+    "impact": "flat"
+   },
+   {
+    "titre": "Les actions d’American Bitcoin bondissent après un accord de 460 millions de dollars avec Hut 8 sur des sites de minage",
+    "resume": "L'action de la société American Bitcoin a fortement progressé suite à la signature d'un accord de 460 millions de dollars concernant des sites de minage avec Hut 8.",
+    "source": "Zonebourse Suisse",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQUJFUlk2ZHhlb0JTSWl3VVliMklpZE91ekNmYjBWYTdmNFdOVHNuRTFmTVpmazZ2ZE5MLUYtYkRVWFFTRVBBX09XdnZ6VGJxbzc3djRSV0F2NlBXMG5EandWSTE3TFNsWGNRelQxYm41bEo3RHhRVXhMWlNZQkc0WnJZLWdDVU9zblNhcXVQeFdjUFNoanBFZHRNOTFFRDhCX2d4OUhnUzdOQWM0bTRfSkJwSUlXQTBib05xdGdVUllCX0JyZkNEV194d3RKNV92dnF3VE9Pb0U1ckN3dGdncWZGX3c4R21kZVhLeGRMYXY?oc=5",
+    "date": "1 déc.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "Binance sanctionné de 75 000 euros d’amende par les autorités françaises",
+    "resume": "Les autorités françaises ont infligé une amende de 75 000 euros à Binance France pour avoir sponsorisé un événement sans l'enregistrement réglementaire nécessaire.",
+    "source": "Cryptoast",
+    "url": "https://cryptoast.fr/binance-france-sanction-75000-euros-dgccrf-parrainage/",
     "date": "1 déc.",
     "impact": "flat"
    }
@@ -145,46 +145,37 @@
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Cours XRP : Ripple libère 1 milliard de XRP du séquestre",
-    "resume": "Ripple a libéré 1 milliard de jetons XRP de son séquestre.",
-    "source": "CryptoTicker.io",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX0Yyd2ZlQTJWX3gxSDlJb1pxams4eFBWYm9FdXRnbG0tZUgzMGtCcF9rbFNSdFl3aGdlWHNmRzByMkR5WS14aF9WcEZ0ZFN2R2N2SGZFSU51eVRMMmg0N1NCRnEtYXVsV2ozTlJ0Z1p5SFdHdml6TVNiMjJVMWVUaGVR?oc=5",
-    "date": "1 déc.",
-    "pourquoi": "Cette augmentation de l'offre en circulation pourrait influencer le prix du XRP à court terme.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Les validateurs de Cosmos Hub ont arrêté la blockchain pour corriger une faille de sécurité",
-    "resume": "La blockchain Cosmos Hub a été arrêtée par ses validateurs pour corriger une faille de sécurité.",
-    "source": "Cryptoast",
-    "url": "https://cryptoast.fr/les-validateurs-de-cosmos-hub-ont-arrete-la-blockchain-pour-corriger-une-faille-de-securite/",
-    "date": "1 déc.",
-    "pourquoi": "Les transferts d'ATOM sont suspendus, un événement à surveiller pour la stabilité du réseau et la confiance des investisseurs.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Binance : Le fonds SAFU passe de 15000 BTC à zéro en neuf mois",
-    "resume": "Binance a remplacé la totalité des Bitcoins de son fonds d'urgence SAFU par de l'USDC.",
+    "titre": "Bitcoin : Le premier ETF conforme à la charia entre en Bourse",
+    "resume": "La Malaisie s'apprête à lancer le premier ETF Bitcoin au comptant conforme à la charia.",
     "source": "Cointribune",
-    "url": "https://www.cointribune.com/binance-le-fonds-safu-passe-de-15000-btc-a-zero-en-neuf-mois/",
+    "url": "https://www.cointribune.com/bitcoin-le-premier-etf-conforme-a-la-charia-entre-en-bourse/",
     "date": "1 déc.",
-    "pourquoi": "Cela modifie la composition des réserves de garantie de la plateforme, privilégiant un stablecoin au détriment de la volatilité du Bitcoin.",
-    "impact": "flat"
+    "pourquoi": "Cela pourrait ouvrir le marché à une nouvelle base d'investisseurs respectant les principes de la finance islamique, augmentant potentiellement la demande globale pour le Bitcoin.",
+    "impact": "hausse"
    },
    {
-    "titre": "Strategy : Exclue des indices MSCI, la société achète encore 1 195 BTC",
-    "resume": "La société Strategy a acheté 1 195 Bitcoins supplémentaires malgré son exclusion des indices MSCI.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/strategy-exclue-des-indices-msci-la-societe-achete-encore-1-195-btc/",
+    "titre": "L’action MicroStrategy progresse de 10 % malgré la sortie de l’indice MSCI",
+    "resume": "L'action MicroStrategy a progressé de près de 10 % malgré son retrait de l'indice MSCI.",
+    "source": "BeInCrypto FR",
+    "url": "https://fr.beincrypto.com/microstrategy-action-msci-sortie-gain/",
     "date": "1 déc.",
-    "pourquoi": "Cet achat montre la conviction continue de certains acteurs institutionnels malgré un contexte de marché difficile.",
+    "pourquoi": "Cela montre une décorrélation possible avec les indices boursiers classiques et souligne que la valeur de l'action reste fortement liée à ses avoirs en Bitcoin.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "La plus grande banque de Russie déploie des portefeuilles prenant en charge le BTC, l’ETH et l’USDT",
+    "resume": "La plus grande banque de Russie intègre désormais le Bitcoin, l'Ethereum et l'USDT dans ses portefeuilles.",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xRTI3OEc0TS1JazI4c21yUkxLLWxkUVNZSHdwSmZTNTBFYnNnNF9TdEhQM2NCbmkwVVR4QlJTV05FV3NOcEI4cDc4bnJ0N3F4NlhVOVpBdDhWeHhVUzNVWXZPYUNQMzBGOUZZNzNkcw?oc=5",
+    "date": "1 déc.",
+    "pourquoi": "Cette adoption par une institution financière majeure, malgré le contexte géopolitique, signale une intégration croissante des cryptomonnaies dans les systèmes bancaires traditionnels.",
     "impact": "hausse"
    }
   ]
  },
  "actions": {
-  "updatedAt": "2026-12-01T12:52:57+00:00",
-  "resume": "Les Bourses mondiales débutent le mois de décembre en hausse, soutenues par un ralentissement de l'inflation en zone euro plus marqué que prévu. À Paris, le CAC 40 se rapproche des 8 200 points, tandis que Wall Street est attendue dans le vert avant l'audition du patron de Nvidia au Congrès. Malgré le reflux des prix en Europe, la possibilité de nouvelles hausses de taux par la BCE reste un sujet de préoccupation pour les investisseurs.",
+  "updatedAt": "2026-12-01T16:59:05+00:00",
+  "resume": "Wall Street entame le mois de décembre en hausse, soutenue par le secteur de l'intelligence artificielle et dans l'attente de l'audition du patron de Nvidia au Congrès. Les investisseurs surveillent également les données sur l'emploi américain attendues mercredi et l'évolution de l'inflation en zone euro. Plusieurs actions individuelles connaissent des mouvements marqués suite à des annonces d'entreprises ou des variations de cours significatives.",
   "chiffres": [
    {
     "label": "Nvidia (NVDA)",
@@ -213,177 +204,177 @@
   ],
   "items": [
    {
-    "titre": "CAC 40 : Porté par le reflux de l'inflation en zone euro, le CAC 40 entame décembre en hausse",
-    "resume": "Le CAC 40 commence décembre sur une note positive, porté par la baisse de l'inflation en zone euro.",
-    "source": "BFM Bourse",
-    "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-porte-par-le-reflux-de-l-inflation-en-zone-euro-le-cac-40-entame-decembre-en-hausse-1174717.html",
+    "titre": "Wall Street démarre le mois de décembre sur une note optimiste, alors que les valeurs liées à l'IA poursuivent",
+    "resume": "La Bourse de New York commence décembre sur une note positive, tirée par la dynamique continue des actions liées à l'intelligence artificielle.",
+    "source": "Boursorama",
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQdHpEU2hILXlOWGZGWlV0cTB1MEhPYjE1QlJPNGJiRjJ2SjJzM2VTSXk4MllkM1JacF9JdWU1ZzNvazRfM25VR2FpMzUySjdzRGZXRzFLUFgxc0xhVFdpS1EyZ0U2anhIdGRxUnpOcFhORFo0clFkdm9NdklQYlc4ZUdkUklQQ084Rmd5ZGhQdHljdi1obDZncjNFVWZCa3hrS0NGdzhaTVR1LUtrejBPM2JONFBydEl6eTdVNDl0QmItVzAxTGVKSFdQTk5kcXBJcWhfaVVja1F2T1BzZlNNS2JCMXFVa2RlRDFJNVI4UU5VTTN4aEFualhNcEExRHd5TUUzQTFsQnZMTnJsaVVza18yVDVxb3paUV9RNnVibEN4cXAzTTJocUJwdzNjZ9IBrgJBVV95cUxQdHpEU2hILXlOWGZGWlV0cTB1MEhPYjE1QlJPNGJiRjJ2SjJzM2VTSXk4MllkM1JacF9JdWU1ZzNvazRfM25VR2FpMzUySjdzRGZXRzFLUFgxc0xhVFdpS1EyZ0U2anhIdGRxUnpOcFhORFo0clFkdm9NdklQYlc4ZUdkUklQQ084Rmd5ZGhQdHljdi1obDZncjNFVWZCa3hrS0NGdzhaTVR1LUtrejBPM2JONFBydEl6eTdVNDl0QmItVzAxTGVKSFdQTk5kcXBJcWhfaVVja1F2T1BzZlNNS2JCMXFVa2RlRDFJNVI4UU5VTTN4aEFualhNcEExRHd5TUUzQTFsQnZMTnJsaVVza18yVDVxb3paUV9RNnVibEN4cXAzTTJocUJwdzNjZw?oc=5",
     "date": "1 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "L’inflation dans la zone euro ralentit plus que prévu, la hausse des taux de la BCE reste d’actualité",
-    "resume": "L'inflation en zone euro a ralenti plus que prévu, mais la BCE pourrait tout de même augmenter ses taux.",
-    "source": "Morningstar",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdGRlRmtVeTM2S1Z6UzZNVmdLYmxsdFlsSHpBTDJlS2stNGVxZllRa0pQSjFhSjBnT0JrZm84OGRxdUlTY25JbXBGbkhwU3ZQWDl1eUIyamJmblhQdXBaeGV3VC1rTmE1am5GODFqbzBQSGJPOV85VXIwVnlBVlA1Wmg1OXhwQUtNMkpTZmJYLWtkb19SSHM0cTNnd0w4UG1uak5HcDJ5eXpIdEZIbG5LaXUxSUdSWURFSDRpRXREM3AxLTd1c3liZlA1d2IwVFdwdmlncUZR?oc=5",
+    "titre": "Le patron de Nvidia, Jensen Huang, au Congrès pour une audition très attendue sur les liens avec la Chine",
+    "resume": "L'audition de Jensen Huang, PDG de Nvidia, devant le Congrès américain concernant les liens avec la Chine est très attendue par les marchés.",
+    "source": "Les Echos",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWTNLcmFUcGVLTG5FOFVHSmZCZzhWcV9oT2RneFdxREZITjNrLW83ODN5ZG53bm90M2J3SXdpTWQzZlYzTTg1ZTBCbWtxVUc3ZjgtOTlpUVI4NW9MYkZGemFaTmdWX0k2R0RUbTlJZ2NadGtZbWxTOXZDYmJ5UVFieU1OTFRTZGxxVENsU2ZXd1ZYZVA4Y2JaYXVENXIzVFEyVHZpR2xmQS1USGprUmlVVk00RnJ0LWVlZ2NkT2pXRHhxd3lRUlR3cVY2a1lxTkg0ZWk4NzczOHFLZHZjc2YyY0NvRmo3MXFwU3VvWk1QRHJKWUVUck9kaEFab0VnWlEwNklBcQ?oc=5",
     "date": "1 déc.",
     "impact": "flat"
    },
    {
-    "titre": "USA: Wall Street attendue dans le vert avant l'audition de Jensen Huang au Congrès",
-    "resume": "Wall Street est anticipée en hausse avant l'audition de Jensen Huang, le PDG de Nvidia, devant le Congrès américain.",
-    "source": "ABC Bourse",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV2hLZTlSWW9MbkVfYmNDbVpoQmFlQ3psUjRQaTc2dzBXZ1JHbGtVSmc4TXgyNTBQQ1VEQVlmY3Y4VlNXZzBySVotZGM4T0J1RmxWY1I5Z0U4T093eDRpNlpQam95eWhWT3paVEJoTmxXQjZvNkNSQ0QwM1J1VTJpYTFzYTMtWjF4aXlMeUpnUEZydGRXOE9kSTJldTRlMl9GcHZRejIxSDNRRlR5UENFcUhYMDdDamtmUmcyWg?oc=5",
-    "date": "1 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "Les actions Amazon chutent après une émission obligataire de 13 milliards $",
-    "resume": "Le cours de l'action Amazon recule suite à l'annonce d'une émission obligataire de 13 milliards de dollars.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/stock-market-news/les-actions-amazon-chutent-apres-une-emission-obligataire-de-13-milliards--3717560",
-    "date": "1 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "FORVIA (ex FAURECIA) : Une opération qui «apaise les craintes des investisseurs»… L'équipementier Forvia finalise la cession de sa division d'intérieurs automobiles, se désendette massivement et grimpe en Bourse",
-    "resume": "L'équipementier Forvia voit son action grimper après la finalisation de la vente de sa division d'intérieurs, réduisant ainsi sa dette.",
-    "source": "BFM Bourse",
-    "url": "https://www.tradingsat.com/forvia-ex-faurecia-FR0000121147/actualites/forvia-ex-faurecia-une-operation-qui-apaise-les-craintes-des-investisseurs-l-equipementier-forvia-finalise-la-cession-de-sa-division-d-interieurs-automobiles-se-desendette-massivement-et-grimpe-en-bourse-1174716.html",
-    "date": "1 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "L’action Copart chute de 7,5 % après des résultats inférieurs aux attentes",
-    "resume": "L'action Copart enregistre une baisse significative de 7,5 % après la publication de résultats inférieurs aux attentes.",
+    "titre": "L’action Amazon chute après une offre d’obligations convertibles de 13 milliards $",
+    "resume": "Le titre Amazon recule après l'annonce d'une offre d'obligations convertibles pour un montant de 13 milliards de dollars.",
     "source": "Investing.com France",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ3M5amRkd3hLVjlNckYyeUVpTTdKN3dyUlQzTEtXY05kSjA2enBWVl8tRm1pVGQzV3VpNDJxaHRuN09TODlUMHV5WlNhUmxnTWVPSlhzc3hBOWFpN1Z6VUpIUGQ2T3VIZmxsVG1EYkRPeGc3dUc3b2VycUdzd1BZY1J3VENtekJiN29PMkQ4dWRpaFJvblBzRl83OTd4aFMwQVZSMEZaVm5kcTU0bThKNXJianZKSTBBVDJlc0xwY2g?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQelA2NTN3aFVTWVhaYWpNQW9YaUtyTTJaWU9MOXhXM1BYd2c0VVRyeE1ua09ENHJjRFkxdXE3MFpkbDVOOGlMUHg1cHcwUlhyWEVxSk1uMGVhUHBmTEVRUFhRTk95M3dLRTY4MTNqYmhHX1NvcmlQa0hraHJVZXJzRzJMa1lIUldLekVzS1U2b0MyTm9uczlEQ2FFMmo1SHAzeDhjNF9fM1htb2dic0R3alg3OVpobjZyU2hpYXEtSnFZeWEtYWtGamtIRjMzQlphYzhRRkNGNA?oc=5",
     "date": "1 déc.",
     "impact": "baisse"
+   },
+   {
+    "titre": "Zone euro : l’inflation devrait culminer à 4,3 % en janvier - Société Générale",
+    "resume": "Selon la Société Générale, l'inflation en zone euro pourrait atteindre un pic de 4,3 % en janvier prochain.",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTElOZ0k2T0EtYmNjM1IyejhldlpYOXhhbGhBNVN3UVZ2WDBmT0pZQjdvdFlEc2ozZ2tMTGlxTExxcDhYOUpNWm8wMi0yWUFtaWt2bTRfLW51blBGQkFXRjJDSFhVaEtLd3dzcGUydURrVHVRWEs5TlRROTlaMXVkLUZ1a0RvR0VrYkNLZzQ2YnFDU1lIZndKMVZUcXlDQkVvQ1hzTkF4aEM5SjRFb1F3WnpLZWVhZGhiMUF3dE1hTDYxTUJPM3c?oc=5",
+    "date": "1 déc.",
+    "impact": "flat"
+   },
+   {
+    "titre": "Micron à la conférence tech UBS : la demande IA booste la visibilité",
+    "resume": "Micron bénéficie d'une meilleure visibilité sur son activité grâce à la demande accrue générée par l'intelligence artificielle.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/transcripts/micron-a-la-conference-tech-ubs--la-demande-ia-booste-la-visibilite-93CH-3718266",
+    "date": "1 déc.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "Un avant-goût de l'emploi américain ce mercredi en Bourse",
+    "resume": "Les marchés boursiers anticipent la publication de données sur l'emploi américain ce mercredi.",
+    "source": "Les Echos",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbVRyekZSNzZYczUyWklJYzkyLXh6d1pBbjdSZVJoYmxKNWVMWDU4dzNlUDdCX1YxYU1XZHJNZHlHZzZpdFpLcU5zS0xiN0N5U2tGTlBjVWFvSGRuZW93VkJYUEdnWkZCNlNCQ2pQY3NlV3Q3dVlVOGtpWFdySHRONEs3YXFkRTFzcHJxNDBiLXJBRXFieUh5N3FVZGw4WC1RbXNQS3dicEp3MmlsSzBKME9IMl84UUxWYzBRSmdsS2RtWkRIRGc?oc=5",
+    "date": "1 déc.",
+    "impact": "flat"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Guggenheim relève l’objectif de cours de Spotify à 700$ pour 2027",
-    "resume": "Guggenheim relève drastiquement son objectif de cours pour Spotify à 700$ d'ici 2027.",
+    "titre": "L’action Nasdaq Inc atteint un record historique à 111,46 $",
+    "resume": "L'action Nasdaq Inc a atteint un niveau record historique à 111,46 $.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/analyst-ratings/guggenheim-releve-lobjectif-de-cours-de-spotify-a-700-pour-2027-93CH-3717572",
+    "url": "https://fr.investing.com/news/company-news/laction-nasdaq-inc-atteint-un-record-historique-a-11146--93CH-3718299",
     "date": "1 déc.",
-    "pourquoi": "Cela indique une forte confiance dans le potentiel de croissance à long terme du secteur du streaming audio.",
+    "pourquoi": "Cela signale une forte performance de l'opérateur boursier lui-même, à distinguer de la tendance générale des actions technologiques qu'il héberge.",
     "impact": "hausse"
    },
    {
-    "titre": "Le cours de Bloom Energy maintenu à 292$ par JPMorgan suite à un accord avec SpaceX",
-    "resume": "JPMorgan maintient son objectif de cours sur Bloom Energy après un accord avec SpaceX.",
+    "titre": "S&P dégrade Weibo à ’BBB-’ en raison des pressions sur l’engagement et la publicité",
+    "resume": "S&P a abaissé la note de Weibo à 'BBB-' en raison de difficultés sur l'engagement et la publicité.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/analyst-ratings/le-cours-de-bloom-energy-maintenu-a-292-par-jpmorgan-suite-a-un-accord-avec-spacex-93CH-3717303",
+    "url": "https://fr.investing.com/news/stock-market-news/sp-degrade-weibo-a-bbb-en-raison-des-pressions-sur-lengagement-et-la-publicite-3718271",
     "date": "1 déc.",
-    "pourquoi": "Ce partenariat dans le secteur de l'énergie pourrait signaler de nouveaux débouchés pour les piles à combustible.",
-    "impact": "flat"
-   },
-   {
-    "titre": "ALPES (COMPAGNIE) : La France redevient la première destination mondiale du ski, l'enneigement dépasse de 68% sa moyenne et pourtant la Compagnie des Alpes laisse les investisseurs sur leur faim",
-    "resume": "La Compagnie des Alpes déçoit les investisseurs malgré un enneigement exceptionnel et la position de leader de la France.",
-    "source": "BFM Bourse",
-    "url": "https://www.tradingsat.com/alpes-compagnie-FR0000053324/actualites/alpes-compagnie-la-france-redevient-la-premiere-destination-mondiale-du-ski-l-enneigement-depasse-de-68-sa-moyenne-et-pourtant-la-compagnie-des-alpes-laisse-les-investisseurs-sur-leur-faim-1174714.html",
-    "date": "1 déc.",
-    "pourquoi": "Cela montre que de bonnes conditions opérationnelles ne garantissent pas toujours la performance boursière dans le secteur du tourisme.",
+    "pourquoi": "Cette dégradation souligne les pressions sectorielles sur les réseaux sociaux chinois, impactant directement la perception du risque de crédit de l'entreprise.",
     "impact": "baisse"
    },
    {
-    "titre": "Le directeur financier de General Motors vend plus de 5,2 millions $ d’actions",
-    "resume": "Le directeur financier de General Motors a vendu pour plus de 5,2 millions de dollars d'actions.",
+    "titre": "Oppenheimer abaisse la note de Lindblad après une offre de rachat à 41$/action",
+    "resume": "Oppenheimer a dégradé la note de Lindblad suite à une offre de rachat à 41$ par action.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-general-motors-vend-plus-de-52-millions--dactions-93CH-3717165",
+    "url": "https://fr.investing.com/news/analyst-ratings/oppenheimer-abaisse-la-note-de-lindblad-apres-une-offre-de-rachat-a-41action-93CH-3718189",
     "date": "1 déc.",
-    "pourquoi": "Des ventes importantes par des dirigeants peuvent parfois être perçues comme un signal négatif sur les perspectives à court terme de l'entreprise.",
+    "pourquoi": "Le titre pourrait stagner autour du prix de l'offre, limitant le potentiel de hausse supplémentaire pour les investisseurs.",
+    "impact": "flat"
+   },
+   {
+    "titre": "Pourquoi l’action Vaxcyte s’effondre-t-elle aujourd’hui ?",
+    "resume": "Le cours de l'action Vaxcyte connaît une chute brutale aujourd'hui.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-vaxcyte-seffondretelle-aujourdhui--93CH-3718081",
+    "date": "1 déc.",
+    "pourquoi": "Une baisse soudaine dans le secteur biotechnologique peut indiquer des résultats d'essais décevants ou des craintes réglementaires à surveiller.",
     "impact": "baisse"
    }
   ]
  },
  "immo": {
-  "updatedAt": "2026-12-01T12:52:57+00:00",
-  "resume": "La baisse des prix de l'immobilier en France s'accentue, portée par un pouvoir de négociation accru des acheteurs. Parallèlement, les taux de crédit immobilier continuent de grimper, atteignant souvent les 4 % sur 25 ans. Face à ce marché sous tension, les investisseurs désertent le locatif, bien que des opportunités puissent apparaître pour les plus audacieux.",
+  "updatedAt": "2026-12-01T16:59:05+00:00",
+  "resume": "Les taux de crédit immobilier continuent de grimper, se généralisant autour de 4 % sur 25 ans, ce qui réduit le pouvoir d'achat des ménages. En conséquence, les prix des logements baissent dans de nombreuses villes françaises et les acheteurs négocient davantage. Le marché locatif est également sous tension, poussant certains investisseurs à délaisser ce secteur.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Immobilier : La baisse des prix s’accélère, portée par une négociation au plus haut",
-    "resume": "La chute des prix immobiliers s'accélère en France, soutenue par des marges de négociation qui atteignent des niveaux très élevés.",
-    "source": "MySweetImmo",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY0tqZENYQXBDZ1l4c2taYmNmOHhzWDlocFpSSjAxMFlwZ0Z5bG03alpSX3pDVlZvTkgtRGt4bkpESXFPM1NHYzMzMTFUUlBqWkRyOUc4TThwVjhRM1lpb05idWpJcko1a1g1cFhrUTFNbG1tTHhZcUVLMkxqcFczOWZfVC1rNVlSSnAwVm5PNTFOU3ZvdFRHd0JQWXpjZWVib3FqX1Q1LTl1NXM1QXFXQ0hUTU5WbDNEQmNv?oc=5",
-    "date": "1 déc.",
-    "impact": "baisse"
-   },
-   {
     "titre": "Taux immobilier décembre 2026 : les 4 % se généralisent sur 25 ans - Immobilier-danger",
-    "resume": "En décembre 2026, les taux de crédit immobilier se généralisent autour de 4 % pour les emprunts sur 25 ans.",
+    "resume": "Les taux de crédit immobilier atteignent désormais fréquemment les 4 % pour les emprunts sur 25 ans.",
     "source": "Immobilier-danger",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxRkd6RVI4VndHOFE1aFUzU2JNX2tGUTZBUHNzOXFkc3l3NUZoc3Q4aGtVemI3anRFU2d2dkVyOTVPd3ZQamVOcDQ5WDZac09Obi1QUHlzS0p5b1ozWXU3OVhRNkZYSm5MMVJ2VFhuTFBENUNjNWhN?oc=5",
     "date": "1 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "Immobilier 2027 : 73 % des professionnels anticipent une baisse des prix",
-    "resume": "Une large majorité des professionnels de l'immobilier, soit 73 %, anticipent une poursuite de la baisse des prix pour l'année 2027.",
+    "titre": "Immobilier : accélération de la hausse des taux, baisse des transactions et recul des prix au programme de 2027",
+    "resume": "Les prévisions pour 2027 annoncent une accélération de la hausse des taux, une diminution des transactions et un recul des prix.",
+    "source": "Les Echos",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQd09wM2o0Rl9MVDJVRnNfSzF4VHhrZkMtd1NUZGdOWk51RUdUU21idlFYOHhDZWpCVnpmTm1IY3VmeEVicUxfeWYzWlJTYmhmenRhUVRiV3dKeklMR2N2RDlfSl9JelEzZmc5MzFGeWg4d0IwYUhzdWRxa1lPRlZQSFFId01fS0pFZ0dDRlBWaXg4YThWbWxMZlF0SWRXVFg0cE9Mb2lPeEU0ZTFSZm5qR2JtMWtxSkhVY0UtdUxoQXhPZTNOQWM5cEN6M0Q1aURydWw2VHFHd0N4OUFuX1R6RHBrTmJMU0d1dFBoY20ydUpIY2E3RkYzOFN2SQ?oc=5",
+    "date": "1 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Immobilier : La baisse des prix s’accélère, portée par une négociation au plus haut",
+    "resume": "La baisse des prix de l'immobilier s'accentue, favorisée par des marges de négociation de plus en plus importantes pour les acheteurs.",
     "source": "MySweetImmo",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORFowZk1SaVNKRGxmTmxYajdSVTBRWkpLRUJtRk1ZRHB6eWpUOG5xLWkwdWlWUW1rUnh3RW56NDRJY3BCOVRxd2tCemh1cHFjQ3RCTnpMMjBERTZtbDFqTzEwdS1KWlpSNmc5T1dJUDUtQUc1dVVyUjFITGVDOW9VQkpHOEVSYmxRNEE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY0tqZENYQXBDZ1l4c2taYmNmOHhzWDlocFpSSjAxMFlwZ0Z5bG03alpSX3pDVlZvTkgtRGt4bkpESXFPM1NHYzMzMTFUUlBqWkRyOUc4TThwVjhRM1lpb05idWpJcko1a1g1cFhrUTFNbG1tTHhZcUVLMkxqcFczOWZfVC1rNVlSSnAwVm5PNTFOU3ZvdFRHd0JQWXpjZWVib3FqX1Q1LTl1NXM1QXFXQ0hUTU5WbDNEQmNv?oc=5",
     "date": "1 déc.",
     "impact": "baisse"
    },
    {
     "titre": "Immobilier locatif en crise : les investisseurs fuient, mais des opportunités se profilent pour les plus audacieux",
-    "resume": "Le marché de l'investissement locatif traverse une crise, provoquant la fuite des investisseurs, même si certains y voient des opportunités à saisir.",
+    "resume": "Le marché de l'investissement locatif traverse une crise, entraînant une fuite des investisseurs, bien que des opportunités subsistent.",
     "source": "Les Echos",
     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTjJIX3dTTUJSQkNrR25JRjBFMXpGX2N3UlctVmtjZ21SbEZUUWZFV2JNTm9wb3pVdkprUmpHVF96eS1YdkFHek80MVVQdi1UQXNYMDBzR2JZLTI0V1NLOGxRcVNmMTBBa3lNaXFES2Rod0VIdjhid3JwYndWS2w5UWd6czl3YnJXOUdydWt2cTBMYThHX1VYYnoybDVMclQ1SWlfUWtoMExRdXZVZ3JxZUxvRldzYmJVMWJzLWVKOEt5RkRjYks0ckxOZU1PX05GZUYxVDNQZF81NHRYX2RQMWRhZ1lPaHduc1BmQWV2aWNTaDRxNXlPbC03c1cwYlE?oc=5",
     "date": "1 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "Logement neuf : le Sénat vote une mesure choc pour relancer le neuf à court terme",
-    "resume": "Le Sénat a voté une mesure d'urgence dans le but de relancer rapidement le secteur de la construction de logements neufs.",
+    "titre": "Logement : le Sénat vote une mesure choc pour relancer le neuf à court terme",
+    "resume": "Le Sénat a voté une mesure d'urgence dans le but de relancer la construction de logements neufs à court terme.",
     "source": "Batiactu",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMHptaW5wbGd1MzdTWkhWcTVmZkJIblc3RzhQeUxNM0dncDJjUU5ZbjIycG05VjJYY0dXakNpV1hWanB0dWdTcHR1TERGWXJ3Y2dJTXhyckUzUXNPemY1Qmk0a20yZ1N6TUQwcl9YcU1RaHc5X1MtemwxNVFtaEp6c2RjUTBIREp6cDNEdVJPV1RrTHFSQ2c?oc=5",
     "date": "1 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "Keller Williams France en redressement judiciaire : votre mandat de vente reste-t-il valable ?",
-    "resume": "Le réseau immobilier Keller Williams France est placé en redressement judiciaire, soulevant des questions sur la validité des mandats de vente en cours.",
-    "source": "Actual Immo",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CT1FTaTF1R1FtQURhT3dyZjFhTllUdnpIMnpqVk8tQmtlZ0ZiQzBUUVl2c3FxWk00cGxTb3YxVUhqUjZvLU84ZnFlUkNidHZULU9MWm9paElLVVJyU19j?oc=5",
+    "titre": "1 projet sur 5 en procédure collective : ce que récupère l'investisseur du crowdfunding - www.actual-immo.fr",
+    "resume": "Le crowdfunding immobilier montre des signes de fragilité, avec un projet sur cinq faisant l'objet d'une procédure collective.",
+    "source": "www.actual-immo.fr",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84cjA3UGxrOUxXVnBELUxHcF9oTUVnM2Z6VncxU0lvaWZGSEhlQ3ZNQzEwZkcwTnZHSU1TenZvdFBvNnlCbC0ydXRGWGJYVGlvdWtlWGZEM1VIbWhHVHRscnhZb1R1d3N5bUZsUUtfYVNjY3RBbkxPME9WeXc?oc=5",
     "date": "1 déc.",
-    "impact": "flat"
+    "impact": "baisse"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
+    "titre": "Immobilier de prestige : jusqu’où ira l’ascension des stations de ski alpines ?",
+    "resume": "Les prix de l'immobilier de prestige dans les stations de ski alpines poursuivent leur ascension.",
+    "source": "SeLoger",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLUUyR282SkllY2JsejBhZ1BodDhwUHFIR096VTJsbkJaWnpnWUc0TFFkUllQdmV4Z19QajRKYlF4Q2RiMjFiZG5QSFVqZktydG13eW9XcHpOUVYySFhfampOVWVqQVduSWxvblpLb0VZN0h6OWs2T0EyU1UtQUZHWElPUjYxX3pmYXhoQk12Q1BfM0lHY0pYakVydlQ3OUtaYUw4ZTdLajBjMVdZYzkyYUVZaS1RNkJTcHp4QQ?oc=5",
+    "date": "1 déc.",
+    "pourquoi": "Ce marché de niche haut de gamme semble déconnecté de la tendance générale baissière, à surveiller pour les investissements de luxe.",
+    "impact": "hausse"
+   },
+   {
     "titre": "Immobilier : la marge de négociation atteint 4,6 %",
-    "resume": "La marge de négociation moyenne sur le marché immobilier atteint désormais 4,6 %.",
+    "resume": "La marge de négociation moyenne sur les prix immobiliers atteint actuellement 4,6 %.",
     "source": "Economie Matin",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmYxNUxqZUxQMERqT2NwWVpiVW45dW40Mmt3VHlZYngwNFU0eGRPWWRTdm5RVDhsMHV0enNYdXNDU3k0NF9FZ0VnZTM4clZlQnJQay1Qd3NVTXd3SWwyNDNpNHpVdThMTDQ2ZW9wM1QxRWtxZHprX1lqNUdhbnRsaGs4RHJDZTZReC04ak9kQ1puOXM?oc=5",
     "date": "1 déc.",
-    "pourquoi": "Cela indique un pouvoir accru pour les acheteurs. Il faut surveiller l'écart entre le prix affiché et le prix de vente final pour saisir des opportunités.",
+    "pourquoi": "Cette donnée précise indique un rééquilibrage du pouvoir en faveur des acheteurs, utile pour évaluer les offres.",
     "impact": "baisse"
    },
    {
     "titre": "Investissement locatif : la rénovation d’un logement reste le bon levier pour réduire ses impôts en 2027",
-    "resume": "La rénovation d'un logement demeure un levier efficace pour réduire sa fiscalité en 2027.",
+    "resume": "La rénovation de logements reste un levier fiscal efficace pour réduire ses impôts en 2027.",
     "source": "Le Particulier",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdHFaU3VjeWZVMXN1V2tKMmJZY000QUZnTnIwcWk3UkNfRmhCM1pGV1FEeV81WkNXZldWaVc2Wmo2SkRUTUZFVjFwTmRVWVVzdUU4czFXSlR1dTFJckRJWDRFeTRNNEJXNlFiZGVwOEMxb2d5aXlvUXpqSGRPZzZnNnppYWVkSFdVSWFLb095SVB3OXp1SURIV3p6S01IckZmWEdJQTZtYXk0QnVtcE53TkF4VkJtdGQ0ZlJCYlFoRmhpMjczMTlOUHV3QkJaX2xFYU84Ml9abnJ2OXNLLXFhazh3dUUyVFNoYmxRaEloLWFsQQ?oc=5",
     "date": "1 déc.",
-    "pourquoi": "Utile pour les investisseurs locatifs cherchant à optimiser leur rendement net via la défiscalisation de travaux.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Le Crédit Mutuel étend ses services dans l'immobilier ancien en rachetant le réseau Les Porteclés",
-    "resume": "Le Crédit Mutuel acquiert le réseau immobilier ancien Les Porteclés pour développer ses services.",
-    "source": "Les Echos",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWHRhdDByanNZS2NQVW9JS1NycGFqVTFqWlN3Vmo2SllTUDFZVzNjRDA5VUc2cEEzOW5fOGJsMERZRTg1QXEtaUE3MU8zMVgwMkNLU3VjVUVKR3FzdU9nRGhEZFQxajdfakZuclpMSUsxV3Y0bHU5WDRrMU5rMU1DR0NHUmxZMXBXYzZacmlQVzlBcUw0VTFKaHFwVW9rN0VNQUc2OE9UdW1qNXZJZ0xDS19jNEFwenMyWGt1UlNqbWRwbTB5MWNkV1RUUDR1QWgwY2FOa1F4dHl1UGhpSjF5aWZKa2Y4bHVVcDNFM3dkN3hrR2ho?oc=5",
-    "date": "1 déc.",
-    "pourquoi": "Ce rachat montre l'intérêt des banques pour l'intégration verticale des services immobiliers, à surveiller pour d'éventuelles offres couplées banque/immo.",
+    "pourquoi": "La niche fiscale liée aux travaux de rénovation énergétique ou de déficit foncier demeure attractive pour optimiser le rendement locatif.",
     "impact": "flat"
    }
   ]
