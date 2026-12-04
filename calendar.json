@@ -1,32 +1,6 @@
 {
-"updatedAt": "2026-12-03T21:13:12+00:00",
+"updatedAt": "2026-12-04T06:03:53+00:00",
 "events": [
-{
-"d": "2026-12-03T10:00:00-05:00",
-"allday": false,
-"cat": "macro",
-"title": "Indice ISM des services",
-"sub": "🇺🇸 États-Unis · prévu 54.6 · précédent 54.5",
-"imp": 2
-},
-{
-"d": "2026-12-03T13:00:00+01:00",
-"allday": false,
-"cat": "resultats",
-"title": "Résultats de Royal Bank Of Canada",
-"sub": "RY · avant l'ouverture de Wall Street · trimestre clos Oct/2026",
-"imp": 2,
-"tick": "RY"
-},
-{
-"d": "2026-12-03T13:00:00+01:00",
-"allday": false,
-"cat": "resultats",
-"title": "Résultats de Toronto Dominion Bank (The)",
-"sub": "TD · avant l'ouverture de Wall Street · trimestre clos Oct/2026",
-"imp": 2,
-"tick": "TD"
-},
 {
 "d": "2026-12-04T08:30:00-05:00",
 "allday": false,
@@ -104,12 +78,39 @@
 "tick": "ORCL"
 },
 {
+"d": "2026-12-17T13:00:00+01:00",
+"allday": false,
+"cat": "resultats",
+"title": "Résultats d'Accenture",
+"sub": "ACN · avant l'ouverture de Wall Street · trimestre clos Nov/2026",
+"imp": 2,
+"tick": "ACN"
+},
+{
 "d": "2026-12-17T14:15:00+01:00",
 "allday": false,
 "cat": "banques",
 "title": "Décision de taux de la BCE",
 "sub": "Banque centrale européenne · conférence de presse à 14h45",
 "imp": 3
+},
+{
+"d": "2026-12-17T22:05:00+01:00",
+"allday": false,
+"cat": "resultats",
+"title": "Résultats de Micron Technology",
+"sub": "MU · après la clôture de Wall Street · trimestre clos Nov/2026",
+"imp": 2,
+"tick": "MU"
+},
+{
+"d": "2026-12-17T22:05:00+01:00",
+"allday": false,
+"cat": "resultats",
+"title": "Résultats de Nike",
+"sub": "NKE · après la clôture de Wall Street · trimestre clos Nov/2026",
+"imp": 2,
+"tick": "NKE"
 }
 ],
 "errors": []
