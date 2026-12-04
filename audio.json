@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T02:22:33+00:00",
+ "updatedAt": "2026-12-04T04:20:18+00:00",
  "radios": [
   {
    "label": "franceinfo",
@@ -26,18 +26,6 @@
    "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/France_Inter_logo_2021.svg/langfr-330px-France_Inter_logo_2021.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-   "label": "BFM Business",
-   "cat": "Éco & marchés",
-   "name": "BFM Business",
-   "url": "https://audio.bfmtv.com/bfmbusiness_128.mp3",
-   "logo": "logos/bfm-business.jpg",
-   "homepage": "https://bfmbusiness.bfmtv.com/mediaplayer/live-audio/",
-   "codec": "MP3",
-   "bitrate": 256,
-   "uuid": "3a83c34b-ca9d-48c8-916e-9563216ddcdf",
-   "logoSource": "https://www.google.com/s2/favicons?domain=bfmtv.com&sz=128"
-  },
-  {
    "label": "RMC",
    "cat": "Info & sport",
    "name": "RMC",
@@ -50,18 +38,6 @@
    "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/RMC_2025.svg/langfr-330px-RMC_2025.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-   "label": "Europe 1",
-   "cat": "Info",
-   "name": "Europe 1",
-   "url": "https://europe1.lmn.fm/europe1.mp3",
-   "logo": "logos/europe-1.png",
-   "homepage": "https://www.europe1.fr/",
-   "codec": "MP3",
-   "bitrate": 128,
-   "uuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
-   "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Europe1_FLAT.png/330px-Europe1_FLAT.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-  },
-  {
    "label": "RTL",
    "cat": "Info",
    "name": "RTL",
@@ -72,18 +48,6 @@
    "bitrate": 64,
    "uuid": "042d3140-227c-4fac-9387-4903b692d5f2",
    "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/RTL_logo.svg/langfr-330px-RTL_logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-  },
-  {
-   "label": "Radio Classique",
-   "cat": "Éco & musique",
-   "name": "Radio Classique",
-   "url": "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3",
-   "logo": "logos/radio-classique.png",
-   "homepage": "",
-   "codec": "MP3",
-   "bitrate": 128,
-   "uuid": "8890f793-36f4-4218-8f53-3d34a75db66a",
-   "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Logo_Radio_Classique.svg/langfr-330px-Logo_Radio_Classique.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "label": "France Culture",
@@ -212,6 +176,13 @@
    "spotify": "https://open.spotify.com/show/19AAlVOxV2tKTEPIwCNEYz",
    "episodes": [
     {
+     "title": "Le CEO d’Nvidia est-il allé trop loin ?",
+     "date": "2026-12-03T04:00:00+00:00",
+     "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6b0d704e6727fa95f32a4184/media.mp3",
+     "duration": "17:53",
+     "desc": "Le patron de Nvidia a avoué une liaison avec une femme que les renseignements américains soupçonnent de travailler pour Pékin. Je ne comprends pas son choix… et pourtant, je ne suis pas inquiet pour Nvidia. Live tourné le 11 novembre, trois jours après son ave…"
+    },
+    {
      "title": "5 heures de travail en 35 minutes : l'IA dans ma boîte",
      "date": "2026-12-01T04:00:00+00:00",
      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6b0d6fb56727fa95f32a4183/media.mp3",
@@ -245,13 +216,6 @@
      "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6b02083d58aa19322d4493f8/media.mp3",
      "duration": "25:06",
      "desc": "Vous avez bien fait de cliquer ! Aujourd’hui on analyse la stratégie qui a rendu Kim Kardashian milliardaire. • WhatsApp \"Les génies échouent aussi\" : https://whatsapp.com/channel/0029VbDRYoU6rsQvgGoUIv29 Dans cette chronique, je remonte au procès d’O. J. Simp…"
-    },
-    {
-     "title": "Faut-il encore miser sur Nvidia ? Les pires dilemmes",
-     "date": "2026-11-19T04:00:00+00:00",
-     "audio": "https://sphinx.acast.com/p/open/s/65e1a01ed3026b00179a9e6d/e/6af581e435ceb4a29b327131/media.mp3",
-     "duration": "9:26",
-     "desc": "« Connaître le cours de TSMC en 2050, c'est savoir ce qui est arrivé à Taïwan. » La meilleure réponse de tout le live est venue d'un jeu. - Ouvrir un compte Trade Republic : https://trade.re/RLanery_sept26 Collaboration commerciale. Tout investissement comport…"
     }
    ]
   },
@@ -265,6 +229,13 @@
    "query": "La Martingale Matthieu Stefani",
    "spotify": "",
    "episodes": [
+    {
+     "title": "#346 - Élections 2027 : protéger son patrimoine dès maintenant - Aldric Emié",
+     "date": "2026-12-03T04:00:00+00:00",
+     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/016f8ac9-a3e4-4aae-a5fb-9f6d84c31352.mp3?_=1796200709&ps=647b907b-5a2f-4a11-94cb-591d604cb1b9",
+     "duration": "01:02:01",
+     "desc": "À quelques mois de la présidentielle 2027, entre dette record, blocage politique et marchés au plus haut, beaucoup d'épargnants se posent la même question : mon argent est-il en sécurité ? Baisse du patrimoine, hausse des impôts, blocage de l'épargne : on fait…"
+    },
     {
      "title": "Hors-Série - Assurance vie : l'enveloppe fiscale que tout le monde sous-estime - Marion Dewagenaere",
      "date": "2026-11-30T04:00:00+00:00",
@@ -299,13 +270,6 @@
      "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/5f4d2798-ce64-4fd0-9e11-e7a24b26493d.mp3?_=1793798191&ps=647b907b-5a2f-4a11-94cb-591d604cb1b9",
      "duration": "01:07:22",
      "desc": "Longtemps boudé par les investisseurs, le secteur de la défense est devenu en quelques années l’un des marchés les plus dynamiques d’Europe. La guerre en Ukraine puis l’arrivée de Trump ont forcé le continent à se réarmer, pendant que les drones bouleversaient…"
-    },
-    {
-     "title": "#341 - Si Jancovici a raison, où mettre son argent ? - Virginie Wauquiez (Carbon4 Finance)",
-     "date": "2026-10-29T03:00:00+00:00",
-     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/912e6121-83cf-430f-b7e2-ccab59366b14.mp3?_=1793029884&ps=647b907b-5a2f-4a11-94cb-591d604cb1b9",
-     "duration": "01:05:41",
-     "desc": "Virginie Wauquiez dirige Carbon4 Finance, cofondé par Jean-Marc Jancovici. Son métier : décortiquer les rapports des entreprises pour dire aux banques, assureurs et fonds de pension lesquelles survivront aux transitions climatiques et énergétiques, et lesquell…"
     }
    ]
   },
@@ -374,46 +338,46 @@
    "spotify": "",
    "episodes": [
     {
-     "title": "L'intégrale de Good Morning Business du mercredi 2 décembre",
-     "date": "2026-12-02T08:01:22+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/33e88387-ffb0-4cdf-9e91-d5470853a224/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=33e88387-ffb0-4cdf-9e91-d5470853a224&category=Business%2CNews&episode_published_at=2026-12-02T08%3A01%3A22&episode_title=L%27int%C3%A9grale+de+Good+Morning+Business+du+mercredi+2+d%C3%A9cembre+&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "02:26:36",
-     "desc": "Retrouvez l'intégrale de l'émission Good Morning Business du mercredi 2 décembre présentée par Brigitte Boucher sur BFM Business"
+     "title": "L'intégrale de Good Morning Business du jeudi 3 décembre",
+     "date": "2026-12-03T08:15:57+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/9d3059bb-8b87-4015-ad7b-292767e44d49/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=9d3059bb-8b87-4015-ad7b-292767e44d49&category=Business%2CNews&episode_published_at=2026-12-03T08%3A15%3A57&episode_title=L%27int%C3%A9grale+de+Good+Morning+Business+du+jeudi+3+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "02:25:26",
+     "desc": "Retrouvez l'intégrale de l'émission Good Morning Business du jeudi 3 décembre présentée par Brigitte Boucher sur BFM Business"
     },
     {
-     "title": "Face à Emmanuel Lechypre : Quelle trace Warren Buffett va-t-il laisser ? - 02/12",
-     "date": "2026-12-02T07:58:21+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/77064c6c-5c55-46ac-9b47-3baa9d049c1f/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=77064c6c-5c55-46ac-9b47-3baa9d049c1f&category=Business%2CNews&episode_published_at=2026-12-02T07%3A58%3A21&episode_title=Face+%C3%A0+Emmanuel+Lechypre+%3A+Quelle+trace+Warren+Buffett+va-t-il+laisser+%3F+-+02%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:14:17",
+     "title": "Emmanuel Lechypre face à Frédéric Simottel : Emmanuel Macron, un retour en 2032, pour quoi faire ? - 03/12",
+     "date": "2026-12-03T08:08:45+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/e99e69f5-bc32-4c8c-9506-37f686d5b34a/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=e99e69f5-bc32-4c8c-9506-37f686d5b34a&category=Business%2CNews&episode_published_at=2026-12-03T08%3A08%3A45&episode_title=Emmanuel+Lechypre+face+%C3%A0+Fr%C3%A9d%C3%A9ric+Simottel+%3A+Emmanuel+Macron%2C+un+retour+en+2032%2C+pour+quoi+faire+%3F+-+03%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:08:50",
      "desc": ""
     },
     {
-     "title": "French Tech : Tolergyx veut traiter l'allergie à l'arachide - 02/12",
-     "date": "2026-12-02T07:38:50+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/ba5f6157-aecf-495c-a4f7-2bd608837844/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=ba5f6157-aecf-495c-a4f7-2bd608837844&category=Business%2CNews&episode_published_at=2026-12-02T07%3A38%3A50&episode_title=French+Tech+%3A+Tolergyx+veut+traiter+l%27allergie+%C3%A0+l%27arachide+-+02%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:05:58",
+     "title": "French Tech : Ascendance développe un avion-hélicoptère hybride - 03/12",
+     "date": "2026-12-03T07:42:06+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/4e6ff921-ff99-4ade-8389-704e3f45721b/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=4e6ff921-ff99-4ade-8389-704e3f45721b&category=Business%2CNews&episode_published_at=2026-12-03T07%3A42%3A07&episode_title=French+Tech+%3A+Ascendance+d%C3%A9veloppe+un+avion-h%C3%A9licopt%C3%A8re+hybride+-+03%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:05:45",
      "desc": ""
     },
     {
-     "title": "Boris Derichebourg (Elior France) : Elior, un résultat net en forte baisse à 5 millions d'euros - 02/12",
-     "date": "2026-12-02T07:22:01+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/9a309488-6237-4717-a76d-ef9a2c7c9324/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=9a309488-6237-4717-a76d-ef9a2c7c9324&category=Business%2CNews&episode_published_at=2026-12-02T07%3A22%3A01&episode_title=Boris+Derichebourg+%28Elior+France%29+%3A+Elior%2C+un+r%C3%A9sultat+net+en+forte+baisse+%C3%A0+5+millions+d%27euros+-+02%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:09:06",
-     "desc": "Boris Derichebourg, PDG d'Elior France, était l'invité de Brigitte Boucher dans Good Morning Business, ce mercredi 2 décembre. Ils ont abordé les raisons du repli des résultats d'Elior, dû en particulier à sa phase d'investissement et au poids du contrat Treni…"
+     "title": "La tribune politique : Édouard Philippe fragilisé par la percée de David Lisnard - 03/12",
+     "date": "2026-12-03T07:27:45+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/b333fd36-bd92-4b5a-a0b8-37e650144397/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=b333fd36-bd92-4b5a-a0b8-37e650144397&category=Business%2CNews&episode_published_at=2026-12-03T07%3A27%3A45&episode_title=La+tribune+politique+%3A+%C3%89douard+Philippe+fragilis%C3%A9+par+la+perc%C3%A9e+de+David+Lisnard+-+03%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:03:08",
+     "desc": "Ce jeudi 3 décembre, retrouvez le replay de la tribune politique sur BFM Business"
     },
     {
-     "title": "Mort de Warren Buffett, Lecornu et \"l'ultime dinguerie\"... Le journal de l'éco du 2 décembre",
-     "date": "2026-12-02T07:21:25+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/cb3ed5d8-7959-418f-b639-bc3656ef5967/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=cb3ed5d8-7959-418f-b639-bc3656ef5967&category=Business%2CNews&episode_published_at=2026-12-02T07%3A21%3A25&episode_title=Mort+de+Warren+Buffett%2C+Lecornu+et+%22l%27ultime+dinguerie%22...+Le+journal+de+l%27%C3%A9co+du+2+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "title": "Charles Marinakis (Century 21 France) : Immo, les taux d'emprunt touchent les 4% - 03/12",
+     "date": "2026-12-03T07:24:56+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/0932d99b-8dc4-4204-a7f7-b455f77b37c5/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=0932d99b-8dc4-4204-a7f7-b455f77b37c5&category=Business%2CNews&episode_published_at=2026-12-03T07%3A24%3A57&episode_title=Charles+Marinakis+%28Century+21+France%29+%3A+Immo%2C+les+taux+d%27emprunt+touchent+les+4%25+-+03%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
      "duration": "00:09:04",
-     "desc": "Le journal de l'éco du 2 décembre"
+     "desc": "Charles Marinakis, président de Century 21 France, était l'invité de Brigitte Boucher dans Good Morning Business, ce jeudi 3 décembre. Ils sont revenus sur la hausse des taux d’emprunt immobilier, qui atteignent 4% sur 25 ans, et ses conséquences sur le marché…"
     },
     {
-     "title": "La tribune politique : Budget, Lecornu cherche la voie de passage - 02/12",
-     "date": "2026-12-02T07:17:51+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/1c3f0e61-b577-4568-bd27-160988424cde/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=1c3f0e61-b577-4568-bd27-160988424cde&category=Business%2CNews&episode_published_at=2026-12-02T07%3A17%3A51&episode_title=La+tribune+politique+%3A+Budget%2C+Lecornu+cherche+la+voie+de+passage+-+02%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:03:39",
-     "desc": "Ce mercredi 2 décembre, retrouvez le replay de la tribune politique sur BFM Business."
+     "title": "L'Europe dans la guerre des puces, alerte sur les stocks de gaz... Le journal de l'éco du 3 décembre",
+     "date": "2026-12-03T07:16:49+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/0cdee18a-5874-4783-b882-fec4c1095eb8/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=0cdee18a-5874-4783-b882-fec4c1095eb8&category=Business%2CNews&episode_published_at=2026-12-03T07%3A16%3A49&episode_title=L%27Europe+dans+la+guerre+des+puces%2C+alerte+sur+les+stocks+de+gaz...+Le+journal+de+l%27%C3%A9co+du+3+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:09:32",
+     "desc": "Le journal de l'éco du 3 décembre 📆 Huit européens et Amazon se lancent dans la guerre des puces, Jensen Huang à la conquête de l'espace et les stocks de gaz en chute libre : c'est l'essentiel de l'actu éco du jour !"
     }
    ]
   },
@@ -536,6 +500,20 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "Centres de données : enquête sur ces bombes à retardement écologiques",
+     "date": "2026-12-04T03:00:00+00:00",
+     "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b119d1d2c9744878959f294/media.mp3",
+     "duration": "21:10",
+     "desc": "En 2025, le gouvernement annonçait une nouvelle étape dans sa stratégie nationale pour l’intelligence artificielle. L’objectif : « Faire de la France une puissance de l’IA. » Le président, Emmanuel Macron, annonçait alors que 109 milliards d’euros de capitaux …"
+    },
+    {
+     "title": "Présidentielle : tout comprendre à l'accord de coalition entre Les Ecologistes et LFI",
+     "date": "2026-12-03T03:00:00+00:00",
+     "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b1057a284e4ae0794afcfe3/media.mp3",
+     "duration": "22:57",
+     "desc": "A douze jours d’intervalle, Marine Tondelier s’est distinguée par deux fois sur le plateau du journal de 20 heures de France 2. La première, pour tendre la main à La France insoumise (LFI), en se disant prête à bâtir une « coalition autour de la candidature » …"
+    },
+    {
      "title": "Nicolas Sarkozy de nouveau condamné dans l’affaire du financement libyen",
      "date": "2026-12-02T03:00:00+00:00",
      "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b0f06011e44214042db92b6/media.mp3",
@@ -562,20 +540,6 @@
      "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b09a13b7055afc83857cd62/media.mp3",
      "duration": "51:11",
      "desc": "Depuis ses origines au XIXe siècle jusqu’à aujourd’hui, l’extrême droite a eu recours aux mêmes stratégies, aux mêmes idées, xénophobes et antisémites, et s’est attaquée aux mêmes cibles. A travers les siècles, les constantes sont saisissantes et éclairent le …"
-    },
-    {
-     "title": "De nouveaux messages antisémites de Jordan Bardella révélés par « Le Monde »",
-     "date": "2026-11-27T03:00:00+00:00",
-     "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b0863096f4fe95e2d04007b/media.mp3",
-     "duration": "18:53",
-     "desc": "Le doute n’est plus permis. Le 28 septembre, Mediapart révélait des propos antisémites tenus par Jordan Bardella dans une conversation Messenger, en 2013. Le média avait pu authentifier cette conversation, mais, pour protéger sa source, aucune information n’av…"
-    },
-    {
-     "title": "Elections en Espagne : le coup de poker de Pedro Sanchez",
-     "date": "2026-11-26T03:00:00+00:00",
-     "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b06e39a82a3433584f93619/media.mp3",
-     "duration": "26:30",
-     "desc": "Au pouvoir depuis huit ans, le premier ministre socialiste espagnol, Pedro Sanchez, a convoqué des élections législatives anticipées pour ce dimanche 29 novembre. Un coup de poker dans un contexte social et politique tendu. Car si l’Espagne affiche une bonne s…"
     }
    ]
   },
@@ -589,6 +553,13 @@
    "query": "Code source Le Parisien",
    "spotify": "",
    "episodes": [
+    {
+     "title": "Humanitaire engagé ou arnaqueur ? L'influenceur Dylan Thiry devant la justice",
+     "date": "2026-12-03T16:27:31+00:00",
+     "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b1197960407199f20bf343d/media.mp3",
+     "duration": "22:37",
+     "desc": "Le 7 décembre, Dylan Thiry sera jugé à Paris pour abus de confiance. Il est soupçonné d’avoir détourné une partie des 255 000 euros de dons, récoltés via des cagnottes et destinés à des enfants de Madagascar dans le cadre d’une de ses missions humanitaires. L’…"
+    },
     {
      "title": "Chantiers abandonnés, millions envolés… Les affaires troubles d'un promoteur immobilier francilien",
      "date": "2026-12-02T15:43:55+00:00",
@@ -623,13 +594,6 @@
      "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b085248b5485898a006ef88/media.mp3",
      "duration": "23:58",
      "desc": "Un vent d’automne souffle sur la campagne d’Édouard Philippe. Il y a quelques mois, les sondages donnaient l’ancien Premier ministre à la deuxième place dans la course à l’Élysée ; il est désormais derrière Marine Le Pen et Jean-Luc Mélenchon, ce qui le priver…"
-    },
-    {
-     "title": "Corse : comment la profanation d'une statue a enflammé la population",
-     "date": "2026-11-25T16:22:43+00:00",
-     "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b0709c3453d701359662fe4/media.mp3",
-     "duration": "23:13",
-     "desc": "Le 1er octobre, Johan C. et Enzo D., deux jeunes saisonniers éméchés se filment en train de vandaliser une statue de la Vierge Marie sur un rond-point de Porto-Vecchio (Corse-du-Sud). Ils postent la vidéo sur le réseau social Snapchat et très rapidement, la sé…"
     }
    ]
   },
@@ -698,6 +662,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "Jensen Huang, « l’empereur » dont le monde de l’IA ne peut plus se passer",
+     "date": "2026-12-03T15:50:00+00:00",
+     "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b116903c091e664ecd02959/media.mp3",
+     "duration": "22:47",
+     "desc": "PERSONNALITES DE L’ANNEE (1/4) – L’emblématique patron du fabriquant de puces Nvidia a démissionné quand sa liaison avec une cheffe d’entreprise chinoise a été révélée avant d’être rappelé à la tête de l’entreprise. Dans « La Story », le podcast d’actualité de…"
+    },
+    {
      "title": "Rachat de la biotech Insmed par Sanofi : quels risques pour le labo français ?",
      "date": "2026-12-02T15:50:00+00:00",
      "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1022f284e4ae079493635f/media.mp3",
@@ -731,13 +702,6 @@
      "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b098a5902fe9422bf7ba6c9/media.mp3",
      "duration": "31:17",
      "desc": "L’IA commence déjà à pénaliser l’entrée des jeunes sur le marché du travail. Une autre source d’angoisse pour l’avenir. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et ses invités s’interrogent sur la réponse des universités, des grand…"
-    },
-    {
-     "title": "Les enjeux de la présidentielle : Sans réforme des droits de succession, « vous allez produire une société d’héritiers »",
-     "date": "2026-11-26T16:10:34+00:00",
-     "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b0859366f4fe95e2dff503c/media.mp3",
-     "duration": "25:03",
-     "desc": "Les baby-booomers s’apprêtent à transmettre des sommes considérables à leur héritiers, rendant visible la question des droits de succession. Elle s’impose en effet dans la campagne présidentielle et divise. Dans « La Story », le podcast d’actualité des « Echos…"
     }
    ]
   },
@@ -751,6 +715,13 @@
    "query": "Zonebourse",
    "spotify": "",
    "episodes": [
+    {
+     "title": "Jensen Huang pourrait-il prendre la porte une seconde fois ?",
+     "date": "2026-12-03T07:05:19+00:00",
+     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/a64b77af-99e3-4c83-9589-3310c204054b.mp3?_=1796281570",
+     "duration": "08:19",
+     "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
+    },
     {
      "title": "Huang bavarde, Buffett se tait à jamais",
      "date": "2026-12-02T07:04:26+00:00",
@@ -785,13 +756,6 @@
      "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/ef5d38ed-6da5-4e20-aa8d-a05098334497.mp3?_=1795676242",
      "duration": "07:23",
      "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
-    },
-    {
-     "title": "IA encore du pain sur la planche",
-     "date": "2026-11-25T06:50:17+00:00",
-     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/62890340-f60f-484b-a655-c9b507d9c3a5.mp3?_=1795589464",
-     "duration": "08:16",
-     "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
     }
    ]
   },
@@ -805,6 +769,13 @@
    "query": "Matthieu Louvet S'investir",
    "spotify": "",
    "episodes": [
+    {
+     "title": "La fin de l’investissement long terme",
+     "date": "2026-12-03T10:00:00+00:00",
+     "audio": "https://audio.ausha.co/yePklIpw1mYe.mp3?t=1796015971",
+     "duration": "20:22",
+     "desc": "📈 Formation offerte — Apprenez à investir intelligemment, sécuriser votre avenir financier et construire des revenus complémentaires potentiels (sans prérequis) : https://sinvestir.fr/formation-offerte/?source=ausha 📚 LBD — Le programme de formation complet en…"
+    },
     {
      "title": "J’ai comparé 15 PER… voici le meilleur pour réduire ses impôts !",
      "date": "2026-11-26T16:34:45+00:00",
@@ -839,13 +810,6 @@
      "audio": "https://audio.ausha.co/brPWNIM6kVEz.mp3?t=1793796453",
      "duration": "17:24",
      "desc": "🎯 Réservez votre place au Challenge S’investir : 3 soirées 100 % gratuites dès le dimanche 8 novembre à 20h : https://challenge.sinvestir.fr/?utm_source=youtube&utm_campaign=video-3 --- Tout investissement présente un risque de perte partielle ou totale en cap…"
-    },
-    {
-     "title": "Les MEILLEURS ETF PEA en 2026 (comparatif complet)",
-     "date": "2026-11-02T16:57:10+00:00",
-     "audio": "https://audio.ausha.co/BqPQmIv99gqG.mp3?t=1793612228",
-     "duration": "29:59",
-     "desc": "🎯 Réservez votre place au Challenge S’investir : 3 soirées 100 % gratuites dès le dimanche 8 novembre à 20h : https://challenge.sinvestir.fr/?utm_source=ausha&utm_campaign=video-2 📋 Téléchargez la liste des meilleurs ETF PEA (gratuit) : https://sinvestir.fr/se…"
     }
    ]
   },
@@ -860,49 +824,53 @@
    "spotify": "",
    "episodes": [
     {
-     "title": "L'intégrale de BFM Bourse du mercredi 2 décembre",
-     "date": "2026-12-02T17:04:20+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/11ebf835-beb5-402a-a26f-3a09d6336dbe/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=11ebf835-beb5-402a-a26f-3a09d6336dbe&category=Business%2CNews&episode_published_at=2026-12-02T17%3A04%3A20&episode_title=L%27int%C3%A9grale+de+BFM+Bourse+du+mercredi+2+d%C3%A9cembre&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "01:49:06",
-     "desc": "Ce mercredi 2 décembre, Antoine Larigaudrie, journaliste BFM Business, Thibault François, co-fondateur et associé de Fastea Capital, François Chaulet, directeur général de Montségur Finance, Rémi De Truchis De Varennes, co-fondateur du PLT Family Office, Romai…"
+     "title": "L'intégrale de BFM Bourse du jeudi 3 décembre",
+     "date": "2026-12-03T17:07:04+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/692c52c8-1d78-4ced-9765-086b7ff8a388/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=692c52c8-1d78-4ced-9765-086b7ff8a388&category=Business%2CNews&episode_published_at=2026-12-03T17%3A07%3A04&episode_title=L%27int%C3%A9grale+de+BFM+Bourse+du+jeudi+3+d%C3%A9cembre&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "01:50:22",
+     "desc": "Ce jeudi 3 décembre, Antoine Larigaudrie, journaliste à BFM Business, Mathieu Détouche, gérant de fonds actions chez Arkéa Asset Management, François Cabau, économiste senior du GROUPE AXA, Bertrand Tourmente, gérant fondateur d'Althos Patrimoine, Romain Daubr…"
     },
     {
-     "title": "On refait la séance : Exosens s'envole, Safran pourrait racheter Theon – 02/12",
-     "date": "2026-12-02T17:01:19+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/e7792b9a-08a9-4f44-a1d1-03461f358feb/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=e7792b9a-08a9-4f44-a1d1-03461f358feb&category=Business%2CNews&episode_published_at=2026-12-02T17%3A01%3A19&episode_title=On+refait+la+s%C3%A9ance+%3A+Exosens+s%27envole%2C+Safran+pourrait+racheter+Theon+%E2%80%93+02%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:13:03",
-     "desc": "Ce mercredi 2 décembre, Franck Morel, président de Zonebourse, et Thibault François, co-fondateur et associé de Fastea Capital, ont débriefé la séance du jour, dans l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à voir ou écouter du lun…"
+     "title": "On refait la séance : Défense, un secteur à potentiel pour 2027 – 03/12",
+     "date": "2026-12-03T17:03:41+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/cf498597-1feb-491e-a622-59cd87b4cd81/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=cf498597-1feb-491e-a622-59cd87b4cd81&category=Business%2CNews&episode_published_at=2026-12-03T17%3A03%3A41&episode_title=On+refait+la+s%C3%A9ance+%3A+D%C3%A9fense%2C+un+secteur+%C3%A0+potentiel+pour+2027+%E2%80%93+03%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:11:52",
+     "desc": "Ce jeudi 3 décembre, Matthieu Détroyat, érant actions européennes chez Montpensier Arbevel, Romain Daubry, consultant pour Bourse Direct, et Stéphane Déo, gérant de Eleva, ont débriefé la séance du jour, dans l'émission BFM Bourse présentée par Guillaume Somme…"
     },
     {
-     "title": "Les seuils techniques incontournables sur les marchés et les valeurs – 02/12",
-     "date": "2026-12-02T16:50:10+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/3a5a6902-808a-44c6-b1b6-9cb0a05e0b30/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=3a5a6902-808a-44c6-b1b6-9cb0a05e0b30&category=Business%2CNews&episode_published_at=2026-12-02T16%3A50%3A10&episode_title=Les+seuils+techniques+incontournables+sur+les+march%C3%A9s+et+les+valeurs+%E2%80%93+02%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:01:14",
-     "desc": "Ce mercredi 2 décembre, retrouvez Alerte Trader en replay sur BFM Business."
+     "title": "Les seuils techniques incontournables sur les marchés et les valeurs – 03/12",
+     "date": "2026-12-03T16:48:33+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/9322ba23-6706-456c-b1ec-8503c32c6d47/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=9322ba23-6706-456c-b1ec-8503c32c6d47&category=Business%2CNews&episode_published_at=2026-12-03T16%3A48%3A33&episode_title=Les+seuils+techniques+incontournables+sur+les+march%C3%A9s+et+les+valeurs+%E2%80%93+03%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:01:01",
+     "desc": "Ce jeudi 3 décembre, retrouvez Alerte Trader en replay sur BFM Business."
     },
     {
-     "title": "Le Club : Qui sera le prochain Warren Buffett ? – 02/12",
-     "date": "2026-12-02T16:42:41+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/699f6027-ee64-4f11-a105-2252786a064c/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=699f6027-ee64-4f11-a105-2252786a064c&category=Business%2CNews&episode_published_at=2026-12-02T16%3A42%3A41&episode_title=Le+Club+%3A+Qui+sera+le+prochain+Warren+Buffett+%3F+%E2%80%93+02%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:28:15",
-     "desc": "Ce mercredi 2 décembre, Sophie Chauvellier, gérante, recherche économique et Allocation d'Actifs chez Dorval AM, Édouard Carmignac, président et CIO de Carmignac, ainsi que Laurent Chaudeurge, membre du comité d'investissement de BDL Capital Management, étaien…"
+     "title": "La Data Room : \"450 TWh : correspond à la consommation d’électricité en France, laquelle équivaut à celle des data centers dans le monde\". – 03/12",
+     "date": "2026-12-03T16:44:31+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/fc6b74bb-cb5f-49c2-b1a1-43fbf89d9c46/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=fc6b74bb-cb5f-49c2-b1a1-43fbf89d9c46&category=Business%2CNews&episode_published_at=2026-12-03T16%3A44%3A31&episode_title=+La+Data+Room+%3A+%22450+TWh+%3A+correspond+%C3%A0+la+consommation+d%E2%80%99%C3%A9lectricit%C3%A9+en+France%2C+laquelle+%C3%A9quivaut+%C3%A0+celle+des+data+centers+dans+le+monde%22.+%E2%80%93+03%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:02:57",
+     "desc": "Ce jeudi 3 décembre, retrouvez la Data room en replay sur BFM Business."
     },
     {
-     "title": "W. Buffett : les secrets d'une légende de la Bourse – 02/12",
-     "date": "2026-12-02T16:28:09+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/9eea07fc-7e5f-4b98-9d08-4a015e434b01/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=9eea07fc-7e5f-4b98-9d08-4a015e434b01&category=Business%2CNews&episode_published_at=2026-12-02T16%3A28%3A09&episode_title=W.+Buffett+%3A+les+secrets+d%27une+l%C3%A9gende+de+la+Bourse+%E2%80%93+02%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:16:46",
-     "desc": "Ce mercredi 2 décembre, Charles Monot, advisor du fonds Monocle, et Charles-Edouard Luquet, CGP et investisseur actif, se sont penchés sur le décès de l'investisseur légendaire Warren Buffet, dans l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bou…"
+     "title": "Le Club : la NSA encourage la cryptographie post-quantique – 03/12",
+     "date": "2026-12-03T16:40:23+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/a1c98c1e-df17-48b9-b4c1-93d72b234007/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=a1c98c1e-df17-48b9-b4c1-93d72b234007&category=Business%2CNews&episode_published_at=2026-12-03T16%3A40%3A23&episode_title=Le+Club+%3A+la+NSA+encourage+la+cryptographie+post-quantique+%E2%80%93+03%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:27:48",
+     "desc": "Ce jeudi 3 décembre, Alexandre Hezez, stratégiste indépendant, et Régis Bégué, partner chez Zadig Asset Management, étaient les invités de l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à voir ou écouter du lundi au vendredi sur BFM Bus…"
     },
     {
-     "title": "Cet investisseur français n'a d'yeux que pour l'Oracle d'Omaha – 02/12",
-     "date": "2026-12-02T16:26:41+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/25874f39-c696-4101-b35b-86078cbbb6f7/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=25874f39-c696-4101-b35b-86078cbbb6f7&category=Business%2CNews&episode_published_at=2026-12-02T16%3A26%3A41&episode_title=Cet+investisseur+fran%C3%A7ais+n%27a+d%27yeux+que+pour+l%27Oracle+d%27Omaha+%E2%80%93+02%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:05:01",
-     "desc": "Ce mercredi 2 décembre, Charles-Edouard Luquet, CGP et investisseur actif, s'est penché sur sa dévotion pour l'Oracle d'Omaha, dans l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à voir ou écouter du lundi au vendredi sur BFM Business."
+     "title": "Mythomètre : \"Les boomers vont vendre leurs actions et crasher le marché actions (surtout aux US)\" FAUX répond Julien Flot – 03/12",
+     "date": "2026-12-03T16:24:52+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/38ff43c0-2bdb-43d2-b49b-c229193fdf34/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=38ff43c0-2bdb-43d2-b49b-c229193fdf34&category=Business%2CNews&episode_published_at=2026-12-03T16%3A24%3A52&episode_title=Mythom%C3%A8tre+%3A+%22Les+boomers+vont+vendre+leurs+actions+et+crasher+le+march%C3%A9+actions+%28surtout+aux+US%29%22+FAUX+r%C3%A9pond+Julien+Flot+%E2%80%93+03%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:07:29",
+     "desc": "Mythomètre : \"Les boomers vont vendre leurs actions et crasher le marché actions (surtout aux US)\"."
     }
    ]
   }
  ],
- "errors": []
+ "errors": [
+  "radio BFM Business : <urlopen error [Errno -2] Name or service not known>",
+  "radio Europe 1 : <urlopen error [Errno -2] Name or service not known>",
+  "radio Radio Classique : <urlopen error [Errno -2] Name or service not known>"
+ ]
 }
