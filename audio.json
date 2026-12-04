@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T04:20:18+00:00",
+ "updatedAt": "2026-12-04T14:53:34+00:00",
  "radios": [
   {
    "label": "franceinfo",
@@ -26,6 +26,18 @@
    "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/France_Inter_logo_2021.svg/langfr-330px-France_Inter_logo_2021.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
+   "label": "BFM Business",
+   "cat": "Éco & marchés",
+   "name": "BFM Business",
+   "url": "https://audio.bfmtv.com/bfmbusiness_128.mp3",
+   "logo": "logos/bfm-business.jpg",
+   "homepage": "https://bfmbusiness.bfmtv.com/mediaplayer/live-audio/",
+   "codec": "MP3",
+   "bitrate": 256,
+   "uuid": "3a83c34b-ca9d-48c8-916e-9563216ddcdf",
+   "logoSource": "https://www.google.com/s2/favicons?domain=bfmtv.com&sz=128"
+  },
+  {
    "label": "RMC",
    "cat": "Info & sport",
    "name": "RMC",
@@ -38,6 +50,18 @@
    "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/RMC_2025.svg/langfr-330px-RMC_2025.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
+   "label": "Europe 1",
+   "cat": "Info",
+   "name": "Europe 1",
+   "url": "https://europe1.lmn.fm/europe1.mp3",
+   "logo": "logos/europe-1.png",
+   "homepage": "https://www.europe1.fr/",
+   "codec": "MP3",
+   "bitrate": 128,
+   "uuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
+   "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Europe1_FLAT.png/330px-Europe1_FLAT.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
    "label": "RTL",
    "cat": "Info",
    "name": "RTL",
@@ -48,6 +72,18 @@
    "bitrate": 64,
    "uuid": "042d3140-227c-4fac-9387-4903b692d5f2",
    "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/RTL_logo.svg/langfr-330px-RTL_logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "label": "Radio Classique",
+   "cat": "Éco & musique",
+   "name": "Radio Classique",
+   "url": "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3",
+   "logo": "logos/radio-classique.png",
+   "homepage": "",
+   "codec": "MP3",
+   "bitrate": 128,
+   "uuid": "8890f793-36f4-4218-8f53-3d34a75db66a",
+   "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Logo_Radio_Classique.svg/langfr-330px-Logo_Radio_Classique.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "label": "France Culture",
@@ -338,46 +374,46 @@
    "spotify": "",
    "episodes": [
     {
-     "title": "L'intégrale de Good Morning Business du jeudi 3 décembre",
-     "date": "2026-12-03T08:15:57+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/9d3059bb-8b87-4015-ad7b-292767e44d49/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=9d3059bb-8b87-4015-ad7b-292767e44d49&category=Business%2CNews&episode_published_at=2026-12-03T08%3A15%3A57&episode_title=L%27int%C3%A9grale+de+Good+Morning+Business+du+jeudi+3+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "02:25:26",
-     "desc": "Retrouvez l'intégrale de l'émission Good Morning Business du jeudi 3 décembre présentée par Brigitte Boucher sur BFM Business"
-    },
-    {
-     "title": "Emmanuel Lechypre face à Frédéric Simottel : Emmanuel Macron, un retour en 2032, pour quoi faire ? - 03/12",
-     "date": "2026-12-03T08:08:45+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/e99e69f5-bc32-4c8c-9506-37f686d5b34a/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=e99e69f5-bc32-4c8c-9506-37f686d5b34a&category=Business%2CNews&episode_published_at=2026-12-03T08%3A08%3A45&episode_title=Emmanuel+Lechypre+face+%C3%A0+Fr%C3%A9d%C3%A9ric+Simottel+%3A+Emmanuel+Macron%2C+un+retour+en+2032%2C+pour+quoi+faire+%3F+-+03%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:08:50",
+     "title": "Emmanuel Lechypre face à Marc Fiorentino : Sommes-nous à l'aube de la fin des cryptomonnaies ? - 04/12",
+     "date": "2026-12-04T08:12:59+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/ba65c6c1-c63d-4c30-a232-9b1cd7d1897c/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=ba65c6c1-c63d-4c30-a232-9b1cd7d1897c&category=Business%2CNews&episode_published_at=2026-12-04T08%3A12%3A59&episode_title=Emmanuel+Lechypre+face+%C3%A0+Marc+Fiorentino+%3A+Sommes-nous+%C3%A0+l%27aube+de+la+fin+des+cryptomonnaies+%3F+-+04%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:09:57",
      "desc": ""
     },
     {
-     "title": "French Tech : Ascendance développe un avion-hélicoptère hybride - 03/12",
-     "date": "2026-12-03T07:42:06+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/4e6ff921-ff99-4ade-8389-704e3f45721b/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=4e6ff921-ff99-4ade-8389-704e3f45721b&category=Business%2CNews&episode_published_at=2026-12-03T07%3A42%3A07&episode_title=French+Tech+%3A+Ascendance+d%C3%A9veloppe+un+avion-h%C3%A9licopt%C3%A8re+hybride+-+03%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:05:45",
+     "title": "L'intégrale de Good Morning Business du vendredi 4 décembre",
+     "date": "2026-12-04T08:08:36+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/5017fd95-5ef2-41be-90d8-781cdfb04b0a/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=5017fd95-5ef2-41be-90d8-781cdfb04b0a&category=Business%2CNews&episode_published_at=2026-12-04T08%3A08%3A36&episode_title=L%27int%C3%A9grale+de+Good+Morning+Business+du+vendredi+4+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "02:26:15",
+     "desc": "Retrouvez l'intégrale de l'émission Good Morning Business du vendredi 4 décembre présentée par Brigitte Boucher sur BFM Business"
+    },
+    {
+     "title": "French Tech : Artefact organise le sommet Adopt AI au Grand Palais - 04/12",
+     "date": "2026-12-04T07:40:41+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/b74cbd1c-cff5-4caf-805c-3be61e8362c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=b74cbd1c-cff5-4caf-805c-3be61e8362c1&category=Business%2CNews&episode_published_at=2026-12-04T07%3A40%3A41&episode_title=French+Tech+%3A+Artefact+organise+le+sommet+Adopt+AI+au+Grand+Palais+-+04%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:06:22",
      "desc": ""
     },
     {
-     "title": "La tribune politique : Édouard Philippe fragilisé par la percée de David Lisnard - 03/12",
-     "date": "2026-12-03T07:27:45+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/b333fd36-bd92-4b5a-a0b8-37e650144397/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=b333fd36-bd92-4b5a-a0b8-37e650144397&category=Business%2CNews&episode_published_at=2026-12-03T07%3A27%3A45&episode_title=La+tribune+politique+%3A+%C3%89douard+Philippe+fragilis%C3%A9+par+la+perc%C3%A9e+de+David+Lisnard+-+03%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:03:08",
-     "desc": "Ce jeudi 3 décembre, retrouvez le replay de la tribune politique sur BFM Business"
+     "title": "Danger sur les cryptos, Jensen Huang secoué et moqué au Congrès... Le journal de l'éco du 4 décembre",
+     "date": "2026-12-04T07:15:32+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/80d323ef-f82e-45e4-a357-338b183ab12b/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=80d323ef-f82e-45e4-a357-338b183ab12b&category=Business%2CNews&episode_published_at=2026-12-04T07%3A15%3A32&episode_title=Danger+sur+les+cryptos%2C+Jensen+Huang+secou%C3%A9+et+moqu%C3%A9+au+Congr%C3%A8s...+Le+journal+de+l%27%C3%A9co+du+4+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:08:05",
+     "desc": "Le journal de l'éco du 4 décembre Le bitcoin plonge après une alerte de sécurité de la NSA... Jensen Huang sous le feu des soupçons et de moqueries des sénateurs... Air France-KLM se renomme : c'est l'essentiel de l'actu éco du jour ! Léo Dumas"
     },
     {
-     "title": "Charles Marinakis (Century 21 France) : Immo, les taux d'emprunt touchent les 4% - 03/12",
-     "date": "2026-12-03T07:24:56+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/0932d99b-8dc4-4204-a7f7-b455f77b37c5/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=0932d99b-8dc4-4204-a7f7-b455f77b37c5&category=Business%2CNews&episode_published_at=2026-12-03T07%3A24%3A57&episode_title=Charles+Marinakis+%28Century+21+France%29+%3A+Immo%2C+les+taux+d%27emprunt+touchent+les+4%25+-+03%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:09:04",
-     "desc": "Charles Marinakis, président de Century 21 France, était l'invité de Brigitte Boucher dans Good Morning Business, ce jeudi 3 décembre. Ils sont revenus sur la hausse des taux d’emprunt immobilier, qui atteignent 4% sur 25 ans, et ses conséquences sur le marché…"
+     "title": "Pascal Saint-Amans (Programme de recherche sur la compétitivité fiscale) : Surtaxe des grandes entreprises, solution budgétaire ? - 04/12",
+     "date": "2026-12-04T07:10:41+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/39712693-ba0b-4aac-be7b-8a99f5eebb62/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=39712693-ba0b-4aac-be7b-8a99f5eebb62&category=Business%2CNews&episode_published_at=2026-12-04T07%3A10%3A41&episode_title=Pascal+Saint-Amans+%28Programme+de+recherche+sur+la+comp%C3%A9titivit%C3%A9+fiscale%29+%3A+Surtaxe+des+grandes+entreprises%2C+solution+budg%C3%A9taire+%3F+-+04%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:09:33",
+     "desc": "Pascal Saint-Amans, co-dirigeant du programme de recherche sur la compétitivité fiscale de l'UE, était l'invité de Brigitte Boucher dans Good Morning Business, ce vendredi 4 décembre. Ils sont revenus sur l'impact de la surtaxe sur les grandes entreprises pour…"
     },
     {
-     "title": "L'Europe dans la guerre des puces, alerte sur les stocks de gaz... Le journal de l'éco du 3 décembre",
-     "date": "2026-12-03T07:16:49+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/0cdee18a-5874-4783-b882-fec4c1095eb8/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=0cdee18a-5874-4783-b882-fec4c1095eb8&category=Business%2CNews&episode_published_at=2026-12-03T07%3A16%3A49&episode_title=L%27Europe+dans+la+guerre+des+puces%2C+alerte+sur+les+stocks+de+gaz...+Le+journal+de+l%27%C3%A9co+du+3+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:09:32",
-     "desc": "Le journal de l'éco du 3 décembre 📆 Huit européens et Amazon se lancent dans la guerre des puces, Jensen Huang à la conquête de l'espace et les stocks de gaz en chute libre : c'est l'essentiel de l'actu éco du jour !"
+     "title": "La tribune éco : La France, l'autre championne de la mondialisation - 04/12",
+     "date": "2026-12-04T06:54:33+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/af41e71e-3897-4ed9-8e42-e16b13cf494a/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=af41e71e-3897-4ed9-8e42-e16b13cf494a&category=Business%2CNews&episode_published_at=2026-12-04T06%3A54%3A33&episode_title=La+tribune+%C3%A9co+%3A+La+France%2C+l%27autre+championne+de+la+mondialisation+-+04%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:04:34",
+     "desc": "Ce vendredi 4 décembre, retrouvez le replay de la tribune éco sur BFM Business."
     }
    ]
   },
@@ -446,6 +482,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "ROLLUP: Crypto Out of Time? | The NSA’s AI Warning | Crypto’s Race to Quantum Security | Elizabeth Warren Returns",
+     "date": "2026-12-04T11:30:00+00:00",
+     "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01M8ZBQDVT6YZE22ZB1901BP0X.mp3",
+     "duration": "3742",
+     "desc": "Bitcoin hits new cycle lows as AI threatens its cryptographic foundations. Ryan and David unpack the NSA’s urgent warning, which blockchains are prepared, and whether Bitcoin can upgrade before it’s too late. --- 📣NEAR | PRIVATE MONEY SUMMIT https://bankless.c…"
+    },
+    {
      "title": "Could AI Break Cryptography Before Quantum Computers? | Justin Drake",
      "date": "2026-12-02T11:40:00+00:00",
      "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01M8V7DQF1TSRK11PZ4S6H9287.mp3",
@@ -479,13 +522,6 @@
      "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01M8AGXA0G7TMHESVPF1GMY2MJ.mp3",
      "duration": "3384",
      "desc": "Bitcoin hits new lows as liquidity dries up and the AI bubble shows cracks. Ryan and David break down what’s driving the selloff, where the bottom could be, and whether AI poses an existential threat to crypto. --- 📣SPOTIFY PREMIUM RSS FEED | USE CODE: SPOTIFY…"
-    },
-    {
-     "title": "Your Coin Needs to Make Money, or Be Money | Tulip King",
-     "date": "2026-11-23T11:30:00+00:00",
-     "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01M83YVEJTZJCT18K6J91TDRC9.mp3",
-     "duration": "4981",
-     "desc": "Can the crypto market go nowhere for years while a handful of tokens outperform? Tulip King argues that a dot-com-style shakeout could leave weak legacy assets behind, while projects that function as money or return value to holders pull ahead. David Hoffman a…"
     }
    ]
   },
@@ -716,6 +752,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "Le Wall Street Journal décoche un gros uppercut à l'IA",
+     "date": "2026-12-04T06:54:42+00:00",
+     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/ae3f4b83-442f-4347-a0de-4f1d185dbde2.mp3?_=1796367324",
+     "duration": "08:10",
+     "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
+    },
+    {
      "title": "Jensen Huang pourrait-il prendre la porte une seconde fois ?",
      "date": "2026-12-03T07:05:19+00:00",
      "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/a64b77af-99e3-4c83-9589-3310c204054b.mp3?_=1796281570",
@@ -748,13 +791,6 @@
      "date": "2026-11-27T06:57:50+00:00",
      "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/fa500f8c-2351-4e82-b14e-f81742978b65.mp3?_=1795762730",
      "duration": "07:39",
-     "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
-    },
-    {
-     "title": "Les \"rachats à bon compte\" sauvent Wall Street in extremis",
-     "date": "2026-11-26T06:56:30+00:00",
-     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/ef5d38ed-6da5-4e20-aa8d-a05098334497.mp3?_=1795676242",
-     "duration": "07:23",
      "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
     }
    ]
@@ -868,9 +904,5 @@
    ]
   }
  ],
- "errors": [
-  "radio BFM Business : <urlopen error [Errno -2] Name or service not known>",
-  "radio Europe 1 : <urlopen error [Errno -2] Name or service not known>",
-  "radio Radio Classique : <urlopen error [Errno -2] Name or service not known>"
- ]
+ "errors": []
 }
