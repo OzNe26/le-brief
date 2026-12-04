@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T23:24:22+00:00",
+ "updatedAt": "2026-12-04T06:23:25+00:00",
  "assets": [
   {
    "id": "BTC",
@@ -7,32 +7,30 @@
    "type": "crypto",
    "source": "Binance",
    "data": {
-    "price": 59008.93,
+    "price": 51915.68,
     "ch": {
-     "1j": -1.1514780140551406,
-     "7j": -2.396837077502223,
-     "30j": -23.181459591751718,
-     "1an": -17.28090783221443
+     "1j": -1.7737444648531997,
+     "7j": -13.36282668954043,
+     "30j": -35.51168444901067,
+     "1an": -21.822306229076084
     },
-    "sma20": 61645.20849999999,
-    "sma50": 72010.55219999999,
-    "sma200": 71368.6717,
-    "rsi": 26.967920483589253,
-    "vol": 44.587748689204574,
-    "support": 55130.0,
-    "resistance": 71514.01,
+    "sma20": 60256.7455,
+    "sma50": 70825.8882,
+    "sma200": 71119.8477,
+    "rsi": 17.02829320531447,
+    "vol": 52.78061464372896,
+    "support": 50855.0,
+    "resistance": 66132.01,
     "hi52": 87395.67,
-    "lo52": 55130.0,
-    "score": -1,
-    "verdict": "Neutre",
+    "lo52": 50855.0,
+    "score": -3,
+    "verdict": "Baissier",
     "why": [
      "sous sa moyenne 50 jours",
      "sous sa moyenne 200 jours (tendance de fond négative)",
-     "RSI bas (27) : zone de survente, rebond technique possible"
+     "RSI bas (17) : zone de survente, rebond technique possible"
     ],
     "spark": [
-     77453.86,
-     80504.01,
      76088.01,
      75844.0,
      75867.59,
@@ -60,37 +58,39 @@
      60013.02,
      59612.76,
      59696.32,
-     59008.93
+     58934.83,
+     52853.16,
+     51915.68
     ]
    },
    "news": [
     {
-     "titre": "Fort rebond des bourses américaines : pourquoi le Bitcoin reste-t-il à la traîne ? Bilan transverse des marchés avant l…",
-     "source": "深潮TechFlow",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONlFrckIxZVBtbC03QWEzSlJtWFNSVEZEVm9qcEdTZjQ2YXBKSFcwNWhUQW1FSUpmQVE4cVZ2blVQZGE2RXl1VXdPNzFmY1haZFBIVDA0ZHpkSGlmZkJOZHlRNEhWaHBGMHVxdi01emlYOENVLVpNT2RJMmphS3NWTUpCTF84OGI2?oc=5",
-     "ts": "2026-12-02T02:02:53+00:00"
+     "titre": "Le bitcoin tombe à son plus bas en deux ans après un avertissement du gouvernement américain",
+     "source": "InfoBref",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lUC1fR1FnOEFnakhyV2hYS1JjVm1jNVpXYXlHRGI5VW5Obm1nWXZtVmNPXzFpSUo2MW5FbUtoYU5xTUFmY3V3QVQ4VUVWVnN3VTBzX2kxQUw4ZUdUNEZCRDFOaw?oc=5",
+     "ts": "2026-12-04T01:18:24+00:00"
     },
     {
-     "titre": "Coinbase réagit aux publications quantiques d'Anthropic : Bitcoin et Ethereum restent à l’abri",
-     "source": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb0xhaFVmbHNfM1FySVBFcHc4S0xyZFNkRTQ3SE16UWt4em1FMUdsVkpIODFxQVZ5T2VTTFlsTWZOcmdLNkRKV0Naem5kVWt3UUU3OWR4R18xYkpkVWg2VURFX1Z6ZzdPUUtMY05vOXRGb2NfZk9qdlgydEJ3b0lTR1BzN3pPVDFaV3c?oc=5",
-     "ts": "2026-12-02T01:36:17+00:00"
+     "titre": "NSA : une découverte secrète sur le chiffrement fait trembler la tech et le Bitcoin",
+     "source": "French Breaches",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZW9fNGljaV83M3BWLWVfa3FTM1RuMVU2S3NxR2xUcFFOWFpyUTdwbTFfQVRZcDBhM2l2SE9OOU9jY2x3QUdpbUZIU1VFVVc1aGtPbElFY2pEclc5Y1l4SmZTUmhPRm43R3hGN0J2UlhacVpaTGN1YWNzcXh5dGY1ZlViSTlfZW45dndrSmJn?oc=5",
+     "ts": "2026-12-04T01:04:00+00:00"
     },
     {
-     "titre": "Panique sur les ETF en novembre : Bitcoin, Ether, Solana, XRP classés",
-     "source": "Bitcoin News",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTlNpbk5BUlMzaTEzYU0yc1FhYnVzenFWSUhRX2RUa2gxbWItX3NZQmlxdlhCbDZkcWl6ODZIamlwV2p2Ni1zV29YcC1sOFBUY1BMQ1JMU1poNkdpTW1ITFplN0JERU9WM3hheUE4Tl9YWWtpdVYxNndXLXo1eEp1NExKZXNZVnR0aER1UzZUSThBVUZXamxQZHVnWVVMSGpSaDdyU3ZNTVg?oc=5",
-     "ts": "2026-12-02T01:32:51+00:00"
+     "titre": "Un directeur d’American Bitcoin achète des actions pour 269.082$",
+     "source": "Investing.com France",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUZMVEV2QzNVQlYySzZvWFE4ZGRFZHJlYUt6enBWb1VBYTMtTmZlZ2V1emRFWE00YjgzeHNsZm1rNDA2a2xHU1ZmXzlXdmNZNzNWa2lzS1J2TkIxMzA2UXlCLUhWbmxWM2FKUHljNDR6VFhtRVp3RUF3eXEyM1VWcWRRRlZ2NVhhMk9xbHFaT19FVVZadjFSZWQ1QXpuQWllQjlDeFRKY3YzVUpsZ21VSWtUd1FIWWk2VVJaOWktaTV4dFU?oc=5",
+     "ts": "2026-12-04T00:02:00+00:00"
     },
     {
-     "titre": "Avis juridiques Binance-Bitcoin : le cadre de l’ADGM",
-     "source": "NeoTeo",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWRCeXJmdnpSSkl5TGxEOGotTFlkNUZiekRXN2FEVE5jX2d3dVVucy0xM1BzNnB2YV9LZExfamw1c0xMNk0yODM0TTBEQnFvS0ttZmZUaFJFSWpWZUtVOGh1VmdCbmdiYnprVDVmU3JOaEhrWVpIa3JNcnhpbUQ3azVvUjRLNkN0RHpsS1dZRVE?oc=5",
-     "ts": "2026-12-02T01:28:42+00:00"
+     "titre": "Le trader légendaire GCR sort du silence sur Bitcoin après 2 ans",
+     "source": "BeInCrypto FR",
+     "url": "https://fr.beincrypto.com/gcr-bitcoin-krach-ia-craintes-quantique/",
+     "ts": "2026-12-03T23:47:47+00:00"
     }
    ],
    "logo": "logos/assets/btc.svg",
-   "text": "Le signal technique est mitigé : Bitcoin évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait -2,4 % et sur 30 jours -23,2 %. À surveiller : le support autour de 55 130 $ et la résistance vers 71 514 $ (plus bas et plus haut des 20 dernières séances). RSI bas (27) : zone de survente, rebond technique possible. Côté actu : « Fort rebond des bourses américaines : pourquoi le Bitcoin reste-t-il à la traîne ? Bilan transverse des marchés avant l… » (深潮TechFlow)."
+   "text": "La tendance technique est plutôt négative : Bitcoin évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait -13,4 % et sur 30 jours -35,5 %. À surveiller : le support autour de 50 855 $ et la résistance vers 66 132 $ (plus bas et plus haut des 20 dernières séances). RSI bas (17) : zone de survente, rebond technique possible. Côté actu : « Le bitcoin tombe à son plus bas en deux ans après un avertissement du gouvernement américain » (InfoBref)."
   },
   {
    "id": "ETH",
@@ -98,32 +98,30 @@
    "type": "crypto",
    "source": "Binance",
    "data": {
-    "price": 1647.06,
+    "price": 1555.79,
     "ch": {
-     "1j": -0.9894681158026386,
-     "7j": -2.693409742120356,
-     "30j": -26.904215613613868,
-     "1an": -24.064323980415125
+     "1j": -3.6340324318967387,
+     "7j": -6.417520812280452,
+     "30j": -35.8333917619741,
+     "1an": -21.927487140885717
     },
-    "sma20": 1723.148,
-    "sma50": 2069.7108,
-    "sma200": 2093.1920499999997,
-    "rsi": 28.397150784624046,
-    "vol": 63.29458001506379,
-    "support": 1538.0,
-    "resistance": 2021.11,
+    "sma20": 1696.7115000000001,
+    "sma50": 2035.8442000000002,
+    "sma200": 2087.7384,
+    "rsi": 23.100485388179166,
+    "vol": 57.5812162365074,
+    "support": 1480.0,
+    "resistance": 1866.89,
     "hi52": 2807.34,
-    "lo52": 1505.68,
+    "lo52": 1480.0,
     "score": -3,
     "verdict": "Baissier",
     "why": [
      "sous sa moyenne 50 jours",
      "sous sa moyenne 200 jours (tendance de fond négative)",
-     "RSI bas (28) : zone de survente, rebond technique possible"
+     "RSI bas (23) : zone de survente, rebond technique possible"
     ],
     "spark": [
-     2274.77,
-     2424.61,
      2238.01,
      2238.67,
      2240.24,
@@ -151,37 +149,39 @@
      1656.21,
      1665.49,
      1663.52,
-     1647.06
+     1647.16,
+     1614.46,
+     1555.79
     ]
    },
    "news": [
     {
-     "titre": "Coinbase réagit aux publications quantiques d'Anthropic : Bitcoin et Ethereum restent à l’abri",
-     "source": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb0xhaFVmbHNfM1FySVBFcHc4S0xyZFNkRTQ3SE16UWt4em1FMUdsVkpIODFxQVZ5T2VTTFlsTWZOcmdLNkRKV0Naem5kVWt3UUU3OWR4R18xYkpkVWg2VURFX1Z6ZzdPUUtMY05vOXRGb2NfZk9qdlgydEJ3b0lTR1BzN3pPVDFaV3c?oc=5",
-     "ts": "2026-12-02T01:36:17+00:00"
+     "titre": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations",
+     "source": "tmgm.com",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQTQ1OHlQcWsxOUw5bENYTXZNSFFnZXVSUmxaOUJmTTg4V19uUkZyd2FHUnVmeGZ3X2JxbVBmV3p1RUhRaUpxcDE4OVN4UFFpZE1oSWlaeHdSdkJFWjZhUEJ6ZDNpQ0RVRkZIRC11VFEtVkJkZTctNGRvTGwxREtYekllRVJqbDdhbk5DaXpXSE1kcUFBdzJNZWlMbEU1YVVsTGtHanB2VE9yVGwtaEg3bHJ6NVF4cUdLMkhjYTFmLXU5S3paVTFjZWd4Z3JxT25SclZ5MzJMTHlRMUNtUzVNX1ZsQy1RQWUyUmtV?oc=5",
+     "ts": "2026-12-04T01:47:46+00:00"
     },
     {
-     "titre": "Panique sur les ETF en novembre : Bitcoin, Ether, Solana, XRP classés",
-     "source": "Bitcoin News",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTlNpbk5BUlMzaTEzYU0yc1FhYnVzenFWSUhRX2RUa2gxbWItX3NZQmlxdlhCbDZkcWl6ODZIamlwV2p2Ni1zV29YcC1sOFBUY1BMQ1JMU1poNkdpTW1ITFplN0JERU9WM3hheUE4Tl9YWWtpdVYxNndXLXo1eEp1NExKZXNZVnR0aER1UzZUSThBVUZXamxQZHVnWVVMSGpSaDdyU3ZNTVg?oc=5",
-     "ts": "2026-12-02T01:32:51+00:00"
+     "titre": "Bitcoin, ETH, XRP font face à un mois de décembre décisif : ce qu’il faut surveiller",
+     "source": "Yahoo Finance France",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ2hlTExRMkJNRUowTzN4RW1Qd2xsQUdWTXQzaXhmVTQ3RDZZQ3dySmNuRHVFaU83WkZyaHVDTjFpTFpnOXl5VHBwRzZyVUx2TGluZGhZMDgxekVkNHNWMkY4TC1vOUpiQ2plbjhmVEJnX1dIQW5NYUg0WUg4enBRSjVka2NZQ00?oc=5",
+     "ts": "2026-12-03T22:05:08+00:00"
     },
     {
-     "titre": "Ethereum : Glamsterdam s’activera sur le testnet Hoodi le 15 décembre",
-     "source": "Cryptonaute",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yR3hZaHQyUzF6ckt3TDNianBxUWZCZ3RISVhGNUJiVGdKZWdrZUtLQm5YRVNLV3IzN2ZMQ3ZCelRRdl9vRi1xa0JGZGRiMGlqODZ2V2dwdklnQndLMWFtbC1oTEx6cFFtWVFrcVA0S2xCUQ?oc=5",
-     "ts": "2026-12-02T01:15:18+00:00"
+     "titre": "Quelles cryptomonnaies sont protégées de l’avancée de l’IA quantique ?",
+     "source": "BeInCrypto FR",
+     "url": "https://fr.beincrypto.com/cryptomonnaies-securisees-avancee-quantique-ia/",
+     "ts": "2026-12-03T20:08:22+00:00"
     },
     {
-     "titre": "L’ETF Ethereum de VanEck remplace OKX par Bybit dans son indice",
-     "source": "Investing.com France",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMllwRE9hNlF4WUlZb0hiUnZObkdLcC1hQkRjS1VjeThBZXZ4dlNqOFR1eWE0NUJLc05QQnBJZUpFdlhBVW80dmxkWmozYU1fZF9YV2J3M01nSmZyZkNZRUQ4Q2tXUEdqbmVNNUlXSjRocGoxRklpWC1wWV9jZ0dpSUgtUHc4SmtUdmRVVmtrdmpzTm5DV0J4QU1sZDQ2b29HYjBCa19Mbm9yQ3lhb0FyN1QzeFJxeGsz?oc=5",
-     "ts": "2026-12-01T23:08:00+00:00"
+     "titre": "Les gains de prix d’Ethereum, de Solana et de XRP ne sont pas garantis par l’adoption de la blockchain, avertit BlackRock",
+     "source": "Yahoo Finance France",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFg0SHY5VDBnS2MtcWlLWGNHRERkQ2Q3ZUJod2paWGdJYjktUWNHdy1qcEV0cG01dEpNWmNheXl4NzM4SjV4dURFUzRDN3pJR24zaWlGUV9HbGdtTDJRRFM3Z1dPZlNwUXBsMnVKd0lNWHNGR0pyb1hpYjYyMUhucVJaZDJBVy1meDRR?oc=5",
+     "ts": "2026-12-03T20:05:51+00:00"
     }
    ],
    "logo": "logos/assets/eth.svg",
-   "text": "La tendance technique est plutôt négative : Ethereum évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait -2,7 % et sur 30 jours -26,9 %. À surveiller : le support autour de 1 538 $ et la résistance vers 2 021 $ (plus bas et plus haut des 20 dernières séances). RSI bas (28) : zone de survente, rebond technique possible. Côté actu : « Coinbase réagit aux publications quantiques d'Anthropic : Bitcoin et Ethereum restent à l’abri » (BeInCrypto)."
+   "text": "La tendance technique est plutôt négative : Ethereum évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait -6,4 % et sur 30 jours -35,8 %. À surveiller : le support autour de 1 480 $ et la résistance vers 1 867 $ (plus bas et plus haut des 20 dernières séances). RSI bas (23) : zone de survente, rebond technique possible. Côté actu : « Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations » (tmgm.com)."
   },
   {
    "id": "SOL",
@@ -189,31 +189,30 @@
    "type": "crypto",
    "source": "Binance",
    "data": {
-    "price": 70.75,
+    "price": 67.17,
     "ch": {
-     "1j": -2.4003310801489763,
-     "7j": 0.39733219809847675,
-     "30j": -23.081104587953906,
-     "1an": -22.846237731733922
+     "1j": -2.3123909249563757,
+     "7j": -6.265699134803226,
+     "30j": -29.745842485095697,
+     "1an": -19.179400794128266
     },
-    "sma20": 71.8665,
-    "sma50": 86.92219999999999,
-    "sma200": 87.3527,
-    "rsi": 35.028259120626984,
-    "vol": 61.83526401361203,
-    "support": 64.87,
-    "resistance": 82.38,
+    "sma20": 71.2295,
+    "sma50": 85.4422,
+    "sma200": 87.17825,
+    "rsi": 29.62239955556528,
+    "vol": 60.38052566687377,
+    "support": 62.35,
+    "resistance": 78.48,
     "hi52": 124.95,
     "lo52": 60.13,
-    "score": -4,
+    "score": -3,
     "verdict": "Baissier",
     "why": [
      "sous sa moyenne 50 jours",
-     "sous sa moyenne 200 jours (tendance de fond négative)"
+     "sous sa moyenne 200 jours (tendance de fond négative)",
+     "RSI bas (30) : zone de survente, rebond technique possible"
     ],
     "spark": [
-     92.83,
-     95.61,
      89.33,
      90.13,
      89.81,
@@ -241,25 +240,39 @@
      71.39,
      72.57,
      72.49,
-     70.75
+     70.55,
+     68.76,
+     67.17
     ]
    },
    "news": [
     {
-     "titre": "Panique sur les ETF en novembre : Bitcoin, Ether, Solana, XRP classés",
-     "source": "Bitcoin News",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTlNpbk5BUlMzaTEzYU0yc1FhYnVzenFWSUhRX2RUa2gxbWItX3NZQmlxdlhCbDZkcWl6ODZIamlwV2p2Ni1zV29YcC1sOFBUY1BMQ1JMU1poNkdpTW1ITFplN0JERU9WM3hheUE4Tl9YWWtpdVYxNndXLXo1eEp1NExKZXNZVnR0aER1UzZUSThBVUZXamxQZHVnWVVMSGpSaDdyU3ZNTVg?oc=5",
-     "ts": "2026-12-02T01:32:51+00:00"
+     "titre": "Quelles cryptomonnaies sont protégées de l’avancée de l’IA quantique ?",
+     "source": "BeInCrypto FR",
+     "url": "https://fr.beincrypto.com/cryptomonnaies-securisees-avancee-quantique-ia/",
+     "ts": "2026-12-03T20:08:22+00:00"
     },
     {
-     "titre": "Le créateur d’un meme coin Solana a gagné 2 millions de dollars, les acheteurs ont payé le prix",
-     "source": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSXNCblRNTEpIV2Exc1k1eVFlb21BdVo4R3JobGxKdGNNMkhEMnRSUlJGYU1HenNRd3FvTUpxeGZDQ3htTi1BUVBKQTlHVUVvNUppT2ZUMDhoZW1hckl1QkhuOXBRN3lubERaa1Zab0RFNEhzNWJJUFFDalpxUUJMOWNqRUU3Qm9ZVk9QbGQ1Yk1uQQ?oc=5",
-     "ts": "2026-12-01T12:46:56+00:00"
+     "titre": "Les gains de prix d’Ethereum, de Solana et de XRP ne sont pas garantis par l’adoption de la blockchain, avertit BlackRock",
+     "source": "Yahoo Finance France",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFg0SHY5VDBnS2MtcWlLWGNHRERkQ2Q3ZUJod2paWGdJYjktUWNHdy1qcEV0cG01dEpNWmNheXl4NzM4SjV4dURFUzRDN3pJR24zaWlGUV9HbGdtTDJRRFM3Z1dPZlNwUXBsMnVKd0lNWHNGR0pyb1hpYjYyMUhucVJaZDJBVy1meDRR?oc=5",
+     "ts": "2026-12-03T20:05:51+00:00"
+    },
+    {
+     "titre": "L’alerte de la NSA fait passer le cours Solana sous 63 dollars : SOL va-t-il casser les 60 dollars ?",
+     "source": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yTWFqM2dKSU1wTTBNeUJKdmJtZU5yaUphb0lWLVQtOVhQdWNVNFNGVkZ6bVZXMElGb19TR19XNHBNRFNGa1VuSURJTWdSN3QzSkM1LWF5d1BkNURBUDlRS3BaOTNZWS1qemlfMW00cEdjcGlybmc?oc=5",
+     "ts": "2026-12-03T15:20:15+00:00"
+    },
+    {
+     "titre": "Solana annonce une protection post-quantique de ses actifs pour début 2027",
+     "source": "Cryptoast",
+     "url": "https://cryptoast.fr/solana-annonce-protection-post-quantique-actifs-pour-debut-2027/",
+     "ts": "2026-12-03T09:15:58+00:00"
     }
    ],
    "logo": "logos/assets/sol.svg",
-   "text": "La tendance technique est plutôt négative : Solana évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait +0,4 % et sur 30 jours -23,1 %. À surveiller : le support autour de 64,87 $ et la résistance vers 82,38 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « Panique sur les ETF en novembre : Bitcoin, Ether, Solana, XRP classés » (Bitcoin News)."
+   "text": "La tendance technique est plutôt négative : Solana évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait -6,3 % et sur 30 jours -29,7 %. À surveiller : le support autour de 62,35 $ et la résistance vers 78,48 $ (plus bas et plus haut des 20 dernières séances). RSI bas (30) : zone de survente, rebond technique possible. Côté actu : « Quelles cryptomonnaies sont protégées de l’avancée de l’IA quantique ? » (BeInCrypto FR)."
   },
   {
    "id": "XRP",
@@ -267,31 +280,30 @@
    "type": "crypto",
    "source": "Binance",
    "data": {
-    "price": 0.9289,
+    "price": 0.8389,
     "ch": {
-     "1j": -1.952712687354874,
-     "7j": -0.9595905746881295,
-     "30j": -25.69988801791714,
-     "1an": -34.33015199717215
+     "1j": -1.3754996473077874,
+     "7j": -11.59237011276214,
+     "30j": -35.72632546736132,
+     "1an": -36.720223278268094
     },
-    "sma20": 0.9466849999999999,
-    "sma50": 1.12853,
-    "sma200": 1.21484,
-    "rsi": 33.146232384309926,
-    "vol": 60.16804101470349,
-    "support": 0.86,
-    "resistance": 1.0439,
+    "sma20": 0.93481,
+    "sma50": 1.1089579999999999,
+    "sma200": 1.2093215,
+    "rsi": 23.768959340303695,
+    "vol": 63.338018144029675,
+    "support": 0.8313,
+    "resistance": 1.026,
     "hi52": 1.6999,
-    "lo52": 0.86,
-    "score": -4,
+    "lo52": 0.8313,
+    "score": -3,
     "verdict": "Baissier",
     "why": [
      "sous sa moyenne 50 jours",
-     "sous sa moyenne 200 jours (tendance de fond négative)"
+     "sous sa moyenne 200 jours (tendance de fond négative)",
+     "RSI bas (24) : zone de survente, rebond technique possible"
     ],
     "spark": [
-     1.2767,
-     1.3052,
      1.2072,
      1.179,
      1.164,
@@ -319,37 +331,39 @@
      0.9395,
      0.943,
      0.9474,
-     0.9289
+     0.9273,
+     0.8506,
+     0.8389
     ]
    },
    "news": [
     {
-     "titre": "Panique sur les ETF en novembre : Bitcoin, Ether, Solana, XRP classés",
-     "source": "Bitcoin News",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTlNpbk5BUlMzaTEzYU0yc1FhYnVzenFWSUhRX2RUa2gxbWItX3NZQmlxdlhCbDZkcWl6ODZIamlwV2p2Ni1zV29YcC1sOFBUY1BMQ1JMU1poNkdpTW1ITFplN0JERU9WM3hheUE4Tl9YWWtpdVYxNndXLXo1eEp1NExKZXNZVnR0aER1UzZUSThBVUZXamxQZHVnWVVMSGpSaDdyU3ZNTVg?oc=5",
-     "ts": "2026-12-02T01:32:51+00:00"
+     "titre": "Le Bitcoin chute à 52 000 $, l’ETH et le XRP perdent 6 % : l’IA est-elle « à la fois le problème et la solution » ?",
+     "source": "Yahoo Finance France",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZVdaNFlfazVoTHg2NWcxX0FOSWxXa0NaQkp1ZXI1dG5XTlZ5SE9BOEVKc29RZ2dQYzg1TjdXbW55ZHJ3R3Q2Yy1YTXdzV19FeG5hM2hLZThxWEpYaVpfRVNGRm00dzVOZnRJcXhVTURiNE9ZVGliS0d5SGZXMEJHX2o3ZVBvWkRvZnc?oc=5",
+     "ts": "2026-12-03T23:06:02+00:00"
     },
     {
-     "titre": "Le stablecoin de Ripple adossé au dollar dépasse son équivalent lié à Trump et prend 280 millions de dollars d’avance",
-     "source": "CoinDesk",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdDJYeW96MnhRaWlFcDUybmZMdEdDS2VNQ2YyREQta1hiQ3JDUWdOOVNWbjVxOU5wVzBnUV9CN3RYeTVDVXZkVTc3T0x0TlFyWk9JRUxBMWVNT0FDYTVacExXZWpKQ2JPNEkxd0VhWE1BcEJtVkVDbXBTdlV0QU1KbnBMLVdGSDB3c0NPX0lhRHlrV196c0g0Ym94WWlxR24zVWx6aDRDUGV3MlNtQm1ELUQ0dUpNdGVudzlFUV9seFpYaEw0LTBRNTlKdDVQb0dhaHc?oc=5",
-     "ts": "2026-12-01T15:06:18+00:00"
+     "titre": "Bitcoin, ETH, XRP font face à un mois de décembre décisif : ce qu’il faut surveiller",
+     "source": "Yahoo Finance France",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ2hlTExRMkJNRUowTzN4RW1Qd2xsQUdWTXQzaXhmVTQ3RDZZQ3dySmNuRHVFaU83WkZyaHVDTjFpTFpnOXl5VHBwRzZyVUx2TGluZGhZMDgxekVkNHNWMkY4TC1vOUpiQ2plbjhmVEJnX1dIQW5NYUg0WUg4enBRSjVka2NZQ00?oc=5",
+     "ts": "2026-12-03T22:05:08+00:00"
     },
     {
-     "titre": "XRP va-t-il répéter son schéma de décembre ? Il l'a respecté 6 fois sur 7",
-     "source": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ob2dNTEFSSnphdXZaWW9lLXN3VUI2WGV1UTM1VnBxRDY0dTZJZzlETEFVdjh0Mjd1UWs5Rnc0TERTMmtRZlNUU29FLTZlRWU1MFVlX3hTSjlYeERzdWtiM3Rhbk55OW8zTjdPZVZlOA?oc=5",
-     "ts": "2026-12-01T11:16:14+00:00"
+     "titre": "Quelles cryptomonnaies sont protégées de l’avancée de l’IA quantique ?",
+     "source": "BeInCrypto FR",
+     "url": "https://fr.beincrypto.com/cryptomonnaies-securisees-avancee-quantique-ia/",
+     "ts": "2026-12-03T20:08:22+00:00"
     },
     {
-     "titre": "Cryptomonnaies aujourd’hui : Bitcoin, Ethereum et XRP en quête d’un rebond à court terme",
-     "source": "www.tmgm.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVU81WXExZzg4bU91czhOdTB3MXo4VEh4WXVuSHYyMHpkQUdQaHZDbDAyWFgtaXF3MExyUmZoSlkySVo2WmZFTld5RDNXcndlMWpEcEwwOXNEaHUydFE3NmJoQVh5YnR5WFpzdDdVNFdRc1NpXzh2eF9pMEdSMWJiQTNEUUtMa1A4Uk5pci1jMEQzekVGSFYzTlFaQlZMRlAtLU5nUXlVMDRLRDRfRUlkUFZXVmZoYTRVc0xwbWhnNV8?oc=5",
-     "ts": "2026-12-01T10:18:26+00:00"
+     "titre": "Les gains de prix d’Ethereum, de Solana et de XRP ne sont pas garantis par l’adoption de la blockchain, avertit BlackRock",
+     "source": "Yahoo Finance France",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFg0SHY5VDBnS2MtcWlLWGNHRERkQ2Q3ZUJod2paWGdJYjktUWNHdy1qcEV0cG01dEpNWmNheXl4NzM4SjV4dURFUzRDN3pJR24zaWlGUV9HbGdtTDJRRFM3Z1dPZlNwUXBsMnVKd0lNWHNGR0pyb1hpYjYyMUhucVJaZDJBVy1meDRR?oc=5",
+     "ts": "2026-12-03T20:05:51+00:00"
     }
    ],
    "logo": "logos/assets/xrp.svg",
-   "text": "La tendance technique est plutôt négative : XRP évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait -1,0 % et sur 30 jours -25,7 %. À surveiller : le support autour de 0,8600 $ et la résistance vers 1,0439 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « Panique sur les ETF en novembre : Bitcoin, Ether, Solana, XRP classés » (Bitcoin News)."
+   "text": "La tendance technique est plutôt négative : XRP évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait -11,6 % et sur 30 jours -35,7 %. À surveiller : le support autour de 0,8313 $ et la résistance vers 1,0260 $ (plus bas et plus haut des 20 dernières séances). RSI bas (24) : zone de survente, rebond technique possible. Côté actu : « Le Bitcoin chute à 52 000 $, l’ETH et le XRP perdent 6 % : l’IA est-elle « à la fois le problème et la solution » ? » (Yahoo Finance France)."
   },
   {
    "id": "BNB",
@@ -357,31 +371,30 @@
    "type": "crypto",
    "source": "Binance",
    "data": {
-    "price": 559.45,
+    "price": 509.78,
     "ch": {
-     "1j": -1.143271133729129,
-     "7j": 0.9782863743840631,
-     "30j": -19.992849481587406,
-     "1an": -13.619800512614633
+     "1j": -1.8067647738654768,
+     "7j": -8.10138448226133,
+     "30j": -29.19623883665051,
+     "1an": -16.967179737763672
     },
-    "sma20": 568.2695,
-    "sma50": 656.3276,
-    "sma200": 651.35465,
-    "rsi": 34.234692884039674,
-    "vol": 48.04701997555375,
-    "support": 503.75,
-    "resistance": 658.65,
+    "sma20": 559.0835,
+    "sma50": 647.693,
+    "sma200": 650.03205,
+    "rsi": 23.810708321993715,
+    "vol": 51.175154321265715,
+    "support": 500.01,
+    "resistance": 599.72,
     "hi52": 809.99,
-    "lo52": 503.75,
-    "score": -2,
+    "lo52": 500.01,
+    "score": -3,
     "verdict": "Baissier",
     "why": [
      "sous sa moyenne 50 jours",
-     "sous sa moyenne 200 jours (tendance de fond négative)"
+     "sous sa moyenne 200 jours (tendance de fond négative)",
+     "RSI bas (24) : zone de survente, rebond technique possible"
     ],
     "spark": [
-     698.14,
-     719.99,
      689.72,
      693.67,
      696.2,
@@ -409,37 +422,39 @@
      555.1,
      554.72,
      565.92,
-     559.45
+     559.0,
+     519.16,
+     509.78
     ]
    },
    "news": [
     {
-     "titre": "Avis juridiques Binance-Bitcoin : le cadre de l’ADGM",
-     "source": "NeoTeo",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWRCeXJmdnpSSkl5TGxEOGotTFlkNUZiekRXN2FEVE5jX2d3dVVucy0xM1BzNnB2YV9LZExfamw1c0xMNk0yODM0TTBEQnFvS0ttZmZUaFJFSWpWZUtVOGh1VmdCbmdiYnprVDVmU3JOaEhrWVpIa3JNcnhpbUQ3azVvUjRLNkN0RHpsS1dZRVE?oc=5",
-     "ts": "2026-12-02T01:28:42+00:00"
+     "titre": "Binance affirme que « vos cryptomonnaies sont en sécurité » après la chute de 15 % du Bitcoin : que se passe-t-il ?",
+     "source": "Yahoo Finance France",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZXozdHI5LXZyZGdXbFlBdDlxRUhoSEtoMmdyOVRCMnc3RnlROV9zM3lTRFRuTVp2UGlxN3kwT0JJNllKVThNUmVYZ3VWSnlZZW9FZTVPNEdBZGZHSHpSMElnUEp2RnJkUUN5M0J0X3BLNHFGMEFPWEJIcUZFaFpuQ3k2M2cxenpjdk1iVFFxNnNONTA1ejB6bzZmZzh0LW5SaWxvVVZmRlA1Mmt6ajRTZFNOb2JKdw?oc=5",
+     "ts": "2026-12-03T18:35:04+00:00"
     },
     {
-     "titre": "Les retraits sur Binance à nouveau en baisse, les utilisateurs n’ont pas accès à leurs fonds",
-     "source": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMzlKZmp3ZFZnYkdTYTQ2R0FwN2RMaGIxRGotcGVyV1V6VEN3Y3M3VzluNVJpR25ZS0NoalZWWHQxWTBPUS05RTB5MWU0d1o3MXM2cVBES09YN3ZxZ1pRQXdES2hKQzVZTHBUMVotU1BzdkN5RE43MjBDekFQUUNkTA?oc=5",
-     "ts": "2026-12-01T21:11:15+00:00"
+     "titre": "Binance s'étend aux actions et aux ETF, intégrant le trading multi-actifs",
+     "source": "blockchain.news",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUlp2MnIwS0RvU1NGWnpqQmhHZFEtbVZrY25lMnpNSkUtTjZwclRURVhXWUVia2xyU2xrakZlU1ZocDlxbWxVdjN6R3RzRngweGh4cEx6cjJwNjVzd3pyQU5KM0tGS1Vmal9qWWlZR0p6dmpydk1hR285MllleUVGVHc2TTJOS0JnN0E?oc=5",
+     "ts": "2026-12-03T17:58:35+00:00"
     },
     {
-     "titre": "Piratage de Binance : un tribunal d’Abou Dhabi fixe six semaines pour restituer le butin, nouvel arrêt des retraits",
-     "source": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM0lxb0ZkVHlHMXY2dENKOUw4dmd5UkxnX1JaU2dqeTNwNGNQWnhSclYyeDVfTENtV2I2cnlyUEpjcnVQQjUxcHRtRUNSVUNpTmdVZE5YbkU2TzF3RE4tUGJPRy1oZTdPbWZNanR5WFUwM21wc2RFLXE4dnZkWU1FWGFLRnZBR202ZERRdA?oc=5",
-     "ts": "2026-12-01T19:34:07+00:00"
+     "titre": "Binance dévoile sa feuille de route post-quantique et se veut rassurant",
+     "source": "Cryptoast",
+     "url": "https://cryptoast.fr/binance-feuille-route-post-quantique-cz-bnb-chain/",
+     "ts": "2026-12-03T17:16:42+00:00"
     },
     {
-     "titre": "BNB progresse de +2,90 %, avec un turnover à 0,90x de la médiane selon les données de CMC",
-     "source": "CoinMarketCap",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BZkhHU0xkb3hXTlR4VTJBeDEzSWEyMG9Vdl8xdEx5MWRYM09KSjNJMnpIZlVTZXNxcVRzNC16R2RDdnhSQV95ZlQyZ1hUYVZXMmNuU2xIWmowYkVLZFh0c0Y3YjNySVRwVEEwNkdSMkR3T1hy?oc=5",
-     "ts": "2026-12-01T19:03:00+00:00"
+     "titre": "Bitcoin plonge à 52 000 $ : La peur cryptographique gagne le marché",
+     "source": "Cointribune",
+     "url": "https://www.cointribune.com/bitcoin-plonge-a-52-000-la-peur-cryptographique-gagne-le-marche/",
+     "ts": "2026-12-03T10:33:39+00:00"
     }
    ],
    "logo": "logos/assets/bnb.svg",
-   "text": "La tendance technique est plutôt négative : BNB évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait +1,0 % et sur 30 jours -20,0 %. À surveiller : le support autour de 503,75 $ et la résistance vers 658,65 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « Avis juridiques Binance-Bitcoin : le cadre de l’ADGM » (NeoTeo)."
+   "text": "La tendance technique est plutôt négative : BNB évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait -8,1 % et sur 30 jours -29,2 %. À surveiller : le support autour de 500,01 $ et la résistance vers 599,72 $ (plus bas et plus haut des 20 dernières séances). RSI bas (24) : zone de survente, rebond technique possible. Côté actu : « Binance affirme que « vos cryptomonnaies sont en sécurité » après la chute de 15 % du Bitcoin : que se passe-t-il ? » (Yahoo Finance France)."
   },
   {
    "id": "NVDA",
@@ -447,20 +462,20 @@
    "type": "action",
    "source": "Yahoo Finance",
    "data": {
-    "price": 151.72,
+    "price": 150.57,
     "ch": {
-     "1j": -3.159506112719468,
-     "7j": 20.8635397716761,
-     "30j": -29.911766459818566,
+     "1j": -0.757976015983719,
+     "7j": -8.773100747666785,
+     "30j": -32.166509360744946,
      "1an": null
     },
-    "sma20": 161.69650186157224,
-    "sma50": 197.92580167236326,
-    "sma200": 202.20740027770998,
-    "rsi": 39.69637967399314,
-    "vol": 104.51128099045532,
+    "sma20": 159.2185016784668,
+    "sma50": 196.42700180664062,
+    "sma200": 202.02035030517578,
+    "rsi": 39.21099094567551,
+    "vol": 103.95439203629265,
     "support": 124.5,
-    "resistance": 206.7899932861328,
+    "resistance": 196.25,
     "hi52": 243.3699951171875,
     "lo52": 124.5,
     "score": -4,
@@ -470,7 +485,6 @@
      "sous sa moyenne 200 jours (tendance de fond négative)"
     ],
     "spark": [
-     221.970001,
      212.210007,
      210.960007,
      216.0,
@@ -499,37 +513,38 @@
      150.490005,
      152.550003,
      156.669998,
-     151.72
+     151.720001,
+     150.57
     ]
    },
    "news": [
     {
-     "titre": "Lutnick refuse de témoigner au Sénat sur les contrôles d’exportation de puces Nvidia",
-     "source": "Investing.com FR",
-     "url": "https://fr.investing.com/news/stock-market-news/lutnick-refuse-de-temoigner-au-senat-sur-les-controles-dexportation-de-puces-nvidia-93CH-3718836",
-     "ts": "2026-12-02T01:30:26+00:00"
-    },
-    {
      "titre": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ",
      "source": "Boursorama",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
-     "ts": "2026-12-02T01:24:43+00:00"
+     "ts": "2026-12-04T00:12:05+00:00"
     },
     {
-     "titre": "La chronologie de Cerebras Systems s'étend de sa fondation à un partenariat pluriannuel avec Nvidia.",
-     "source": "fr.qz.com",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuQzZiREJVNHFnRm5QSGM4SUx1eDMwYWp4RFBzYkpxcHdvR0VyNXFFNURXNG1zOENhUk9ieGVhVnlNVGYyeDhWd24xR3NEd1lmUjR2ZDRvU091a3JVYTYtb0ViZ01TQW8?oc=5",
-     "ts": "2026-12-02T01:00:51+00:00"
+     "titre": "S&P 500 - Les actions en vue jeudi: Nvidia, Strategy, Cloudflare, Snowflake, Salesforce, Tesla, Kroger",
+     "source": "ABC Bourse",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWdUTHNvMHlYOFV0R3pNTjBVSGk1elZzSmhIdk5EenZ4QjlYY3lGRVVHSjJ6UEtUMEh5c0RmR3RiVXhMYy04akJyd2RnSGxvUDhOSWpCY1AwaS0yYmZub0VKUDgyV1R4MDJUalNkUldJbUNveDlZNE9xZjFCdm9RU0Rub2MxUlIwOEhhbW00Y0U3T0JJcUhuX1ZTNFVIanRCcjBVMlROX1diTXhLcDc2NTE5WHc?oc=5",
+     "ts": "2026-12-03T21:50:20+00:00"
     },
     {
-     "titre": "NVIDIA au GTC Washington 2026 : l’infrastructure IA s’intensifie",
-     "source": "Investing.com FR",
-     "url": "https://fr.investing.com/news/transcripts/nvidia-au-gtc-washington-2026--linfrastructure-ia-sintensifie-93CH-3718779",
-     "ts": "2026-12-01T23:17:20+00:00"
+     "titre": "Wall Street termine en ordre dispersé après l'interrogatoire musclé du directeur général de Nvidia par des sén",
+     "source": "Boursorama",
+     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPMGtzSXNvSENOblUtWXpEa2ZRTnZCNnZQZ1RwdFNKdFpGbUdSci1haUN4cnpSbUh5ZVNtYVVFME5ZM29hZEN1V0x6THV1cXhvd1ZPQi1OLXUwNVJOdTZZU3pPbDc4X2piLW5DOXcxQXU2dWNFdUlRLU9BeWVRdER2Sm0tYjM1cGxYSUxMaS13SFV2SWZDWWpNbWxFN1R6OUJ5OVZqRW5PV2ZoRTJRaDhibjdkRzNEUEg3elFKTjFfblRIc3pVWW5MRGJhRktuSmRFdVNsUnJSdFhiTXhYOEdLWjdhdXBMYnczV3QwbVhmdGE5d1p3Y19mX3R2amlsYnpQY013dU8yaUJ0bEtRX0V4eElackZhLUxUa0RsdEthRnNNck5TWS1lMWpYQ1dNNEQ3R1lv0gGzAkFVX3lxTE8wa3NJc29IQ05uVS1ZekRrZlFOdkI2dlBnVHB0U0p0WkZtR1JyLWFpQ3hyelJtSHllU21hVUUwTlkzb2FkQ3VXTHpMdXVxeG93Vk9CLU4tdTA1Uk51NllTek9sNzhfamItbkM5dzFBdTZ1Y0V1SVEtT0F5ZVF0RHZKbS1iMzVwbFhJTExpLXdIVXZJZkNZak1tbEU3VHo5Qnk5VmpFbk9XZmhFMlFoOGJuN2RHM0RQSDd6UUpOMV9uVEhzelVZbkxEYmFGS25KZEV1U2xSclJ0WGJNeFg4R0taN2F1cExidzNXdDBtWGZ0YTl3WndjX2ZfdHZqaWxielBjTXd1TzJpQnRsS1FfRXh4SVpyRmEtTFRrRGx0S2FGc01yTlNZLWUxalhDV000RDdHWW8?oc=5",
+     "ts": "2026-12-03T21:01:20+00:00"
+    },
+    {
+     "titre": "Wall Street termine en ordre dispersé après l’audition du directeur général de Nvidia par des sénateurs américains",
+     "source": "Zonebourse Suisse",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcWMzdUFyNGgwc3ZfNnVRWHFWbklxcFpBZmtDc0NHY1E2cWJSNGYwdEkzV19iajBZZkV4Mk5JU0JLQ1lZNUNYLWEzdXpvclJvVDVHTGNKZkFEY0MwaktPZV9wTG9jdmtIclpYLUNUVDVkTFJZTkxsQ0prSjN2V0hsNXRiazdyUlF6b21qZ1BSWXR6czdLN3VyVVVseklQZUcxVGI0eEtUcWVlZXNES0xkaWoySjBNQUl3THFjYTZoTEFnZ1h2WUdJbVNqX0wwSmVhbzVwY3hhMm5LVDJ3bTVMQ2xqYw?oc=5",
+     "ts": "2026-12-03T19:12:18+00:00"
     }
    ],
    "logo": "logos/assets/nvda.svg",
-   "text": "La tendance technique est plutôt négative : Nvidia évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait +20,9 % et sur 30 jours -29,9 %. À surveiller : le support autour de 124,50 $ et la résistance vers 206,79 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « Lutnick refuse de témoigner au Sénat sur les contrôles d’exportation de puces Nvidia » (Investing.com FR)."
+   "text": "La tendance technique est plutôt négative : Nvidia évolue sous sa moyenne 50 jours, sous sa moyenne 200 jours (tendance de fond négative). Sur 7 jours le cours fait -8,8 % et sur 30 jours -32,2 %. À surveiller : le support autour de 124,50 $ et la résistance vers 196,25 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ » (Boursorama)."
   },
   {
    "id": "AAPL",
@@ -537,18 +552,18 @@
    "type": "action",
    "source": "Yahoo Finance",
    "data": {
-    "price": 350.95,
+    "price": 346.85,
     "ch": {
-     "1j": -0.0683397704199451,
-     "7j": 2.449206708664553,
-     "30j": 3.3726067746686184,
+     "1j": -1.1682610241975366,
+     "7j": -0.638818224488491,
+     "30j": 0.8314223805397258,
      "1an": null
     },
-    "sma20": 351.2175012207031,
-    "sma50": 344.3016013183594,
-    "sma200": 306.19110009765626,
-    "rsi": 52.06548882118549,
-    "vol": 24.373163847162367,
+    "sma20": 351.0845013427735,
+    "sma50": 344.49820178222654,
+    "sma200": 306.6036001281738,
+    "rsi": 47.84419787943291,
+    "vol": 24.372924862265638,
     "support": 338.29998779296875,
     "resistance": 360.8299865722656,
     "hi52": 360.8299865722656,
@@ -560,7 +575,6 @@
      "au-dessus de sa moyenne 200 jours (tendance de fond positive)"
     ],
     "spark": [
-     343.98999,
      348.220001,
      347.730011,
      343.910004,
@@ -589,37 +603,32 @@
      358.540009,
      354.0,
      351.190002,
-     350.95
+     350.950012,
+     346.85
     ]
    },
    "news": [
     {
-     "titre": "Quels sont les trois smartphones que Frandroid recommande en décembre 2026 ?",
+     "titre": "Pourquoi l'action Apple baisse-t-elle aujourd'hui ?",
+     "source": "Invezz",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeG12RUhEaHRHZkt3d256bi1iN205SVFmOUFyVmN5TTlSUENpMmxqdlM2OUJpOHB1ZF9kcGMzRzNQV1pMLXYwSEdzcjU1aFMtMVdmdkdQWlNneExETG5GU0VqNmFEQTl1R3phZmNkSjRuUXNUdDFtN2t3bzNQeHk5alFMaFl3cmJHa05vME5HUGtHUXVlV19J?oc=5",
+     "ts": "2026-12-03T19:08:00+00:00"
+    },
+    {
+     "titre": "Quelles sont les meilleures apps iPhone, Mac et Apple Watch de 2026 selon Apple ?",
      "source": "Frandroid",
-     "url": "https://www.frandroid.com/marques/3348509_quels-sont-les-trois-smartphones-que-frandroid-recommande-en-decembre-2026",
-     "ts": "2026-12-01T18:58:00+00:00"
+     "url": "https://www.frandroid.com/marques/apple/3352501_quelles-sont-les-meilleures-apps-iphone-mac-et-apple-watch-de-2026-selon-apple",
+     "ts": "2026-12-03T17:13:30+00:00"
     },
     {
-     "titre": "Elle promettait d'améliorer votre connexion et la qualité de vos appels: restée six mois sur les kiosques applicatifs d'Apple et de Google, cette application cachait un malware qui vous espionnait",
-     "source": "BFMTV",
-     "url": "https://www.bfmtv.com/tech/cybersecurite/elle-promettait-d-ameliorer-votre-connexion-et-la-qualite-de-vos-appels-restee-six-mois-sur-les-kiosques-applicatifs-d-apple-et-de-google-cette-application-cachait-un-malware-qui-vous-espionnait_AV-202612010817.html",
-     "ts": "2026-12-01T18:18:06+00:00"
-    },
-    {
-     "titre": "On a testé le HomePod mini 2 : Apple mise tout sur l’audio, mais oublie l’IA chez les Européens",
-     "source": "Les Numériques",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSmNEcThIaTlFM0RUb3lKbkZsX2ZObTJhV2tkVEtoa25ZY0QwVkVfU2xVd1lMLWRiaVZQRVNOMWZxZ1ZFRjNEWVJQVUE5ZGt0VFVmaGxCNUg2Rlh6azZ6NGpHU0EyczlhSk02S0g5YTRJdTZWcVZkc01ZVl9hdGhZT1lQdjJfOTVUTUM2S3Rpdw?oc=5",
-     "ts": "2026-12-01T16:00:00+00:00"
-    },
-    {
-     "titre": "iPhone 18 et 18e : 9 gigaoctets de mémoire vive, mais pas assez pour la meilleure IA d’Apple",
-     "source": "Frandroid",
-     "url": "https://www.frandroid.com/marques/apple/3348461_iphone-18-et-18e-9-gigaoctets-de-memoire-vive-mais-pas-assez-pour-la-meilleure-ia-dapple",
-     "ts": "2026-12-01T13:55:50+00:00"
+     "titre": "Voici les 11 meilleures applications de 2026 selon Apple (notre chouchou a gagné)",
+     "source": "Numerama",
+     "url": "https://www.numerama.com/tech/2391157-voici-les-11-meilleures-applications-de-2026-selon-apple-notre-chouchou-a-gagne.html",
+     "ts": "2026-12-03T14:07:13+00:00"
     }
    ],
    "logo": "logos/assets/aapl.svg",
-   "text": "La tendance technique est plutôt positive : Apple évolue au-dessus de sa moyenne 50 jours, au-dessus de sa moyenne 200 jours (tendance de fond positive). Sur 7 jours le cours fait +2,4 % et sur 30 jours +3,4 %. À surveiller : le support autour de 338,30 $ et la résistance vers 360,83 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « Quels sont les trois smartphones que Frandroid recommande en décembre 2026 ? » (Frandroid)."
+   "text": "La tendance technique est plutôt positive : Apple évolue au-dessus de sa moyenne 50 jours, au-dessus de sa moyenne 200 jours (tendance de fond positive). Sur 7 jours le cours fait -0,6 % et sur 30 jours +0,8 %. À surveiller : le support autour de 338,30 $ et la résistance vers 360,83 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « Pourquoi l'action Apple baisse-t-elle aujourd'hui ? » (Invezz)."
   },
   {
    "id": "TSLA",
@@ -627,30 +636,29 @@
    "type": "action",
    "source": "Yahoo Finance",
    "data": {
-    "price": 424.59,
+    "price": 424.76,
     "ch": {
-     "1j": 0.030629163534623416,
-     "7j": 22.777743047680723,
-     "30j": 13.614837630328092,
+     "1j": 0.040039488347742846,
+     "7j": 10.195612882303994,
+     "30j": 9.907625083021765,
      "1an": null
     },
-    "sma20": 385.01499957275394,
-    "sma50": 380.7307990234375,
-    "sma200": 381.09294908447265,
-    "rsi": 62.656973846160746,
-    "vol": 65.10336928954287,
+    "sma20": 386.99349926757816,
+    "sma50": 381.62359904785154,
+    "sma200": 381.160149029541,
+    "rsi": 62.701828498172986,
+    "vol": 64.5322143937141,
     "support": 338.1499938964844,
-    "resistance": 427.8550109863281,
+    "resistance": 430.5,
     "hi52": 498.8299865722656,
     "lo52": 297.3800048828125,
-    "score": 2,
+    "score": 4,
     "verdict": "Haussier",
     "why": [
      "au-dessus de sa moyenne 50 jours",
      "au-dessus de sa moyenne 200 jours (tendance de fond positive)"
     ],
     "spark": [
-     386.470001,
      374.579987,
      372.220001,
      391.619995,
@@ -679,31 +687,32 @@
      400.0,
      413.730011,
      424.459991,
-     424.59
+     424.589996,
+     424.76
     ]
    },
    "news": [
     {
-     "titre": "Guerre mondiale, superintelligence : pour assurer la survie de l’humanité, Elon Musk propose de stocker «tout le savoir de la Terre» dans l’espace",
-     "source": "Le Figaro",
-     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNQjlMdlVXQlZQQVJaS0ctRGxDdmowOXBVMkZOUnJSQ1lFOTA4UUEyQ1pTdzZRb01pUGRHczdYSU1FN0V4a3dtcUk0X3JvM056TjF1R3UyaGZrZnQ0YzBsYkFBU0RVSXVPLWdSV1M5MFljZHlTTDc4ZmFQR3Z6cnpfTkh4TG9GYW9aaHZOY09DRk5Ia2NhQlRLcXNQTUw5NWlEVEZpZWZyQVpuNmE1YWtJenVkaTFYRFlUOHQ1MC1Zb1p2WnRnVFdUQTQtaFlBRDMyOUdiT1hRWmVGOFRaWjB1eFpqZXUyaDFneU02V0poNGhiVEtXZFZYZTl6TWh3SDN4Y3hFM2ZKTU1NYUs5b0dQU0hkc28wNVdsbmlB?oc=5",
-     "ts": "2026-12-01T20:25:10+00:00"
+     "titre": "S&P 500 - Les actions en vue jeudi: Nvidia, Strategy, Cloudflare, Snowflake, Salesforce, Tesla, Kroger",
+     "source": "ABC Bourse",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWdUTHNvMHlYOFV0R3pNTjBVSGk1elZzSmhIdk5EenZ4QjlYY3lGRVVHSjJ6UEtUMEh5c0RmR3RiVXhMYy04akJyd2RnSGxvUDhOSWpCY1AwaS0yYmZub0VKUDgyV1R4MDJUalNkUldJbUNveDlZNE9xZjFCdm9RU0Rub2MxUlIwOEhhbW00Y0U3T0JJcUhuX1ZTNFVIanRCcjBVMlROX1diTXhLcDc2NTE5WHc?oc=5",
+     "ts": "2026-12-03T21:50:20+00:00"
     },
     {
-     "titre": "« Les Horizons disparus » : saccager la Terre pour aller sur Mars",
-     "source": "Le Monde Culture",
-     "url": "https://www.lemonde.fr/culture/article/2026/12/01/les-horizons-disparus-saccager-la-terre-pour-aller-sur-mars_6817261_3246.html",
-     "ts": "2026-12-01T17:30:03+00:00"
+     "titre": "S&P 500 - Les actions à suivre jeudi: Nvidia, Strategy, Cloudflare, Snowflake, Salesforce, Tesla, Kroger",
+     "source": "ABC Bourse",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeGRoQzI2b1VGUmNSLXVOYmJvZDUxeHJWM2NFSzRMbER2QTdaaG5EQjd4VjdKM0tlYURTX0FYZk0teDNxZHhsMzduX2FoeVNlZ1lMX256V0RaeUhyLWYwaHdLbFpubTJjdmVpZzFkdDRLSVhqVWo3MFlCNDhGY3c0ZUlrWmhneFhnaThrTno5Yk5kcm1abnJIYUxXNWNHX01hVDNBazU4Y2VUdGpsNmFtQXM3R3U?oc=5",
+     "ts": "2026-12-03T15:01:32+00:00"
     },
     {
-     "titre": "Déchets spatiaux et boules de feu : dans le golfe du Mexique, l’impact des fusées d’Elon Musk inquiète les défenseurs de l’environnement",
-     "source": "Le Monde International",
-     "url": "https://www.lemonde.fr/planete/article/2026/12/01/dechets-spatiaux-et-boules-de-feu-dans-le-golfe-du-mexique-l-impact-des-fusees-d-elon-musk-inquiete-les-defenseurs-de-l-environnement_6817211_3244.html",
-     "ts": "2026-12-01T13:30:12+00:00"
+     "titre": "Tesla abandonnerait sa puce AI4.5 : ses voitures n’ont plus de nouvel ordinateur en vue",
+     "source": "Frandroid",
+     "url": "https://www.frandroid.com/marques/tesla/3352715_tesla-abandonnerait-sa-puce-ai4-5-ses-voitures-nont-plus-de-nouvel-ordinateur-en-vue",
+     "ts": "2026-12-03T18:58:18+00:00"
     }
    ],
    "logo": "logos/assets/tsla.svg",
-   "text": "La tendance technique est plutôt positive : Tesla évolue au-dessus de sa moyenne 50 jours, au-dessus de sa moyenne 200 jours (tendance de fond positive). Sur 7 jours le cours fait +22,8 % et sur 30 jours +13,6 %. À surveiller : le support autour de 338,15 $ et la résistance vers 427,86 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « Guerre mondiale, superintelligence : pour assurer la survie de l’humanité, Elon Musk propose de stocker «tout le savoir de la Terre» dans l’espace » (Le Figaro)."
+   "text": "La tendance technique est plutôt positive : Tesla évolue au-dessus de sa moyenne 50 jours, au-dessus de sa moyenne 200 jours (tendance de fond positive). Sur 7 jours le cours fait +10,2 % et sur 30 jours +9,9 %. À surveiller : le support autour de 338,15 $ et la résistance vers 430,50 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « S&P 500 - Les actions en vue jeudi: Nvidia, Strategy, Cloudflare, Snowflake, Salesforce, Tesla, Kroger » (ABC Bourse)."
   },
   {
    "id": "MSFT",
@@ -711,20 +720,20 @@
    "type": "action",
    "source": "Yahoo Finance",
    "data": {
-    "price": 476.54,
+    "price": 467.11,
     "ch": {
-     "1j": 0.22715024698853892,
-     "7j": -1.6469886061701078,
-     "30j": -10.402917183737081,
+     "1j": -1.9788492835503324,
+     "7j": -5.155329949238574,
+     "30j": -12.353881358286722,
      "1an": null
     },
-    "sma20": 509.73199572753913,
-    "sma50": 518.369399243164,
-    "sma200": 446.5234989501953,
-    "rsi": 34.87540636868603,
-    "vol": 32.62126489562343,
-    "support": 468.06500244140625,
-    "resistance": 559.1500244140625,
+    "sma20": 505.29749676513677,
+    "sma50": 517.6997994873047,
+    "sma200": 446.8610489624023,
+    "rsi": 31.766419830000288,
+    "vol": 32.90072178314469,
+    "support": 465.510009765625,
+    "resistance": 557.6199951171875,
     "hi52": 559.1500244140625,
     "lo52": 349.20001220703125,
     "score": 0,
@@ -734,7 +743,6 @@
      "au-dessus de sa moyenne 200 jours (tendance de fond positive)"
     ],
     "spark": [
-     532.950012,
      521.080017,
      524.51001,
      532.599976,
@@ -763,25 +771,13 @@
      492.850006,
      487.200012,
      475.459991,
-     476.54
+     476.540009,
+     467.11
     ]
    },
-   "news": [
-    {
-     "titre": "Anthropic veut protéger ses modèles d'IA d'utilisateurs abusifs au cas où ils approcheraient de la conscience: Microsoft trouve le sujet \"dangereux\" et l'approche \"erronée\"",
-     "source": "BFMTV",
-     "url": "https://www.bfmtv.com/tech/intelligence-artificielle/anthropic-veut-proteger-ses-modeles-d-ia-d-utilisateurs-abusifs-au-cas-ou-ils-approcheraient-de-la-conscience-microsoft-trouve-le-sujet-dangereux-et-l-approche-erronee_AV-202612010833.html",
-     "ts": "2026-12-01T18:38:52+00:00"
-    },
-    {
-     "titre": "Arkane Lyon : Microsoft écarte Ubisoft et aurait trouvé un autre acheteur pour le studio de Blade",
-     "source": "Frandroid",
-     "url": "https://www.frandroid.com/produits-android/console/3349305_arkane-lyon-microsoft-ecarte-ubisoft-et-aurait-trouve-un-autre-acheteur-pour-le-studio-de-blade",
-     "ts": "2026-12-01T17:34:53+00:00"
-    }
-   ],
+   "news": [],
    "logo": "logos/assets/msft.svg",
-   "text": "Le signal technique est mitigé : Microsoft évolue sous sa moyenne 50 jours, au-dessus de sa moyenne 200 jours (tendance de fond positive). Sur 7 jours le cours fait -1,6 % et sur 30 jours -10,4 %. À surveiller : le support autour de 468,07 $ et la résistance vers 559,15 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « Anthropic veut protéger ses modèles d'IA d'utilisateurs abusifs au cas où ils approcheraient de la conscience: Microsoft trouve le sujet \"dangereux\" et l'approche \"erronée\" » (BFMTV)."
+   "text": "Le signal technique est mitigé : Microsoft évolue sous sa moyenne 50 jours, au-dessus de sa moyenne 200 jours (tendance de fond positive). Sur 7 jours le cours fait -5,2 % et sur 30 jours -12,4 %. À surveiller : le support autour de 465,51 $ et la résistance vers 557,62 $ (plus bas et plus haut des 20 dernières séances)."
   },
   {
    "id": "AMZN",
@@ -789,18 +785,18 @@
    "type": "action",
    "source": "Yahoo Finance",
    "data": {
-    "price": 262.47,
+    "price": 258.78,
     "ch": {
-     "1j": -0.003813999508184285,
-     "7j": 6.340649951939947,
-     "30j": -0.06092406801875283,
+     "1j": -1.4058754156824005,
+     "7j": 1.3273818937519888,
+     "30j": -1.3682948446845256,
      "1an": null
     },
-    "sma20": 260.05499871826174,
-    "sma50": 255.50539975585937,
-    "sma200": 246.9520499359131,
-    "rsi": 53.747536835001114,
-    "vol": 42.21386904927772,
+    "sma20": 259.692498840332,
+    "sma50": 255.69559969482424,
+    "sma200": 247.22199997558593,
+    "rsi": 51.03804305111964,
+    "vol": 42.40562243848869,
     "support": 235.9600067138672,
     "resistance": 275.3399963378906,
     "hi52": 287.20001220703125,
@@ -812,7 +808,6 @@
      "au-dessus de sa moyenne 200 jours (tendance de fond positive)"
     ],
     "spark": [
-     262.369995,
      250.380005,
      248.0,
      249.089996,
@@ -841,37 +836,32 @@
      254.119995,
      258.73999,
      262.480011,
-     262.47
+     262.470001,
+     258.78
     ]
    },
    "news": [
     {
-     "titre": "Amazon lance les Discovery Labs avec 100M$ pour l’IA et la robotique",
-     "source": "Investing.com FR",
-     "url": "https://fr.investing.com/news/company-news/amazon-lance-les-discovery-labs-avec-100m-pour-lia-et-la-robotique-93CH-3718795",
-     "ts": "2026-12-01T23:49:31+00:00"
+     "titre": "Gautier Cloix (H Company) : H Company mise sur le cloud souverain d'AWS - 03/12",
+     "source": "BFMTV",
+     "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-gautier-cloix-h-company-h-company-mise-sur-le-cloud-souverain-d-aws-03-12_VN-202612030877.html",
+     "ts": "2026-12-03T20:14:22+00:00"
     },
     {
-     "titre": "S&P 500 - Les actions à suivre mardi: Nvidia, Bloom Energy, Intel, Marvell, Amazon, Ford, Nvidia, Cerebras",
-     "source": "ABC Bourse",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDRDT1RhM3F5Q0hqQ1M4OU5IcGgyTTVsZXlreHVIZV90WTBLV2YxSTloeXNLTUZZa0o5RTFjWGJpYTFPM2RrUlllSnRjU2JXMHNHV2x1VEF6RllvMnRDZE0xazI5TnlHNldFbmk3T3pzaElXb2Q4RGRCcHBTVTBMSHJsYnV6bWN0NjhBWDZTZDU0VkxKbTluekJheGpEVjdaLWlUa3p5bVlGTTlYNi1leDhUbHE?oc=5",
-     "ts": "2026-12-01T15:12:41+00:00"
+     "titre": "Un contrat à 120 vols et une fusée géante qui n’a jamais décollé : le pari d’Amazon Leo pour rattraper Starlink",
+     "source": "Numerama",
+     "url": "https://www.numerama.com/sciences/2391201-un-contrat-a-120-vols-et-une-fusee-geante-qui-na-jamais-decolle-le-pari-damazon-leo-pour-rattraper-starlink.html",
+     "ts": "2026-12-03T18:04:27+00:00"
     },
     {
-     "titre": "L’action Amazon chute après une offre d’obligations convertibles de 13 milliards $",
-     "source": "Investing.com France",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQelA2NTN3aFVTWVhaYWpNQW9YaUtyTTJaWU9MOXhXM1BYd2c0VVRyeE1ua09ENHJjRFkxdXE3MFpkbDVOOGlMUHg1cHcwUlhyWEVxSk1uMGVhUHBmTEVRUFhRTk95M3dLRTY4MTNqYmhHX1NvcmlQa0hraHJVZXJzRzJMa1lIUldLekVzS1U2b0MyTm9uczlEQ2FFMmo1SHAzeDhjNF9fM1htb2dic0R3alg3OVpobjZyU2hpYXEtSnFZeWEtYWtGamtIRjMzQlphYzhRRkNGNA?oc=5",
-     "ts": "2026-12-01T14:24:00+00:00"
-    },
-    {
-     "titre": "L'Amazonie brésilienne a enregistré en novembre son plus grand nombre d'incendies depuis vingt ans",
-     "source": "franceinfo",
-     "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/l-amazonie-bresilienne-a-enregistre-en-novembre-son-plus-grand-nombre-d-incendies-depuis-vingt-ans_8310123.html#xtor=RSS-3-[lestitres]",
-     "ts": "2026-12-01T21:53:39+00:00"
+     "titre": "Meta Glasses Adventurer : ces lunettes connectées avec Meta AI ont droit à une remise de 18 %",
+     "source": "Frandroid",
+     "url": "https://www.frandroid.com/bons-plans/3352433_meta-glasses-adventurer-ces-lunettes-connectees-avec-meta-ai-ont-droit-a-une-remise-de-18",
+     "ts": "2026-12-03T17:25:00+00:00"
     }
    ],
    "logo": "logos/assets/amzn.svg",
-   "text": "La tendance technique est plutôt positive : Amazon évolue au-dessus de sa moyenne 50 jours, au-dessus de sa moyenne 200 jours (tendance de fond positive). Sur 7 jours le cours fait +6,3 % et sur 30 jours -0,1 %. À surveiller : le support autour de 235,96 $ et la résistance vers 275,34 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « Amazon lance les Discovery Labs avec 100M$ pour l’IA et la robotique » (Investing.com FR)."
+   "text": "La tendance technique est plutôt positive : Amazon évolue au-dessus de sa moyenne 50 jours, au-dessus de sa moyenne 200 jours (tendance de fond positive). Sur 7 jours le cours fait +1,3 % et sur 30 jours -1,4 %. À surveiller : le support autour de 235,96 $ et la résistance vers 275,34 $ (plus bas et plus haut des 20 dernières séances). Côté actu : « Gautier Cloix (H Company) : H Company mise sur le cloud souverain d'AWS - 03/12 » (BFMTV)."
   }
  ],
  "errors": [],
@@ -884,48 +874,48 @@
    "style": "Le prudent",
    "emoji": "🛡️",
    "modele": "gemini-3.1-flash-live-preview",
-   "updatedAt": "2026-12-02T23:24:41+00:00",
-   "global": "Le marché actuel montre des signes de faiblesse marqués, avec de nombreux actifs évoluant sous leur moyenne mobile à 200 jours, ce qui incite à la plus grande prudence. La volatilité reste élevée sur les crypto-actifs, tandis que les actions technologiques affichent des tendances divergentes. Face à cette incertitude et aux récentes corrections, il est crucial de rester défensif et de ne pas céder aux rebonds de court terme.",
+   "updatedAt": "2026-12-04T06:23:41+00:00",
+   "global": "Le marché actuel montre des signes de faiblesse marqués, la majorité des actifs, notamment technologiques et cryptos, évoluant sous leur moyenne mobile à 200 jours, signalant une tendance de fond baissière. La volatilité est élevée et les récentes chutes de prix, accompagnées de nouvelles anxiogènes, incitent à la plus grande prudence. Face à cette instabilité et à des signaux incertains, la préservation du capital doit rester la priorité absolue.",
    "assets": {
     "BTC": {
-     "avis": "Mon avis : La tendance de fond est clairement baissière, le cours se situant sous sa moyenne mobile à 200 jours, avec une forte correction sur un mois. Malgré un RSI bas indiquant une possible survente, l'incertitude domine et le support des 55130 USD doit être surveillé.",
+     "avis": "Mon avis : Le Bitcoin subit une correction sévère, s'enfonçant sous sa moyenne mobile à 200 jours avec une forte volatilité. Les craintes liées à la sécurité et aux avertissements gouvernementaux pèsent lourdement sur le sentiment à court terme.",
      "tendance": "baissier"
     },
     "ETH": {
-     "avis": "Mon avis : Ethereum affiche une configuration graphique inquiétante, sous ses moyennes mobiles de 50 et 200 jours, avec une volatilité très élevée. La panique récente sur les ETF renforce le sentiment négatif, rendant toute anticipation de rebond prématurée.",
+     "avis": "Mon avis : Ethereum affiche une configuration graphique dégradée, similaire au reste du marché crypto, sous ses moyennes mobiles clés. Malgré un léger rebond technique, la prudence reste de mise face aux risques technologiques évoqués.",
      "tendance": "baissier"
     },
     "SOL": {
-     "avis": "Mon avis : Bien que stable sur une semaine, l'actif reste sous sa moyenne mobile à 200 jours et subit une forte baisse mensuelle. La forte volatilité et les actualités anecdotiques sur les meme coins invitent à la méfiance.",
+     "avis": "Mon avis : La tendance de fond sur Solana est clairement orientée à la baisse, le cours se situant bien en dessous de sa moyenne à 200 jours. La forte volatilité et les doutes sur l'adoption future invitent à rester à l'écart.",
      "tendance": "baissier"
     },
     "XRP": {
-     "avis": "Mon avis : La tendance baissière est lourde, confirmée par un cours nettement sous la MM200 et une performance annuelle très négative. L'actualité sur le stablecoin ne compense pas la pression vendeuse.",
+     "avis": "Mon avis : XRP présente la performance annuelle la plus faible de notre suivi et reste sous pression, loin de ses moyennes mobiles. Le signal est franchement baissier et le contexte global n'offre pas de soutien.",
      "tendance": "baissier"
     },
     "BNB": {
-     "avis": "Mon avis : Le BNB n'échappe pas à la tendance baissière globale sous la MM200, malgré une légère hausse hebdomadaire. Les informations concernant les difficultés de retraits pour les utilisateurs sont un signal de risque opérationnel majeur à ne pas négliger.",
+     "avis": "Mon avis : BNB n'échappe pas à la tendance baissière générale et évolue sous sa moyenne mobile à 200 jours. Les déclarations rassurantes de la plateforme ne suffisent pas à contrer la pression vendeuse actuelle.",
      "tendance": "baissier"
     },
     "NVDA": {
-     "avis": "Mon avis : Malgré un fort rebond hebdomadaire, l'action reste sous sa moyenne mobile à 200 jours et affiche une volatilité extrême de 105%. La prudence est de mise face à cette instabilité et aux incertitudes sur les contrôles d'exportation.",
+     "avis": "Mon avis : Nvidia connaît une correction brutale, cassant sa moyenne mobile à 200 jours dans un contexte de volatilité extrême. Cela illustre le risque inhérent aux valeurs ayant connu un emballement récent.",
      "tendance": "baissier"
     },
     "AAPL": {
-     "avis": "Mon avis : Apple montre une résilience notable, se maintenant au-dessus de sa moyenne mobile à 200 jours avec une volatilité modérée. C'est l'un des rares actifs à conserver une tendance de fond haussière dans ce contexte.",
-     "tendance": "haussier"
-    },
-    "TSLA": {
-     "avis": "Mon avis : La récente envolée du cours et un RSI élevé indiquent un possible emballement, bien que la tendance de fond soit repassée légèrement haussière. La forte volatilité et les actualités sur les projets futurs d'Elon Musk rendent l'actif imprévisible.",
+     "avis": "Mon avis : Apple fait preuve de résilience en se maintenant au-dessus de sa moyenne mobile à 200 jours, contrairement à ses pairs. Toutefois, la faible progression récente et la volatilité ambiante appellent à la vigilance.",
      "tendance": "neutre"
     },
+    "TSLA": {
+     "avis": "Mon avis : Tesla se distingue avec une tendance haussière de court terme et un cours au-dessus de sa moyenne mobile à 200 jours. Attention toutefois à l'emballement rapide et à la forte volatilité de ce titre.",
+     "tendance": "haussier"
+    },
     "MSFT": {
-     "avis": "Mon avis : L'action corrige sur un mois et se rapproche de son support, tout en restant au-dessus de sa MM200. La tendance de fond reste haussière, mais la prudence s'impose face à la récente faiblesse.",
+     "avis": "Mon avis : Bien qu'au-dessus de sa moyenne à 200 jours, Microsoft montre des signes de faiblesse à court terme sous la pression du secteur. La tendance de fond reste haussière, mais la prudence est nécessaire face à la correction actuelle.",
      "tendance": "neutre"
     },
     "AMZN": {
-     "avis": "Mon avis : Amazon maintient une tendance haussière, évoluant au-dessus de ses moyennes mobiles de 50 et 200 jours. La volatilité est contenue, ce qui en fait une valeur relativement stable dans le contexte actuel.",
-     "tendance": "haussier"
+     "avis": "Mon avis : Amazon oscille autour de ses moyennes mobiles avec une volatilité modérée, affichant une relative stabilité. Le signal reste incertain et ne montre pas de direction claire à long terme.",
+     "tendance": "neutre"
     }
    }
   },
@@ -936,48 +926,48 @@
    "style": "Le technicien",
    "emoji": "📐",
    "modele": "ministral-14b-latest",
-   "updatedAt": "2026-12-02T23:25:03+00:00",
-   "global": "Le marché reste sous pression court terme avec une correction généralisée depuis plusieurs semaines, surtout sur les actifs tech et crypto. Les moyennes mobiles 50 et 200 jours agissent comme résistances claires, et le momentum est globalement négatif, malgré quelques exceptions comme Tesla ou Amazon en rebond. Les RSI bas (surtout sous 30) sur les crypto et NVDA signalent un potentiel de rebond technique, mais sans confirmation claire. Les supports récents sont testés, avec un risque de cassure si la volatilité persiste. À surveiller : la réaction des volumes et les actualités sectorielles (IA, régulation crypto). Les actualités (ETF, régulation, IA) créent du bruit, mais le marché semble plus guidé par la dynamique technique que par les fondamentaux à court terme. Les actions tech américaines résistent mieux que les crypto, mais restent sous tension structurelle.",
+   "updatedAt": "2026-12-04T06:24:10+00:00",
+   "global": "Le marché affiche une dynamique baissière généralisée sur le court terme, avec une pression vendeuse marquée sur les cryptos (surtout BTC et XRP) et une correction plus modérée sur les techs. Les moyennes mobiles 50 et 200 jours agissent comme résistances claires, tandis que les RSI en territoire oversold (sauf TSLA) suggèrent un potentiel de rebond technique. L'actualité géopolitique (avertissements américains, craintes quantiques) pèse lourdement sur les actifs risqués, mais les supports récents pourraient limiter les chutes. Attention aux volumes élevés sur les cryptos, signe de tension. Les actifs techs comme NVDA et MSFT restent sous pression malgré des fondamentaux solides, tandis que TSLA montre une résistance relative avec un momentum positif à court terme. Les cryptos, déjà en sous-performance annuelle, pourraient subir une correction supplémentaire avant un éventuel rebond technique. Le mois de décembre s'annonce décisif, avec un risque de liquidations accrues en cas de nouvelle baisse.",
    "assets": {
     "BTC": {
-     "avis": "Mon avis : Bitcoin reste coincé dans un range baissier serré, avec un RSI à 27 qui suggère un excès de vente court terme. La moyenne 50 jours (72k) et la résistance à 71,5k agissent comme un plafond psychologique infranchissable pour l’instant. Mon avis : Le support à 55k tient pour l’instant, mais une cassure sous ce niveau ouvrirait la porte à une accélération baissière vers 45k. Le momentum mensuel (-23%) et annuel (-17%) confirme une tendance structurelle négative, malgré le rebond des actions tech.",
+     "avis": "Mon avis : Bitcoin est dans une spirale baissière technique, avec un RSI à 17 (oversold extrême) et un prix bien en dessous des moyennes mobiles 50/200 jours. Le support à 50 855 $ semble crucial, mais la pression vendeuse reste forte malgré l'actualité négative sur le chiffrement. Mon avis : Les volumes élevés (53 %) confirment une panique vendeuse, et la résistance à 66 132 $ semble inaccessible à court terme. Un rebond technique est possible, mais il faudrait une confirmation au-dessus de 55 000 $ pour envisager un retour de momentum.",
      "tendance": "baissier"
     },
     "ETH": {
-     "avis": "Mon avis : Ethereum suit le même scénario que Bitcoin, avec un RSI à 28 et un prix bloqué sous sa moyenne 50 jours (2070). La résistance à 2021 est un obstacle majeur, tandis que le support à 1538 reste critique. Mon avis : La volatilité élevée (63%) et la chute de 27% sur 30 jours montrent un manque de conviction des acheteurs. Sans rebond significatif, le risque de test du support à 1538 augmente, avec un potentiel de chute vers 1200.",
-     "tendance": "baissier"
+     "avis": "Mon avis : Ethereum suit le mouvement baissier de Bitcoin mais avec un RSI légèrement moins extrême (23), ce qui pourrait limiter les chutes. Le support à 1 480 $ est testé, et une cassure en dessous ouvrirait la voie vers 1 200 $. Mon avis : La résistance à 1 866 $ semble hors de portée pour l'instant, et la moyenne mobile 50 jours (2 035 $) agit comme un plafond. Les craintes quantiques pourraient prolonger la pression, mais un rebond technique reste plausible si le prix reste au-dessus de 1 500 $.",
+     "tendance": "neutre"
     },
     "SOL": {
-     "avis": "Mon avis : Solana montre un RSI à 35, moins extrême que BTC/ETH, mais reste sous pression avec un prix loin de ses moyennes mobiles (50 jours à 87). Le support à 64,87 est testé, mais la résistance à 82,38 semble inaccessible à court terme. Mon avis : La dynamique hebdomadaire (+0,4%) est un signe faible, et le momentum mensuel (-23%) confirme la tendance baissière. À surveiller : une cassure sous 64,87 pourrait déclencher une accélération vers 50.",
+     "avis": "Mon avis : Solana montre une résistance relative parmi les cryptos, avec un RSI à 30 et un prix proche de son support à 62,35 $. La moyenne mobile 50 jours (85,44 $) reste une résistance majeure, et une cassure en dessous de 60 $ aggraverait la tendance. Mon avis : Le momentum reste faible, mais le volume élevé (60 %) pourrait limiter les chutes supplémentaires. À surveiller : une confirmation de rebond si le prix repasse au-dessus de 70 $.",
      "tendance": "neutre"
     },
     "XRP": {
-     "avis": "Mon avis : XRP est le plus faible techniquement, avec un RSI à 33 et un prix en dessous de ses deux moyennes mobiles (50 et 200 jours). Le support à 0,86 est proche, et une cassure ouvrirait la voie à 0,70. Mon avis : La résistance à 1,04 semble hors de portée sans un rebond surprise. Le volume élevé (60%) suggère une liquidation, mais sans catalyseur positif, le biais reste baissier.",
+     "avis": "Mon avis : XRP est en chute libre, avec un RSI à 24 et un prix très proche de son support à 0,83 $. La moyenne mobile 50 jours (1,11 $) semble lointaine, et une cassure sous 0,80 $ pourrait déclencher une nouvelle vague de ventes. Mon avis : La résistance à 1,03 $ est intouchable pour l'instant, et le momentum est clairement baissier. Un rebond technique est possible, mais il faudrait un retour au-dessus de 0,90 $ pour envisager une inversion.",
      "tendance": "baissier"
     },
     "BNB": {
-     "avis": "Mon avis : BNB résiste un peu mieux que les autres crypto, avec un RSI à 34 et un prix au-dessus de son support à 503,75. Cependant, la moyenne 50 jours (656) et la résistance à 658,65 bloquent toute progression. Mon avis : La dynamique hebdomadaire (+1%) est encourageante, mais le momentum mensuel (-20%) reste négatif. Sans franchissement clair de 658, le scénario baissier vers 450 persiste.",
+     "avis": "Mon avis : BNB résiste mieux que les autres cryptos, avec un RSI à 24 et un prix au-dessus de son support à 500 $. La moyenne mobile 50 jours (647,69 $) reste une résistance forte, et une cassure sous 500 $ relancerait la tendance baissière. Mon avis : Le momentum est faible, mais l'actualité positive de Binance (sécurité des actifs) pourrait limiter les chutes. À surveiller : un test de la résistance à 599,72 $ pour un éventuel rebond.",
      "tendance": "neutre"
     },
     "NVDA": {
-     "avis": "Mon avis : NVDA est en survente technique avec un RSI à 40 et un prix bien en dessous de ses moyennes mobiles (50 jours à 198). Le support à 124,5 est crucial, et une cassure confirmerait une accélération baissière. Mon avis : Malgré le rebond récent (+21% sur 7 jours), le momentum mensuel (-30%) et annuel (non disponible mais pression visible) montre une fatigue. La résistance à 206,79 semble lointaine sans confirmation.",
+     "avis": "Mon avis : Nvidia reste sous pression, avec un RSI à 39 et un prix bien en dessous de sa moyenne mobile 50 jours (196,43 $). Le support à 124,50 $ est crucial, et une cassure en dessous ouvrirait la voie vers 100 $. Mon avis : La résistance à 196,25 $ semble intouchable pour l'instant, et le momentum reste négatif malgré une actualité positive sur le secteur. Un rebond technique est possible, mais il faudrait un retour au-dessus de 150 $ pour envisager une inversion.",
      "tendance": "baissier"
     },
     "AAPL": {
-     "avis": "Mon avis : Apple affiche un RSI à 52, proche de la zone neutre, avec un prix au-dessus de sa moyenne 200 jours (306). Le support à 338,3 tient, et la résistance à 360,83 pourrait être testée si le momentum se confirme. Mon avis : La dynamique mensuelle (+3,4%) est positive, et le volume modéré (24%) suggère une stabilité. À surveiller : un franchissement de 360,83 relancerait l’optimisme.",
-     "tendance": "haussier"
+     "avis": "Mon avis : Apple montre une stabilité relative, avec un RSI neutre à 48 et un prix proche de sa moyenne mobile 50 jours (344,50 $). Le support à 338,30 $ semble solide, et une cassure en dessous relancerait la tendance baissière. Mon avis : La résistance à 360,83 $ est intouchable pour l'instant, et le momentum reste faible. Apple pourrait servir de valeur refuge dans ce marché baissier, mais sans signe de reprise claire.",
+     "tendance": "neutre"
     },
     "TSLA": {
-     "avis": "Mon avis : Tesla est le seul actif tech en force court terme, avec un RSI à 63 et un prix au-dessus de sa moyenne 50 jours (380). La résistance à 427,86 est proche, et un franchissement confirmerait un rebond technique. Mon avis : Le momentum hebdomadaire (+22,8%) et mensuel (+13,6%) est impressionnant, mais le niveau reste élevé. Une consolidation sous 425 pourrait relancer la baisse vers 380.",
+     "avis": "Mon avis : Tesla affiche une résistance remarquable, avec un RSI à 63 (suracheté) et un prix au-dessus de sa moyenne mobile 50 jours (381,62 $). Le support à 338,15 $ semble solide, et une cassure en dessous changerait la donne. Mon avis : La résistance à 430,50 $ est testée, et un rebond technique est plausible si le prix reste au-dessus de 400 $. Tesla montre un momentum positif à court terme, contrairement aux autres techs.",
      "tendance": "haussier"
     },
     "MSFT": {
-     "avis": "Mon avis : Microsoft reste sous pression, avec un RSI à 35 et un prix sous sa moyenne 50 jours (518). Le support à 468,07 est testé, et une cassure ouvrirait la porte à 440. Mon avis : La dynamique mensuelle (-10,4%) et le volume faible (33%) montrent un manque d’enthousiasme. Sans rebond vers 559, le scénario baissier vers 440 reste plausible.",
+     "avis": "Mon avis : Microsoft est en correction, avec un RSI à 32 et un prix proche de son support à 465,51 $. La moyenne mobile 50 jours (517,70 $) reste une résistance forte, et une cassure sous 450 $ aggraverait la tendance. Mon avis : Le momentum est clairement baissier, mais le support semble tenir pour l'instant. Un rebond technique est possible, mais il faudrait un retour au-dessus de 500 $ pour envisager une inversion.",
      "tendance": "neutre"
     },
     "AMZN": {
-     "avis": "Mon avis : Amazon montre un RSI à 54 et un prix stable au-dessus de sa moyenne 200 jours (247). Le support à 235,96 est solide, et la résistance à 275,34 pourrait être testée si le momentum se maintient. Mon avis : La dynamique hebdomadaire (+6,3%) est positive, et le volume modéré (42%) suggère une accumulation. Un franchissement de 275 relancerait l’optimisme à court terme.",
-     "tendance": "haussier"
+     "avis": "Mon avis : Amazon montre une stabilité relative, avec un RSI neutre à 51 et un prix proche de sa moyenne mobile 50 jours (255,70 $). Le support à 235,96 $ semble solide, et une cassure en dessous relancerait la tendance baissière. Mon avis : La résistance à 275,34 $ est intouchable pour l'instant, et le momentum reste faible. Amazon pourrait servir de valeur refuge, mais sans signe de reprise claire à court terme.",
+     "tendance": "neutre"
     }
    }
   },
@@ -988,48 +978,48 @@
    "style": "Le stratège",
    "emoji": "🌍",
    "modele": "openai/gpt-oss-120b",
-   "updatedAt": "2026-12-02T23:25:09+00:00",
-   "global": "Les crypto‑actifs restent largement sous leurs moyennes mobiles, avec des RSI en zone de sur‑vente, signe d’une pression baissière persistante. Les actions technologiques affichent un tableau contrasté : Nvidia peine à regagner ses niveaux clés, tandis qu’Apple, Tesla et Amazon montrent des signes de reprise. La vigilance demeure face aux incertitudes réglementaires et aux réactions du marché aux nouvelles d’ETF et de législation.",
+   "updatedAt": "2026-12-04T06:24:16+00:00",
+   "global": "Le marché crypto reste sous pression, les alertes réglementaires américaines et les craintes liées au chiffrement quantique freinent Bitcoin, Ethereum et leurs pairs. En actions, la plupart des grands titres affichent des signaux mixtes : Nvidia poursuit sa chute, tandis que Tesla profite d’une dynamique haussière. Les valeurs technologiques classiques comme Apple et Amazon restent neutres, soutenues par leurs moyennes mobiles, mais la prudence reste de mise face à l’incertitude macro.",
    "assets": {
     "BTC": {
-     "avis": "Mon avis : Le Bitcoin reste sous pression, loin de ses moyennes mobiles et son RSI indique un sur‑vente. Malgré un support à 55130 $, la tendance reste baissière.",
+     "avis": "Mon avis : Bitcoin évolue en zone de survente avec un RSI très bas et un prix largement en dessous de ses moyennes mobiles, les nouvelles réglementaires accentuant la pression.",
      "tendance": "baissier"
     },
     "ETH": {
-     "avis": "Mon avis : Ethereum évolue également sous ses moyennes mobiles, avec un RSI très bas qui reflète une faiblesse du momentum. Le support à 1538 $ tient, mais la dynamique reste baissière.",
+     "avis": "Mon avis : Ethereum subit une forte correction, son RSI reste très bas et il n’a pas encore retrouvé ses moyennes mobiles, les craintes quantiques renforçant le pessimisme.",
      "tendance": "baissier"
     },
     "SOL": {
-     "avis": "Mon avis : Solana se situe bien en dessous de ses moyennes mobiles, son RSI reste faible et le volume ne compense pas la chute de 30 jours.",
+     "avis": "Mon avis : Solana montre des signes de faiblesse persistante, le prix est proche du support et le RSI indique une pression vendeuse malgré l’absence de catalyseur positif.",
      "tendance": "baissier"
     },
     "XRP": {
-     "avis": "Mon avis : XRP est en dessous de ses moyennes mobiles, son RSI en zone de sur‑vente et les nouvelles d’ETF créent une incertitude supplémentaire. Le support à 0.86 $ tient, mais la tendance demeure baissière.",
+     "avis": "Mon avis : XRP reste fragile, le cours ne dépasse que légèrement le support et le RSI bas reflète un manque d’élan, les actualités négatives sur le secteur crypto aggravent la situation.",
      "tendance": "baissier"
     },
     "BNB": {
-     "avis": "Mon avis : Le BNB évolue sous ses moyennes mobiles, avec un RSI bas et des nouvelles juridiques qui pèsent sur la confiance. Le support à 503.75 $ reste un plancher, mais la dynamique est baissière.",
+     "avis": "Mon avis : BNB se maintient au-dessus de son support mais reste sous pression, le RSI bas et l’écart avec les moyennes mobiles traduisent une tendance baissière malgré les annonces de sécurité de Binance.",
      "tendance": "baissier"
     },
     "NVDA": {
-     "avis": "Mon avis : Nvidia reste en dessous de ses moyennes mobiles malgré un rebond de 20 % sur 7 jours, son RSI reste modéré et les questions d’exportation freinent l’élan. La tendance est encore baissière.",
+     "avis": "Mon avis : Nvidia continue de subir une correction importante, le prix est bien en dessous de ses moyennes mobiles et le volume élevé indique une forte activité vendeuse.",
      "tendance": "baissier"
     },
     "AAPL": {
-     "avis": "Mon avis : Apple se maintient au-dessus de ses moyennes mobiles, son RSI neutre et le volume modéré soutiennent une légère dynamique positive. Aucun signal fort, mais la tendance est plutôt neutre à haussière.",
+     "avis": "Mon avis : Apple évolue près de son équilibre, le prix se situe autour de la moyenne mobile de 50 jours et le RSI neutre montre aucune dynamique claire.",
      "tendance": "neutre"
     },
     "TSLA": {
-     "avis": "Mon avis : Tesla se situe au-dessus de ses moyennes mobiles, son RSI élevé et la forte hausse de 22 % sur 7 jours indiquent un momentum haussier. La tendance reste clairement haussière.",
+     "avis": "Mon avis : Tesla profite d’une dynamique positive, le cours se rapproche de la résistance, le RSI élevé et les performances récentes soutiennent une perspective haussière.",
      "tendance": "haussier"
     },
     "MSFT": {
-     "avis": "Mon avis : Microsoft se trouve sous sa moyenne mobile de 50 jours et son RSI bas montre un manque de dynamisme. Malgré un support à 468.07 $, la tendance penche vers le baissier.",
+     "avis": "Mon avis : Microsoft montre des signes de faiblesse, le prix est en dessous de la moyenne mobile de 50 jours et le RSI bas indique un manque d’élan.",
      "tendance": "baissier"
     },
     "AMZN": {
-     "avis": "Mon avis : Amazon évolue au-dessus de ses moyennes mobiles, avec un RSI neutre et une hausse de 6 % sur 7 jours qui soutient un élan positif. La tendance est haussière.",
-     "tendance": "haussier"
+     "avis": "Mon avis : Amazon reste stable, le cours oscille autour de ses moyennes mobiles avec un RSI neutre, les nouvelles projets n’apportent pas encore de clarté directionnelle.",
+     "tendance": "neutre"
     }
    }
   },
@@ -1040,48 +1030,48 @@
    "style": "Le contrarien",
    "emoji": "🔄",
    "modele": "qwen/qwen3.8-27b",
-   "updatedAt": "2026-12-02T23:25:17+00:00",
-   "global": "Le marché crypto est en plein effondrement technique, avec des RSI proches de la survente et des pertes sur 30 jours dépassant 20% pour la plupart des actifs, ce qui crée un sentiment de panique extrême. En parallèle, les valeurs technologiques traditionnelles montrent des divergences : Nvidia chute brutalement malgré une hausse récente, tandis que Tesla et Apple affichent une relative stabilité ou des hausses modérées. Cette divergence suggère que le marché est en train de réévaluer les risques spécifiques à l'IA et aux cryptos, plutôt que de subir un krach généralisé. La peur semble concentrée sur les actifs numériques, offrant potentiellement des zones d'intérêt contrarien si la volatilité se calme.",
+   "updatedAt": "2026-12-04T06:24:22+00:00",
+   "global": "Le marché crypto est en état de panique, avec un RSI de Bitcoin à 17 qui signale une survente extrême souvent précédant des rebonds techniques, même si la peur de la cybersécurité et la chute brutale de 35% sur un mois restent des risques réels. Sur le segment des valeurs technologiques, Nvidia souffre d'une correction violente qui pourrait être exagérée par la peur de l'IA quantique, tandis que Tesla affiche une résilience surprenante. Il faut se méfier du consensus qui crie au crash total, car l'histoire montre que les extrêmes de volatilité créent souvent des opportunités temporaires, sans garantir la tendance de fond.",
    "assets": {
     "BTC": {
-     "avis": "Mon avis : avec un RSI à 27 et une chute de 23% sur un mois, le Bitcoin est techniquement en zone de survente, ce qui pourrait précéder un rebond technique. Le marché semble exagérer la peur face aux nouvelles quantiques, alors que les fondamentaux restent intacts.",
+     "avis": "Mon avis : un RSI à 17 est statistiquement un signal d'alerte fort contre la panique excessive, suggérant que la peur du marché est peut-être disproportionnée par rapport aux fondamentaux. Cependant, la nouvelle menace du chiffrement quantique par l'NSA justifie une prudence accrue avant toute conclusion hâtive sur un retournement.",
      "tendance": "neutre"
     },
     "ETH": {
-     "avis": "Mon avis : Ethereum souffre plus que le Bitcoin avec un RSI à 28 et une perte de 27% sur un mois, signalant une capitulation des investisseurs. Cette faiblesse excessive pourrait attirer des acheteurs contrariens qui voient une valeur sous-estimée.",
-     "tendance": "baissier"
-    },
-    "SOL": {
-     "avis": "Mon avis : Solana résiste mieux que ses pairs avec un RSI à 35 et une stabilité sur 7 jours, ce qui indique une force relative dans un marché baissier. L'attention portée aux meme coins et aux ETF pourrait maintenir la volatilité élevée.",
+     "avis": "Mon avis : avec un RSI à 23 et une chute de plus de 35% sur un mois, Ethereum semble avoir sur-réagi aux inquiétudes quantiques, créant potentiellement une zone de valeur relative. La liquidation massive mentionnée dans les actus indique que le marché a déjà purgé une partie de sa spéculation, ce qui pourrait limiter la baisse supplémentaire à court terme.",
      "tendance": "neutre"
     },
-    "XRP": {
-     "avis": "Mon avis : XRP affiche la plus forte baisse sur un an (-34%) et un RSI à 33, suggérant une déception durable des investisseurs. La nouvelle sur le stablecoin de Ripple apporte un vent de fraîcheur, mais ne suffit pas à inverser la tendance baissière.",
+    "SOL": {
+     "avis": "Mon avis : la chute de 30% sur un mois et le RSI à 30 montrent que Solana suit la tendance baissière du secteur, mais la question de sa protection contre l'IA quantique reste ouverte et incertaine. Il est difficile de dire si la peur est justifiée ou exagérée sans plus de détails techniques sur sa résilience.",
      "tendance": "baissier"
+    },
+    "XRP": {
+     "avis": "Mon avis : avec une perte de près de 37% sur un an et un RSI à 24, XRP est en zone de survente, ce qui pourrait attirer les acheteurs contrariens cherchant des actifs moins chers. La corrélation forte avec la chute du Bitcoin suggère que la peur du marché domine encore la spéculation sur les utilités spécifiques de XRP.",
+     "tendance": "neutre"
     },
     "BNB": {
-     "avis": "Mon avis : BNB reste sous pression avec un RSI à 34 et une perte de 20% sur un mois, aggravée par les inquiétudes sur les retraits chez Binance. La situation juridique et la confiance des utilisateurs sont des facteurs clés à surveiller.",
-     "tendance": "baissier"
+     "avis": "Mon avis : la baisse de 29% sur un mois et le RSI à 24 indiquent une détresse marché, mais la solidité de Binance et son expansion vers d'autres actifs pourraient servir de tampon. La peur du marché semble concentrée sur la crypto pure, ignorant peut-être la diversification de l'écosystème BNB.",
+     "tendance": "neutre"
     },
     "NVDA": {
-     "avis": "Mon avis : Nvidia affiche une volatilité extrême (105%) et une chute de 30% sur un mois, ce qui pourrait indiquer une correction saine après une hausse trop rapide. Le refus de témoignage de Lutnick ajoute de l'incertitude réglementaire.",
-     "tendance": "baissier"
+     "avis": "Mon avis : une chute de 32% sur un mois avec un RSI à 39 et une volatilité très élevée suggère que la peur de l'obsolescence par l'IA quantique est peut-être exagérée à court terme. L'histoire montre que les corrections brutales dans les leaders technologiques créent souvent des points d'entrée intéressants pour ceux qui croient à la durabilité de l'IA.",
+     "tendance": "haussier"
     },
     "AAPL": {
-     "avis": "Mon avis : Apple reste stable avec un RSI neutre à 52 et une légère hausse sur un mois, ce qui en fait un refuge dans le secteur tech. La faiblesse de la volatilité (24%) suggère un marché qui attend des catalyseurs plus clairs.",
+     "avis": "Mon avis : avec un RSI neutre à 48 et une performance stable sur 30 jours, Apple semble être un refuge face à la volatilité du secteur tech. La baisse modérée aujourd'hui pourrait être une réaction nerveuse au marché global plutôt qu'un problème fondamental spécifique à l'entreprise.",
      "tendance": "neutre"
     },
     "TSLA": {
-     "avis": "Mon avis : Tesla montre une force relative avec un RSI à 63 et une hausse de 23% sur une semaine, ce qui pourrait indiquer un momentum haussier. Les propos d'Elon Musk sur l'IA et Mars ajoutent de l'attention médiatique, mais le risque de surchauffe existe.",
+     "avis": "Mon avis : la hausse de 10% sur 7 jours et un RSI à 63 montrent que le marché est encore euphorique ou au moins optimiste sur Tesla, contrairement au reste du secteur. Cette résilience pourrait être un signe de force relative, mais attention à l'excès d'optimisme qui précède souvent une correction.",
      "tendance": "haussier"
     },
     "MSFT": {
-     "avis": "Mon avis : Microsoft souffre d'une correction de 10% sur un mois avec un RSI à 35, ce qui pourrait être une opportunité pour les investisseurs contrariens. Les inquiétudes sur l'IA et les acquisitions de studios de jeux restent des facteurs de pression.",
+     "avis": "Mon avis : avec un RSI à 32 et une chute de 12% sur un mois, Microsoft semble être victime de la contagion de la peur sur le secteur de l'IA. La position actuelle pourrait être une opportunité pour ceux qui croient à la solidité fondamentale de l'entreprise, malgré le bruit du marché.",
      "tendance": "neutre"
     },
     "AMZN": {
-     "avis": "Mon avis : Amazon affiche une stabilité relative avec un RSI à 54 et une hausse de 6% sur une semaine, ce qui indique une confiance des investisseurs. L'investissement dans l'IA et la robotique pourrait soutenir la croissance à moyen terme.",
-     "tendance": "haussier"
+     "avis": "Mon avis : avec un RSI neutre à 51 et une performance stable, Amazon semble résister à la panique du marché tech. La diversification de ses activités, y compris dans le cloud souverain, pourrait le protéger des chocs sectoriels spécifiques à l'IA ou à la crypto.",
+     "tendance": "neutre"
     }
    }
   }
@@ -1089,7 +1079,7 @@
  "ai": "Gemini : ok (gemini-3.1-flash-live-preview, 10 actifs) · Mistral : ok (ministral-14b-latest, 10 actifs) · GPT-OSS : ok (openai/gpt-oss-120b, 10 actifs) · Qwen : ok (qwen/qwen3.8-27b, 10 actifs)",
  "mood": {
   "haussier": 3,
-  "baissier": 5,
-  "neutre": 2
+  "baissier": 6,
+  "neutre": 1
  }
 }
