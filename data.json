@@ -1,30 +1,12 @@
 {
  "general": {
-  "updatedAt": "2026-12-04T08:43:50+00:00",
-  "resume": "L'actualité est marquée par des tensions diplomatiques entre Paris et Moscou, ainsi que par des auditions au Congrès américain concernant le géant de la tech Nvidia. En France, la politique intérieure s'anime autour des futures candidatures pour la présidentielle de 2027 et de propositions de loi sur le droit de vote. À l'international, la Norvège autorise des quotas de genre dans les universités et l'Éthiopie réforme sa constitution pour élargir les pouvoirs de son dirigeant.",
+  "updatedAt": "2026-12-04T09:58:49+00:00",
+  "resume": "L'actualité est marquée par des tensions politiques en France autour de la présidentielle de 2027 et des débats sur le droit de vote à 16 ans. À l'international, l'Éthiopie réforme sa constitution pour renforcer le pouvoir du Premier ministre, tandis que la Norvège autorise des quotas de genre à l'université. Dans le secteur tech, Free est critiqué pour l'utilisation des données de ses abonnés pour entraîner ses IA.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Moscou convoque les ambassadeurs français et britannique après la \"fuite\" d'un document qualifié de \"faux grossier\" par Paris",
-    "resume": "Paris dénonce comme une manipulation russe la convocation de son ambassadeur à Moscou, liée à un document que la France qualifie de faux grossier.",
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html#xtor=RSS-3-[lestitres]",
-    "date": "3 déc.",
-    "impact": "flat",
-    "categorie": "Monde"
-   },
-   {
-    "titre": "En image, Jensen Huang entendu au Congrès américain sur l’affaire Nvidia",
-    "resume": "Le PDG de Nvidia, Jensen Huang, a été auditionné par le Congrès américain sur des soupçons de détournement de puces vers la Chine.",
-    "source": "Le Monde International",
-    "url": "https://www.lemonde.fr/international/video/2026/12/03/en-image-jensen-huang-entendu-au-congres-americain-sur-l-affaire-nvidia_6817949_3210.html",
-    "date": "3 déc.",
-    "impact": "flat",
-    "categorie": "Tech"
-   },
-   {
     "titre": "Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants",
-    "resume": "Le président Emmanuel Macron a annoncé le développement de trois nouveaux petits réacteurs nucléaires innovants.",
+    "resume": "Emmanuel Macron a annoncé le lancement de trois projets de petits réacteurs nucléaires innovants, en plus de confirmer la construction prochaine de huit grands réacteurs EPR.",
     "source": "franceinfo",
     "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants_8313339.html#xtor=RSS-3-[lestitres]",
     "date": "3 déc.",
@@ -33,7 +15,7 @@
    },
    {
     "titre": "Éthiopie: grâce à une réforme de la Constitution, Abiy Ahmed cumulera les postes de Premier ministre et de président",
-    "resume": "Une réforme constitutionnelle en Éthiopie permet au Premier ministre Abiy Ahmed de cumuler ses fonctions avec celles de président, étendant ses pouvoirs.",
+    "resume": "Le Parlement éthiopien a adopté une réforme constitutionnelle fusionnant les postes de Premier ministre et de président, ce qui étend considérablement les pouvoirs d'Abiy Ahmed.",
     "source": "RFI",
     "url": "https://www.rfi.fr/fr/afrique/20261204-%C3%A9thiopie-gr%C3%A2ce-%C3%A0-une-r%C3%A9forme-de-la-constitution-abiy-ahmed-cumulera-les-postes-de-premier-ministre-et-de-pr%C3%A9sident",
     "date": "4 déc.",
@@ -41,8 +23,17 @@
     "categorie": "Monde"
    },
    {
+    "titre": "Free entraîne ses IA avec vos données sans votre accord, et glisse l’info avec votre facture : voici comment s’y opposer",
+    "resume": "L'opérateur Free utilise désormais par défaut les données de ses abonnés mobiles et Freebox pour entraîner ses modèles d'intelligence artificielle, une pratique discrètement ajoutée à sa politique de confidentialité.",
+    "source": "Frandroid",
+    "url": "https://www.frandroid.com/marques/free/3352723_free-entraine-ses-ia-avec-vos-donnees-sans-votre-accord-et-glisse-linfo-avec-votre-facture-voici-comment-sy-opposer",
+    "date": "3 déc.",
+    "impact": "flat",
+    "categorie": "Tech"
+   },
+   {
     "titre": "Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
-    "resume": "Le député Louis Boyard prévoit de déposer une proposition de loi visant à abaisser l'âge du droit de vote à 16 ans.",
+    "resume": "Le député Louis Boyard prévoit de déposer une proposition de loi visant à abaisser le droit de vote à 16 ans en France.",
     "source": "BFM",
     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNaU94a1JWODJMdm1PYS0yalU4cXJLX0NkRmxtMDN1cndPVk1BekdZdzdyX2s1ZGpMLW5Fa1hlZFB1VVdGdWZKb1JUUWRxQ2huV0lETWdzNjZoYmc5NHIzNFFyajJVNl9JaFQ1QW4zQ2dTX3JLMmJVcG1oa2s2T2dVV3ZwS2tKbW5UbU9La3VnSUtma2RYTVRzcUgtb04xOVZ5TTFQSU01aEJUODF4R3lTeUwzTVVPampHOWpmZ3pPcUhMYkVBMl9FS2xtTHdlakRkRHByOGdWWGlfcGtRdXRVejF2RU9lSmc1dmk2UW42OFl6SG82UUNvTlItRHExU0d2X2I1U0F5QTJ4TXB2dzlSM255a0VLLTZuVHk1Ylhxa0J1QXR5U0tFMXpocVhLMmJJQlRRUmhYTVoyLW5oV0JaaXR0ajRKaW8?oc=5",
     "date": "3 déc.",
@@ -51,20 +42,29 @@
    },
    {
     "titre": "La Norvège autorise les Universités à imposer des quotas basés sur le genre et suscite la polémique",
-    "resume": "Le gouvernement norvégien permet aux universités d'instaurer des quotas de genre pour favoriser la parité, suscitant la polémique.",
+    "resume": "Le gouvernement norvégien permet aux universités d'instaurer des quotas basés sur le genre pour favoriser la parité, une mesure qui suscite la polémique.",
     "source": "RFI",
     "url": "https://www.rfi.fr/fr/europe/20261203-la-norv%C3%A8ge-autorise-les-universit%C3%A9s-%C3%A0-imposer-des-quotas-bas%C3%A9s-sur-le-genre-et-suscite-la-pol%C3%A9mique",
     "date": "4 déc.",
     "impact": "flat",
     "categorie": "Monde"
+   },
+   {
+    "titre": "Le tableau « Boulevard vu d’en haut » de Caillebotte, trésor national, exposé au Musée d’Orsay",
+    "resume": "Le tableau « Boulevard vu d’en haut » de Caillebotte, considéré comme un trésor national, est désormais exposé au Musée d’Orsay suite à son acquisition par mécénat.",
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/culture/article/2026/12/03/le-tableau-boulevard-vu-d-en-haut-de-caillebotte-tresor-national-expose-au-musee-d-orsay_6817950_3246.html",
+    "date": "3 déc.",
+    "impact": "flat",
+    "categorie": "Culture"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview"
  },
  "crypto": {
-  "updatedAt": "2026-12-04T08:43:50+00:00",
-  "resume": "Le marché des cryptomonnaies subit une forte correction, le Bitcoin chutant sous les 53 000 dollars suite à des craintes liées à la sécurité quantique et à des alertes de la NSA. Coinbase a déclenché une alerte interne pour renforcer ses protections face à ces menaces cryptographiques potentielles. Malgré la panique, certains développeurs et projets s'activent pour proposer des solutions de résistance quantique.",
+  "updatedAt": "2026-12-04T09:58:49+00:00",
+  "resume": "Le marché des cryptomonnaies subit une forte correction, le Bitcoin tombant sous les 53 000 dollars suite à des craintes liées à la cryptographie quantique et à des alertes de la NSA. Coinbase a déclenché une alerte interne pour renforcer ses protections, tandis que les développeurs de Bitcoin Core prévoient des solutions d'ici 2027. Malgré la panique, certains dirigeants et traders expérimentés profitent de la baisse pour accumuler des actifs.",
   "chiffres": [
    {
     "label": "Bitcoin (BTC)",
@@ -94,7 +94,7 @@
   "items": [
    {
     "titre": "Le bitcoin s'effondre à 51 000 dollars après l'alerte de la NSA sur la cryptographie",
-    "resume": "Le cours du Bitcoin a lourdement chuté, touchant les 51 000 dollars, après des avertissements de la NSA concernant la cryptographie.",
+    "resume": "Le cours du Bitcoin a lourdement chuté, touchant les 51 000 dollars, après des révélations sur une possible découverte de la NSA menaçant le chiffrement actuel.",
     "source": "Pasquale Pillitteri",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSmhVV3RUaWtWbVFLTGxDd0lCY0VIdHMtX1VSQzZIZ1VYS2l5Y3NSSU90ZURVSmNBY1F5S2VPY3EyM3MwRUJ1VGNHMnNVTXgwdDVTMzUzV2E0N3dfd0x4Nk1kZE5mQ2d3SUk4eFNJbjRPNjBaZEtWWmc3TXBpYlZLeDJZeDVQRXpVekE?oc=5",
     "date": "3 déc.",
@@ -102,7 +102,7 @@
    },
    {
     "titre": "Coinbase déclare « code rouge » : quelles conséquences pour les marchés ?",
-    "resume": "Le PDG de Coinbase a instauré un « code rouge » en interne pour accélérer la mise en place de défenses contre d'éventuelles attaques cryptographiques.",
+    "resume": "Le PDG de Coinbase a instauré un « code rouge » en interne pour accélérer la mise en place de défenses contre de potentielles attaques cryptographiques.",
     "source": "BeInCrypto FR",
     "url": "https://fr.beincrypto.com/coinbase-code-rouge-bitcoin-menace-securite-quantique/",
     "date": "4 déc.",
@@ -110,34 +110,34 @@
    },
    {
     "titre": "Les développeurs de Bitcoin Core s’engagent à proposer des solutions contre la menace quantique d’ici fin janvier 2027",
-    "resume": "Les développeurs de Bitcoin Core prévoient de soumettre des solutions pour contrer la menace quantique d'ici la fin janvier 2027.",
+    "resume": "Les développeurs principaux de Bitcoin se sont engagés à proposer des solutions pour contrer la menace des ordinateurs quantiques d'ici la fin janvier 2027.",
     "source": "CoinDesk",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbFBTZnJ4YnEyMDNEalZjX2QyTkVXRklWd0RoWEJlanBucnAxdy1QbmhBVzRyZl9fcWhMMDluRlVMbDhRZ3RiVElXWHYzZ3JuM3BtUlhDc2Z3Nk5VSk5yRzVBU1J4WFdGTlhkWm9iT05GdmpFQnlYbGh2cDRfeWpFblhNNHY2U1ZQUGstWWlCeEF0YlFXWlhiejZkQmFqei14VEVMUFdZZTQxU3FaOUdaZEY1R1JsUXg2TG9wLQ?oc=5",
     "date": "3 déc.",
     "impact": "flat"
    },
    {
-    "titre": "Ethereum : Une vente de 2800 ETH en pleine correction, simple gestion de trésorerie ou signal d’alerte ?",
-    "resume": "L'Ethereum Foundation a vendu 2 800 ETH alors que le prix de l'actif corrigeait vers les 1 500 dollars, alimentant des craintes de capitulation.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/ethereum-une-vente-de-2800-eth-en-pleine-correction-simple-gestion-de-tresorerie-ou-signal-dalerte/",
+    "titre": "Ethereum Price Forecast: ETH rebounds above $1,600 after quantum fears trigger liquidations",
+    "resume": "L'Ethereum a réussi à rebondir au-dessus des 1 600 dollars après avoir subi des liquidations déclenchées par les craintes quantiques.",
+    "source": "tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQTQ1OHlQcWsxOUw5bENYTXZNSFFnZXVSUmxaOUJmTTg4V19uUkZyd2FHUnVmeGZ3X2JxbVBmV3p1RUhRaUpxcDE4OVN4UFFpZE1oSWlaeHdSdkJFWjZhUEJ6ZDNpQ0RVRkZIRC11VFEtVkJkZTctNGRvTGwxREtYekllRVJqbDdhbk5DaXpXSE1kcUFBdzJNZWlMbEU1YVVsTGtHanB2VE9yVGwtaEg3bHJ6NVF4cUdLMkhjYTFmLXU5S3paVTFjZWd4Z3JxT25SclZ5MzJMTHlRMUNtUzVNX1ZsQy1RQWUyUmtV?oc=5",
+    "date": "4 déc.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "Les gains de prix d’Ethereum, de Solana et de XRP ne sont pas garantis par l’adoption de la blockchain, avertit BlackRock",
+    "resume": "BlackRock avertit que l'adoption des blockchains Ethereum, Solana et XRP ne garantit pas une hausse future du prix de leurs tokens.",
+    "source": "Yahoo Finance France",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFg0SHY5VDBnS2MtcWlLWGNHRERkQ2Q3ZUJod2paWGdJYjktUWNHdy1qcEV0cG01dEpNWmNheXl4NzM4SjV4dURFUzRDN3pJR24zaWlGUV9HbGdtTDJRRFM3Z1dPZlNwUXBsMnVKd0lNWHNGR0pyb1hpYjYyMUhucVJaZDJBVy1meDRR?oc=5",
     "date": "3 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "Quelles cryptomonnaies sont protégées de l’avancée de l’IA quantique ?",
-    "resume": "Certains réseaux comme Algorand et NEAR ont déjà déployé des comptes résistants aux futurs ordinateurs quantiques.",
-    "source": "BeInCrypto FR",
-    "url": "https://fr.beincrypto.com/cryptomonnaies-securisees-avancee-quantique-ia/",
+    "titre": "Fusion Tesla-SpaceX imminente — 1,6 milliard de dollars en bitcoins en jeu",
+    "resume": "Des rumeurs évoquent une fusion imminente entre Tesla et SpaceX, ce qui pourrait impliquer 1,6 milliard de dollars en bitcoins.",
+    "source": "Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT2RDZWNSM2xUNzB0dFJRakVxdlNOZWx6eS16NUlGMGxCUzkzZFVQb0dwMV9qYWJ0VDVxdHNPeEZTSG1EaXY5VEZPSmtlclFNZGFwWmdBZ0dFREJZeEFjaFhTUEU1OTFxdVdtTzVjMXgxTy1Tb1J2WTczMFJxSmNyc3pOU1d3N0MwVFhYR1VOckpjSHMwZENrOUNUVXJUTFZRSDVLSUdhLU54LXBIb2Z0QXBmcw?oc=5",
     "date": "3 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "Le trader légendaire GCR sort du silence sur Bitcoin après 2 ans",
-    "resume": "Le trader influent GCR est sorti de deux ans de silence pour livrer son analyse du récent krach boursier.",
-    "source": "BeInCrypto FR",
-    "url": "https://fr.beincrypto.com/gcr-bitcoin-krach-ia-craintes-quantique/",
-    "date": "4 déc.",
     "impact": "flat"
    }
   ],
@@ -146,11 +146,11 @@
   "niche": [
    {
     "titre": "Un directeur d’American Bitcoin achète des actions pour 269.082$",
-    "resume": "Un directeur d'American Bitcoin a investi 269 082 dollars dans l'achat d'actions de l'entreprise.",
+    "resume": "Un directeur d’American Bitcoin a acheté des actions de l'entreprise pour un montant de 269 082 dollars.",
     "source": "Investing.com France",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUZMVEV2QzNVQlYySzZvWFE4ZGRFZHJlYUt6enBWb1VBYTMtTmZlZ2V1emRFWE00YjgzeHNsZm1rNDA2a2xHU1ZmXzlXdmNZNzNWa2lzS1J2TkIxMzA2UXlCLUhWbmxWM2FKUHljNDR6VFhtRVp3RUF3eXEyM1VWcWRRRlZ2NVhhMk9xbHFaT19FVVZadjFSZWQ1QXpuQWllQjlDeFRKY3YzVUpsZ21VSWtUd1FIWWk2VVJaOWktaTV4dFU?oc=5",
     "date": "4 déc.",
-    "pourquoi": "Cet achat par un initié peut signaler une confiance dans les perspectives de la société minière malgré le contexte de marché difficile.",
+    "pourquoi": "Cet achat d'initié peut signaler une confiance dans les perspectives de l'entreprise malgré le contexte de marché difficile.",
     "impact": "hausse"
    },
    {
@@ -159,23 +159,32 @@
     "source": "Cryptoast",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaGNSVXVoOVQ4SklLdXZCMi1EMFpLT2VXMlVBeDFGdDVzZ2hFN3JsNmVFVEd3MklzM01icjRNb1BrTXRtVzRGSnRHeFIxdkxBelNDV1VVNHVhVTNDRlAwWXVRX0pOZGNYV3dmVHl1UWN1bm5tV1V1bDU3NTEzdmxXSHE2dkdsUQ?oc=5",
     "date": "3 déc.",
-    "pourquoi": "Le mouvement de très vieux Bitcoins attire l'attention car il pourrait précéder une vente ou indiquer un changement de garde.",
+    "pourquoi": "Le mouvement de très vieux bitcoins attire l'attention car il pourrait précéder une vente importante ou indiquer le réveil d'un ancien acteur.",
     "impact": "flat"
    },
    {
     "titre": "Coinbase et Blockchain.com ont ensemble prêté 450 millions de dollars à Trump Media. Mais l’une des deux affaires comporte une contrepartie plus importante.",
-    "resume": "Coinbase et Blockchain.com ont prêté un total de 450 millions de dollars à Trump Media, avec des garanties en Bitcoin.",
+    "resume": "Coinbase et Blockchain.com ont prêté un total de 450 millions de dollars à Trump Media.",
     "source": "Yahoo Finance France",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlgyclh0dUtUZkJQcGNHVG5Wb2ZmUURwM1lrbWNMQjhNRFZXVnF4aTRJTk1hWUJ1WWtXc0cxRHFhUFRZdFBNenhrOWR4MGpiN2FWRTNPMHU0Q2VIbFJTT2FWU1dHckRJd0lTUHp2SFk4VXhsSm10cHprX1BzdW5DM1pQelNDTDFScnpKRmdXcmlidUxmQVhRdHFPVXNzMEQ2WXVFamdB?oc=5",
     "date": "3 déc.",
-    "pourquoi": "Cela montre l'implication de grandes plateformes crypto dans le financement d'entreprises traditionnelles via des prêts collatéralisés.",
+    "pourquoi": "Cela montre l'implication directe de grandes plateformes crypto dans le financement d'entreprises liées à des personnalités politiques.",
     "impact": "flat"
+   },
+   {
+    "titre": "Quelles cryptomonnaies sont protégées de l’avancée de l’IA quantique ?",
+    "resume": "Algorand et NEAR ont déjà lancé des comptes résistants aux futurs ordinateurs quantiques.",
+    "source": "BeInCrypto FR",
+    "url": "https://fr.beincrypto.com/cryptomonnaies-securisees-avancee-quantique-ia/",
+    "date": "3 déc.",
+    "pourquoi": "Ces altcoins se positionnent technologiquement face à la menace quantique, ce qui pourrait influencer leur adoption future.",
+    "impact": "hausse"
    }
   ]
  },
  "actions": {
-  "updatedAt": "2026-12-04T08:43:50+00:00",
-  "resume": "Les marchés boursiers sont dans l'attente des données sur l'emploi américain, tandis que l'or progresse face à des perspectives de taux plus souples. De nombreux dirigeants d'entreprises technologiques américaines ont vendu des actions ces dernières heures. Donald Trump a affirmé avoir échangé avec le président de la Réserve fédérale avant une prochaine décision monétaire.",
+  "updatedAt": "2026-12-04T09:58:49+00:00",
+  "resume": "Les marchés boursiers sont partagés, Wall Street attendant des données sur l'emploi américain tandis que l'or progresse face à des perspectives de taux plus souples. De nombreux dirigeants d'entreprises technologiques américaines ont vendu des actions pour des montants variés. Anthropic va intégrer l'indice Nasdaq-100.",
   "chiffres": [
    {
     "label": "Nvidia (NVDA)",
@@ -204,14 +213,6 @@
   ],
   "items": [
    {
-    "titre": "L'or mondial grimpe de 2,6 %, les marchés attendent les données NFP américaines",
-    "resume": "Le cours de l'or mondial augmente de 2,6 %, porté par l'anticipation des chiffres de l'emploi américain (NFP) et des perspectives de taux d'intérêt.",
-    "source": "IDNFinancials",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaXgzb1ZQcHNqYWxMQWNqSjNIUXJwQXZjSTFJcDVDbm1rWEFoNE1kZVFzSmZKODZCSjJfRjVSOHRxb3pwYjExZzFvLUlRT1VOeFQ4WXFyRE5PQllIMFpQOG9HeEc5OFR3dGhSeUJING9QNGZ3MGduY1k2cGttYlhFZld5aGVLeXNDZHp3R1djYXkxenhJbURHUUxzTnFpVGhEenc3VG5FVTRjNUY4cXdxOVc2TDFZVFhXbVFxTkNGY2NpbGNkSDVkVGktM0xxV2s?oc=5",
-    "date": "4 déc.",
-    "impact": "hausse"
-   },
-   {
     "titre": "Bourse: Wall Street indécise avant les chiffres sur l’emploi aux États-Unis",
     "resume": "Wall Street montre de l'indécision avant la publication de statistiques cruciales sur l'emploi aux États-Unis.",
     "source": "Les Affaires",
@@ -220,16 +221,16 @@
     "impact": "flat"
    },
    {
-    "titre": "Trump affirme avoir reçu un appel du patron de la Fed",
-    "resume": "Donald Trump a déclaré avoir reçu un appel de Jerome Powell, le patron de la Fed, peu avant une réunion sur la politique monétaire.",
-    "source": "Les Affaires",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzZ5b3dYcW9rcU9YWmpCek5BLTZDVnVEaTBHbzV3THJZNmlwazhTNWZWaVJxeXdUdXJaZ0pJRW45RmlRZFMxeUwyMWVmNTIxTUNtX2tRMl8tWnhQNnA2M3lJakdWV2ZBT2k4V3BKYnBBNmdCSW0taDI5bE1kQUZsWkktcXNHUTluTVVMZVlWeDV0RzNnVXFJa3kwT010bWs?oc=5",
+    "titre": "L'or mondial grimpe de 2,6 %, les marchés attendent les données NFP américaines",
+    "resume": "Le cours de l'or mondial augmente de 2,6 %, porté par l'attente des chiffres de l'emploi américain.",
+    "source": "IDNFinancials",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaXgzb1ZQcHNqYWxMQWNqSjNIUXJwQXZjSTFJcDVDbm1rWEFoNE1kZVFzSmZKODZCSjJfRjVSOHRxb3pwYjExZzFvLUlRT1VOeFQ4WXFyRE5PQllIMFpQOG9HeEc5OFR3dGhSeUJING9QNGZ3MGduY1k2cGttYlhFZld5aGVLeXNDZHp3R1djYXkxenhJbURHUUxzTnFpVGhEenc3VG5FVTRjNUY4cXdxOVc2TDFZVFhXbVFxTkNGY2NpbGNkSDVkVGktM0xxV2s?oc=5",
     "date": "4 déc.",
-    "impact": "flat"
+    "impact": "hausse"
    },
    {
     "titre": "Anthropic rejoint le Nasdaq-100 via la règle d’entrée rapide",
-    "resume": "La société d'intelligence artificielle Anthropic va intégrer l'indice Nasdaq-100 grâce à une procédure d'entrée rapide.",
+    "resume": "La société d'intelligence artificielle Anthropic va rejoindre l'indice Nasdaq-100 via une procédure d'entrée rapide.",
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/stock-market-news/anthropic-rejoint-le-nasdaq100-via-la-regle-dentree-rapide-3722936",
     "date": "4 déc.",
@@ -244,33 +245,32 @@
     "impact": "baisse"
    },
    {
-    "titre": "L’action UiPath chute après des prévisions de chiffre d’affaires décevantes",
-    "resume": "Le titre UiPath recule suite à l'annonce de prévisions de chiffre d'affaires jugées décevantes.",
-    "source": "Investing.com France",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQckdFLWI3TDkxR2U1ZWZSMEhZSTd5Nm5SWkJsRDN2NzltNktpRjlfMmUxcTRRVHpOakpOVWc5LUxqckNNWXNtNC1NR0psWFBTUDcyOEwwc0tqanRaMDQ4a0d6SGprWk8xQnRiNmplUndYYzVlS3d1NVNXd2ExVjB1ZldFQXkwa0V3aWlzaEp2ZmNHdk1aMExwcmtfLUQtQWhQV0dFdFhUelItTEp4M3hFVmFrVWRTN3RmQXd6ag?oc=5",
-    "date": "3 déc.",
+    "titre": "Un dirigeant de Palantir cède des actions pour 20,2 millions $",
+    "resume": "Un dirigeant de Palantir a cédé des actions pour une valeur totale de 20,2 millions de dollars.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-palantir-cede-des-actions-pour-202-millions--93CH-3722933",
+    "date": "4 déc.",
     "impact": "baisse"
-   }
-  ],
-  "par": "ia",
-  "modele": "gemini-3.1-flash-live-preview",
-  "niche": [
+   },
    {
     "titre": "L’ARK de Cathie Wood vend Cloudflare et achète Coinbase",
     "resume": "Le fonds ARK de Cathie Wood a vendu des titres Cloudflare pour acheter des actions Coinbase.",
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/company-news/lark-de-cathie-wood-vend-cloudflare-et-achete-coinbase-93CH-3722925",
     "date": "4 déc.",
-    "pourquoi": "Cela signale un arbitrage stratégique au sein d'un fonds influent, délaissant la tech/cybersécurité pour le secteur crypto.",
     "impact": "flat"
-   },
+   }
+  ],
+  "par": "ia",
+  "modele": "gemini-3.1-flash-live-preview",
+  "niche": [
    {
     "titre": "Le PDG d’Agora, Bin Zhao, achète pour 400.024$ d’actions",
-    "resume": "Le PDG d'Agora, Bin Zhao, a acheté pour plus de 400 000 dollars d'actions de sa propre société.",
+    "resume": "Le PDG d'Agora a acheté pour environ 400 000 dollars d'actions de sa propre société.",
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dagora-bin-zhao-achete-pour-400024-dactions-93CH-3722920",
     "date": "4 déc.",
-    "pourquoi": "Un achat d'initié de cette taille peut indiquer une confiance de la direction dans la sous-évaluation actuelle du titre.",
+    "pourquoi": "Cet achat par un initié peut signaler une confiance dans les perspectives de l'entreprise technologique Agora.",
     "impact": "hausse"
    },
    {
@@ -279,19 +279,28 @@
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/earnings/le-bpa-de-smith--wesson-a-manque-les-attentes-le-ca--a-surpasse-les-previsions-3722914",
     "date": "4 déc.",
-    "pourquoi": "Cela montre une pression sur les marges du fabricant d'armes, à surveiller pour le secteur.",
+    "pourquoi": "Cela indique une pression sur les marges du fabricant d'armes, à surveiller pour le secteur.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Guidewire dépasse les attentes du T1 2027, l’action chute après clôture",
+    "resume": "L'action Guidewire a chuté après la clôture malgré des résultats supérieurs aux attentes pour le premier trimestre.",
+    "source": "Investing.com France",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkQ1ajY2djM4VmY3clU3blRKNmZvWjZBNzJ3dnc5QThrMmZKSUhHUnF4OUt4TVdsdUdDd1RaRnRMV3JYWTZKalVBTFFoRl81STMyN2ZrUU5IVnVfZnQtUkJxdUJfbUY0NGcxZFpfUHVwZUtOQksxSWJNaWZReV9rRDNTSFRaM2pCcUpVajJaVXFPUnpBNjhGTXRTUDd3RTNMbFpwbnZHMlRHSXBPYnZsUUtfXzUyaEtSS3YzV3lMRnRmUQ?oc=5",
+    "date": "4 déc.",
+    "pourquoi": "La réaction négative semble liée à des prévisions décevantes, soulignant la sensibilité du marché aux perspectives futures.",
     "impact": "baisse"
    }
   ]
  },
  "immo": {
-  "updatedAt": "2026-12-04T08:43:50+00:00",
-  "resume": "Les taux des crédits immobiliers continuent de grimper, s'approchant ou dépassant les 4 % selon les durées. Le projet de loi sur le logement a échoué au Parlement, maintenant notamment le calendrier d'interdiction de location des passoires thermiques. Parallèlement, des épargnants portent plainte contre le Crédit Mutuel Arkéa concernant des placements immobiliers jugés décevants.",
+  "updatedAt": "2026-12-04T09:58:49+00:00",
+  "resume": "Les taux de crédit immobilier poursuivent leur hausse rapide, dépassant désormais les 4 % sur 25 ans chez certains courtiers. Parallèlement, le projet de loi sur le logement a échoué au Parlement, maintenant le calendrier d'interdiction de location des passoires thermiques. Enfin, des épargnants portent plainte contre le Crédit Mutuel Arkéa concernant des placements immobiliers jugés décevants.",
   "chiffres": [],
   "items": [
    {
     "titre": "\"Le mouvement s'est nettement accéléré\" : les taux des crédits immobiliers s'approchent peu à peu des 4%",
-    "resume": "La hausse des taux de crédit immobilier s'accélère, plusieurs courtiers observant des taux proches de 4 %.",
+    "resume": "La hausse des taux de crédit immobilier s'accélère, se rapprochant des 4 % en moyenne.",
     "source": "TF1 Info",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORENyWDFIaHBfbVp5YnNETmpMaERKOW01YjdNU2Q0Z21wNHNHbGh4M21JSmNISHZaeEstX1hDR2ZuV2tNbmQweU5HM3NvTHFUZDNZbnhlSzV5SkFpR2RCS0piNjY2RVFBRy1jSnRfVVNKelJXSWhkUm55d1M1LWJEZXJGTS0yYWUzLWw5RnZ2aExfRUJFZXNRMGlTeTM4Y04yNTlDNFdPdldRcmhySWFicWJUUC04ckh0MmJfeXJRMDI5b0pncENoT3dObThpSV9valFfTU1Rd1d1OVpEUkZr?oc=5",
     "date": "3 déc.",
@@ -299,7 +308,7 @@
    },
    {
     "titre": "Échec de la loi logement : L’interdiction de louer des passoires thermiques est maintenue",
-    "resume": "Le projet de loi logement a échoué, ce qui maintient l'interdiction de louer des passoires thermiques selon le calendrier prévu.",
+    "resume": "L'échec d'un projet de loi logement au Parlement confirme le maintien du calendrier d'interdiction de louer les passoires thermiques.",
     "source": "MySweetImmo",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcmp1UjlnV2V3RnNnUTc3cG0ycVNvX01sS2dwQzBQWnFTYlBTekEtd1pwaGVjS0g3elkyUjBDT1JybWlhMURTeUY4blNweWNXdUk4OGU2TUhZdXZfdFZkMTc3MkRjS2I1SWRHdlp2RENXT2M1c3NzOHUzRGR5NlRRVWpGRUNyUQ?oc=5",
     "date": "3 déc.",
@@ -307,7 +316,7 @@
    },
    {
     "titre": "Fonds immobiliers : des épargnants portent plainte contre Crédit Mutuel Arkéa et Praemia",
-    "resume": "Des épargnants engagent des poursuites contre Crédit Mutuel Arkéa et Praemia pour des pertes sur des fonds immobiliers.",
+    "resume": "Des épargnants ont déposé plainte contre Crédit Mutuel Arkéa et Praemia, s'estimant lésés par des fonds immobiliers.",
     "source": "Les Echos",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNXhrZ3NNcWdJSnAzZnRRNXBvNHI2dlFfOWtyVTJBdFlFYkNhRG1idkpaUGN6aF9hOGNvV3paOHdJUEl1WUxsd3J2STBTUGs1VjIxcUpEQnBLM05oTEVINk9tYlN2TVZiZ1RBY1p1X19tV3dvX3otMjAwaEU1b0M3cW43dXotTExvRjY1b1lVYldvdmJpLVhITWdPM0pDZDF2Tk40VWtDY2RTRFFURzBOZU5zX09SS192cDltVmd5TkpQcG8wZUZtYlRUdkEzN0xkRVJoSVNfcHRyM2E4SzJXckVrdw?oc=5",
     "date": "3 déc.",
@@ -323,7 +332,7 @@
    },
    {
     "titre": "Maison fissurée : l'Assemblée vote l'inversion de la charge de la preuve",
-    "resume": "L'Assemblée nationale a voté l'inversion de la charge de la preuve concernant les maisons fissurées, facilitant l'indemnisation des propriétaires.",
+    "resume": "L'Assemblée nationale a voté en faveur de l'inversion de la charge de la preuve pour les maisons fissurées, facilitant l'indemnisation des propriétaires.",
     "source": "Capital.fr",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc2ZQSE5nSzZUTDZMN2VCSmFFd1IzdHFvbUZzMEV4OU5uRE1pOGpyWnR5eXhMZUZ2RjJGSTBMa05wMkpQN3I0YUMyamkyUW9hZVV1aGtCQkJzVjlFQXlMTXFBdlVFV21FOS16N1d6RXlqMGhXWEhTS3VPQ0xrQno5SVdjVzJPN1pRQVA1cE50c2tENjVZYjZIUl9oR1pBbU9ZYWdmTkNzY0pta05hS2V4UEdn?oc=5",
     "date": "3 déc.",
@@ -331,11 +340,11 @@
    },
    {
     "titre": "Mises en chantier : 28 290 logements en octobre, assez pour viser 400 000 par an ?",
-    "resume": "En octobre, 28 290 logements ont été mis en chantier, un rythme insuffisant pour atteindre l'objectif annuel de 400 000.",
+    "resume": "Le nombre de mises en chantier de logements en octobre reste insuffisant pour atteindre l'objectif annuel de 400 000 unités.",
     "source": "Actual Immo",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VWEh5bW1PYUhZd1N0d0JfdHN5OE40R2FIcGlpbnRYNERmQjRsVUZBOTIzc2hUZGRfZjgxenBSTjlrSG82RWRVTXhIUmhzakhxQXRteXVGTENzd3ZYN3ZpVlBSeFRHYUppSnN6Qkw1SEk?oc=5",
     "date": "3 déc.",
-    "impact": "baisse"
+    "impact": "flat"
    }
   ],
   "par": "ia",
@@ -343,38 +352,38 @@
   "niche": [
    {
     "titre": "SCPI Atream Atwin : nouvelle SCPI européenne ciblant un rendement de 6 %, avec une décote de 5 % au lancement",
-    "resume": "Lancement de la SCPI Atream Atwin ciblant un rendement de 6 % avec une décote de 5 %.",
+    "resume": "Lancement de la SCPI européenne Atream Atwin ciblant un rendement de 6 % avec une décote initiale.",
     "source": "FranceTransactions.com",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ2dkeXBEMFhXNm83SFdVZ1A2YVVKRG82VHExZU1RV3FBblhFaDlWbVdtQTZBTGE2SlpFbmFUUEZzemRtbHYtMnBJVjlvczFUZVowNWdLQmVCSWhNczRVVVdpMm1IMTctbWJuOU9ZS0J4YmdsU0xqdElJMFdWS0RIUGVMNzR1cFB2TndzSGZSX1prUU0tWkhlUGg4UEQ?oc=5",
     "date": "3 déc.",
-    "pourquoi": "Utile pour surveiller le marché des SCPI et les nouvelles opportunités de rendement avec décote à l'entrée.",
+    "pourquoi": "Utile pour diversifier en immobilier européen avec un objectif de rendement attractif et un prix d'entrée réduit.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "Immobilier neuf : TVA à 5,5 % pour les investisseurs locatifs (dispositif jeanbrun), les artisans réclament le même traitement pour la rénovation",
+    "resume": "Une TVA à 5,5 % est évoquée pour les investisseurs locatifs dans le neuf via le dispositif Jeanbrun.",
+    "source": "FranceTransactions.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3hMYm1hb3VFbDB3WjRXMW9IVkUweWtOM1FhNkN2TXZSZFRqUGxfSE5OUC1CblhmOTlScm1hZVQ0LUhRY2FfRHNTX3J5dFJLT0FFajNGVE1OX0p2Y05laUNzX2JtcjJHNjI5Y0J3Zkhnd1B4VE0wWHN2bHpXT0dKLUR5NGJJenFERVlLY3hoXzZPeDgyMkVockMycVJna29WWTYxNnFn?oc=5",
+    "date": "3 déc.",
+    "pourquoi": "Pourrait réduire le coût d'acquisition dans le neuf et doper la rentabilité locative si la mesure est confirmée.",
     "impact": "hausse"
    },
    {
     "titre": "Financement participatif immobilier : que faire si le remboursement est en retard ?",
-    "resume": "Des précisions sont apportées sur les démarches en cas de retard de remboursement en financement participatif immobilier.",
+    "resume": "Des retards de remboursement sont signalés dans le financement participatif immobilier.",
     "source": "Hassan KOHEN",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3NFOW02T1NfX1h5NURVRjZvTWJKcmVmREtHS1lxMWdIa1hYSXNmZEhCVkdwTTlZaUtwLTN2bW56UndvazBoUjZWUXlWVjF2bmtBZ3Aza2YtVTJHNWFTYkRtTHl2OUxLRDFRWW9RYXVEbTRBZUdjaVVpUXB3SEtBRXIxWHpGcy00NWc?oc=5",
     "date": "3 déc.",
-    "pourquoi": "Permet aux investisseurs en crowdfunding de mieux évaluer et gérer le risque de défaut.",
+    "pourquoi": "Alerte sur le risque accru de défaut dans ce secteur, à surveiller de près pour les investisseurs en crowdfunding.",
     "impact": "baisse"
    },
    {
-    "titre": "Crédit immobilier : les algorithmes évaluent votre dossier, sans forcément décider seuls",
-    "resume": "Les algorithmes évaluent les dossiers de crédit immobilier, mais la décision finale reste humaine.",
-    "source": "Clubic.com",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTUzSGZqTGZpTWRDR3RudGppZzRCR0lGbW0tS015Z0lTSWl0WlhHYmxqREllMUE5NDBaQURKTm9nTFdEQlBWR2JtamlTT2NUdVItbjgxdl85SWRBSzBPbFQyR1JlTVB6VjRfZHhLWjRoOVpzMUhkeWYyT0gzU3d4NzVkXzdPLWF6R1doSTlXME15YllkQ3MzdVREdF9QNUtzRzJNR2VB?oc=5",
+    "titre": "Le PTZ famille prend une nouvelle tournure au Sénat",
+    "resume": "Le Sénat modifie le Prêt à Taux Zéro (PTZ) pour l'orienter vers les familles.",
+    "source": "Empruntis",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY3ZaLXI3UEQ4bGVadDU2UlktMWhpQ002MTY1d1hFcm05VUJjNDBpM2tXZWZHNFhyQWNPTUk5NlpYVUJ3eXJFTG1XNDlrWXBFTnEyR3QyVHN0RGdYdFBQa24yWjF5ZVZHX21jV3Z3ekc5MjNTeEVJTUZJeUMxallEZlkyd3MtaDFFRFZEYnBDcndyU1hGLWNrUHBKUkZfLThZdHpxdTdMX0FoUks5dzBOVw?oc=5",
     "date": "3 déc.",
-    "pourquoi": "Indique l'importance de la présentation du dossier au-delà des simples critères automatisés.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Immobilier neuf : TVA à 5,5 % pour les investisseurs locatifs (dispositif jeanbrun), les artisans réclament le même traitement pour la rénovation",
-    "resume": "Les artisans demandent une TVA à 5,5 % pour la rénovation, similaire à celle du dispositif Jeanbrun pour le neuf.",
-    "source": "FranceTransactions.com",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3hMYm1hb3VFbDB3WjRXMW9IVkUweWtOM1FhNkN2TXZSZFRqUGxfSE5OUC1CblhmOTlScm1hZVQ0LUhRY2FfRHNTX3J5dFJLT0FFajNGVE1OX0p2Y05laUNzX2JtcjJHNjI5Y0J3Zkhnd1B4VE0wWHN2bHpXT0dKLUR5NGJJenFERVlLY3hoXzZPeDgyMkVockMycVJna29WWTYxNnFn?oc=5",
-    "date": "3 déc.",
-    "pourquoi": "Une telle mesure pourrait réduire le coût des travaux de rénovation énergétique pour les bailleurs.",
+    "pourquoi": "Peut influencer la capacité d'achat des jeunes familles et la demande sur certains types de biens.",
     "impact": "hausse"
    }
   ]
