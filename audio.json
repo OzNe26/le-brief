@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T07:37:41+00:00",
+ "updatedAt": "2026-12-06T17:54:26+00:00",
  "radios": [
   {
    "label": "franceinfo",
@@ -26,18 +26,6 @@
    "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/France_Inter_logo_2021.svg/langfr-330px-France_Inter_logo_2021.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-   "label": "BFM Business",
-   "cat": "Éco & marchés",
-   "name": "BFM Business",
-   "url": "https://audio.bfmtv.com/bfmbusiness_128.mp3",
-   "logo": "logos/bfm-business.jpg",
-   "homepage": "https://bfmbusiness.bfmtv.com/mediaplayer/live-audio/",
-   "codec": "MP3",
-   "bitrate": 256,
-   "uuid": "3a83c34b-ca9d-48c8-916e-9563216ddcdf",
-   "logoSource": "https://www.google.com/s2/favicons?domain=bfmtv.com&sz=128"
-  },
-  {
    "label": "RMC",
    "cat": "Info & sport",
    "name": "RMC",
@@ -48,30 +36,6 @@
    "bitrate": 0,
    "uuid": "",
    "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/RMC_2025.svg/langfr-330px-RMC_2025.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-  },
-  {
-   "label": "Europe 1",
-   "cat": "Info",
-   "name": "Europe 1",
-   "url": "https://europe1.lmn.fm/europe1.mp3",
-   "logo": "logos/europe-1.png",
-   "homepage": "https://www.europe1.fr/",
-   "codec": "MP3",
-   "bitrate": 128,
-   "uuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
-   "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Europe1_FLAT.png/330px-Europe1_FLAT.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-  },
-  {
-   "label": "RTL",
-   "cat": "Info",
-   "name": "RTL",
-   "url": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
-   "logo": "logos/rtl.png",
-   "homepage": "https://www.rtl.fr/",
-   "codec": "AAC",
-   "bitrate": 64,
-   "uuid": "042d3140-227c-4fac-9387-4903b692d5f2",
-   "logoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/RTL_logo.svg/langfr-330px-RTL_logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
    "label": "Radio Classique",
@@ -698,6 +662,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "HORS-SÉRIE GOOGLE - IA & Industrie musicale : un nouvel instrument pour les artistes ?",
+     "date": "2026-12-06T13:00:00+00:00",
+     "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b113c75999d920bf343ce63/media.mp3",
+     "duration": "18:46",
+     "desc": "Après le numérique et le streaming, l'industrie musicale compose avec un nouvel instrument : l'intelligence artificielle. De la création à la production, jusqu'à la promotion, elle ouvre aux artistes des possibilités inédites. Mais comment s'en saisir sans fra…"
+    },
+    {
      "title": "HORS-SÉRIE EDF x FAIVELEY TECH – Bas carbone, haute précision : la plasturgie se réinvente | Episode 21 Cap Électrification",
      "date": "2026-12-05T13:00:00+00:00",
      "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b113b654d353a17b630580c/media.mp3",
@@ -731,13 +702,6 @@
      "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b116903c091e664ecd02959/media.mp3",
      "duration": "22:47",
      "desc": "PERSONNALITES DE L’ANNEE (1/4) – L’emblématique patron du fabriquant de puces Nvidia a démissionné quand sa liaison avec une cheffe d’entreprise chinoise a été révélée avant d’être rappelé à la tête de l’entreprise. Dans « La Story », le podcast d’actualité de…"
-    },
-    {
-     "title": "Rachat de la biotech Insmed par Sanofi : quels risques pour le labo français ?",
-     "date": "2026-12-02T15:50:00+00:00",
-     "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1022f284e4ae079493635f/media.mp3",
-     "duration": "27:05",
-     "desc": "Le groupe pharmaceutique a annoncé le rachat de la biotech américaine Insmed pour 41 milliards de dollars et la Bourse a applaudi. Un pari risqué ? Dans « La Story », le podcast d’actualité des « Echos », Clara Grouzis et ses invités font le point sur cette op…"
     }
    ]
   },
@@ -904,5 +868,9 @@
    ]
   }
  ],
- "errors": []
+ "errors": [
+  "radio BFM Business : <urlopen error [Errno -2] Name or service not known>",
+  "radio Europe 1 : <urlopen error [Errno -2] Name or service not known>",
+  "radio RTL : <urlopen error [Errno -2] Name or service not known>"
+ ]
 }
