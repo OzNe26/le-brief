@@ -1,12 +1,44 @@
 {
-"updatedAt": "2026-12-06T02:49:08+00:00",
+"updatedAt": "2026-12-06T14:30:26+00:00",
 "events": [
 {
-"d": "2026-12-09T20:00:00+01:00",
+"d": "2026-12-07T08:30:00-05:00",
 "allday": false,
-"cat": "banques",
+"cat": "macro",
+"title": "ECB President-Designate Hernandez de Cos Speaks",
+"sub": "🇪🇺 Zone euro",
+"imp": 3
+},
+{
+"d": "2026-12-09T14:00:00-05:00",
+"allday": false,
+"cat": "macro",
 "title": "Décision de taux de la Fed",
-"sub": "Réserve fédérale américaine · conférence de presse 30 min après",
+"sub": "🇺🇸 États-Unis · prévu 4.25% · précédent 4.00%",
+"imp": 3
+},
+{
+"d": "2026-12-09T14:00:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "FOMC Economic Projections",
+"sub": "🇺🇸 États-Unis",
+"imp": 3
+},
+{
+"d": "2026-12-09T14:00:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Communiqué de la Fed",
+"sub": "🇺🇸 États-Unis",
+"imp": 3
+},
+{
+"d": "2026-12-09T14:30:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Conférence de presse de la Fed",
+"sub": "🇺🇸 États-Unis",
 "imp": 3
 },
 {
@@ -26,6 +58,38 @@
 "sub": "ADBE · après la clôture de Wall Street · trimestre clos Nov/2026",
 "imp": 2,
 "tick": "ADBE"
+},
+{
+"d": "2026-12-10T08:30:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Inflation sous-jacente (CPI)",
+"sub": "🇺🇸 États-Unis · prévu 0.2% · précédent 0.3%",
+"imp": 3
+},
+{
+"d": "2026-12-10T08:30:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Core CPI y/y",
+"sub": "🇺🇸 États-Unis · prévu 2.9% · précédent 2.6%",
+"imp": 3
+},
+{
+"d": "2026-12-10T08:30:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Inflation (CPI) sur un mois",
+"sub": "🇺🇸 États-Unis · prévu -0.1% · précédent 0.4%",
+"imp": 3
+},
+{
+"d": "2026-12-10T08:30:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Inflation (CPI) sur un an",
+"sub": "🇺🇸 États-Unis · prévu 3.7% · précédent 3.7%",
+"imp": 3
 },
 {
 "d": "2026-12-10T22:05:00+01:00",
@@ -79,6 +143,14 @@
 "sub": "NKE · après la clôture de Wall Street · trimestre clos Nov/2026",
 "imp": 2,
 "tick": "NKE"
+},
+{
+"d": "2027-02-04T14:15:00+01:00",
+"allday": false,
+"cat": "banques",
+"title": "Décision de taux de la BCE",
+"sub": "Banque centrale européenne · conférence de presse à 14h45",
+"imp": 3
 }
 ],
 "errors": []
