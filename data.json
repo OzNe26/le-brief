@@ -1,12 +1,12 @@
 {
  "general": {
-  "updatedAt": "2026-12-05T22:16:24+00:00",
-  "resume": "L'actualité est marquée par l'exécution d'un soldat aux États-Unis, une première pour l'armée depuis 1961, et la poursuite des tensions en Ukraine. En France, la scène politique est animée par des meetings de candidats à la présidentielle et des mouvements sociaux dans les ports. Le retour d'une publicité emblématique d'Intermarché fait également réagir.",
+  "updatedAt": "2026-12-06T01:11:19+00:00",
+  "resume": "L'actualité est marquée par la première exécution militaire aux États-Unis depuis des décennies et la poursuite des tensions en Ukraine. En France, la scène politique est animée par des déplacements et meetings de candidats à la présidentielle, tandis qu'un mouvement de grève perturbe les ports. Le secteur de la publicité voit le retour d'une campagne marquante pour Noël.",
   "chiffres": [],
   "items": [
    {
     "titre": "États-Unis: l'auteur de la tuerie de la base de Fort Hood a été exécuté par un peloton de l'armée, une première depuis 1961",
-    "resume": "L'armée américaine a exécuté par peloton d'exécution Nidal Hasan, auteur d'un attentat meurtrier en 2009 au Texas. C'est la première fois que l'armée applique la peine capitale depuis 1961.",
+    "resume": "L'armée américaine a exécuté par peloton le soldat Nidal Hasan, auteur d'un attentat en 2009, marquant une première depuis 1961.",
     "source": "RFI",
     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-un-peloton-d-ex%C3%A9cution-de-l-arm%C3%A9e-a-fusill%C3%A9-l-auteur-de-la-tuerie-de-la-base-de-fort-hood",
     "date": "5 déc.",
@@ -15,7 +15,7 @@
    },
    {
     "titre": "Au moins huit morts en Ukraine après des frappes russes dans plusieurs régions",
-    "resume": "Plusieurs frappes russes ont touché différentes régions d'Ukraine, faisant au moins huit morts. Un drone s'est notamment écrasé près d'un sapin de Noël à Zaporijia, blessant cinq personnes dont deux enfants.",
+    "resume": "En Ukraine, des frappes russes ont causé la mort d'au moins huit personnes dans plusieurs régions et blessé des enfants à Zaporijjia.",
     "source": "BFMTV",
     "url": "https://www.bfmtv.com/international/europe/ukraine/au-moins-huit-morts-en-ukraine-apres-des-frappes-russes-dans-plusieurs-regions_AD-202612050401.html",
     "date": "5 déc.",
@@ -24,7 +24,7 @@
    },
    {
     "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
-    "resume": "Jean-Luc Mélenchon a tenu un meeting au Havre pour appeler à élargir sa base électorale en vue de la présidentielle. De son côté, Éric Zemmour a dû écourter un déplacement à Amiens après avoir été visé par des projectiles.",
+    "resume": "Jean-Luc Mélenchon a tenu un meeting au Havre pour appeler à élargir sa base électorale en vue de la présidentielle de 2027.",
     "source": "France 24",
     "url": "https://www.france24.com/fr/europe/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale",
     "date": "5 déc.",
@@ -33,7 +33,7 @@
    },
    {
     "titre": "La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués",
-    "resume": "La grève des marins remorqueurs est reconduite dans les principaux ports français, bloquant toujours des navires commerciaux. Ils protestent contre une demande de mise en conformité de la Commission européenne.",
+    "resume": "Une grève des marins remorqueurs est reconduite dans les ports français, bloquant des navires commerciaux pour contester une législation européenne.",
     "source": "franceinfo",
     "url": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html#xtor=RSS-3-[lestitres]",
     "date": "5 déc.",
@@ -41,30 +41,30 @@
     "categorie": "Économie"
    },
    {
+    "titre": "Eric Zemmour ciblé par des slogans hostiles et des jets d'œufs lors d'un déplacement à Amiens",
+    "resume": "Le candidat Éric Zemmour a dû écourter sa visite au marché de Noël d'Amiens après avoir été la cible de jets de projectiles.",
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-cible-par-des-slogans-hostiles-et-des-jets-d-ufs-lors-d-un-deplacement-a-amiens_8316459.html#xtor=RSS-3-[lestitres]",
+    "date": "5 déc.",
+    "impact": "flat",
+    "categorie": "France"
+   },
+   {
     "titre": "Le Loup « mal-aimé » d’Intermarché fait son retour dans une nouvelle publicité… tout aussi émouvante",
-    "resume": "Intermarché a lancé la suite de sa publicité de Noël mettant en scène le loup « mal-aimé ». Le premier volet avait connu un grand succès en 2025.",
+    "resume": "Intermarché relance sa campagne publicitaire avec le personnage du loup, espérant réitérer le succès commercial de l'année précédente.",
     "source": "20 Minutes",
     "url": "https://www.20minutes.fr/societe/4268087-20261205-loup-mal-aime-intermarche-fait-retour-nouvelle-publicite-tout-aussi-emouvante?at_medium=display&at_campaign=149",
     "date": "5 déc.",
     "impact": "flat",
     "categorie": "Culture"
-   },
-   {
-    "titre": "«Sextorsion» en ligne: Meta supprime près de deux millions de comptes au Nigeria et en Côte d'Ivoire",
-    "resume": "Le groupe Meta a annoncé la suppression de près de deux millions de comptes au Nigeria et en Côte d'Ivoire. Ces comptes étaient soupçonnés d'être liés à des réseaux de « sextorsion » en ligne.",
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/afrique/20261205-sextorsion-en-ligne-meta-supprime-pr%C3%A8s-de-deux-millions-de-comptes-au-nigeria-et-en-c%C3%B4te-d-ivoire",
-    "date": "5 déc.",
-    "impact": "flat",
-    "categorie": "Tech"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview"
  },
  "crypto": {
-  "updatedAt": "2026-12-05T22:16:24+00:00",
-  "resume": "Le marché des cryptomonnaies subit un violent krach, le Bitcoin chutant sous les 44 000 dollars suite à des craintes sur la sécurité technologique face à l'intelligence artificielle et l'informatique quantique. Cette panique entraîne des liquidations massives et d'importantes sorties de capitaux des ETF Bitcoin spot américains. Face à ces menaces, plusieurs projets comme Ethereum et Binance accélèrent leur transition vers une cryptographie post-quantique.",
+  "updatedAt": "2026-12-06T01:11:19+00:00",
+  "resume": "Le marché des cryptomonnaies subit une chute brutale, le Bitcoin tombant sous les 44 000 dollars suite à des craintes sur sa sécurité technologique et la menace quantique. Cette panique entraîne des liquidations massives, des sorties record pour les ETF Bitcoin spot et des pertes latentes considérables pour les grands détenteurs comme MicroStrategy. En parallèle, les projets majeurs comme Ethereum et Binance accélèrent leur transition vers des solutions post-quantiques pour rassurer les investisseurs.",
   "chiffres": [
    {
     "label": "Bitcoin (BTC)",
@@ -94,23 +94,15 @@
   "items": [
    {
     "titre": "Bitcoin sous les 50 000 dollars pour la première fois depuis 2024, puis sous 44 000 dans la nuit",
-    "resume": "Le cours du Bitcoin s'est effondré, passant sous le seuil symbolique des 50 000 dollars pour atteindre environ 44 000 dollars.",
+    "resume": "Le cours du Bitcoin a lourdement chuté, passant sous le seuil symbolique des 50 000 dollars pour atteindre environ 43 000 dollars.",
     "source": "Journal du Coin",
     "url": "https://journalducoin.com/actualites/bitcoin-sous-50000-dollars-premiere-depuis-2024-nuit-44000/",
     "date": "5 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "Panique sur les cryptomonnaies : et si l’intelligence artificielle devenait assez puissante pour briser leur défense",
-    "resume": "Une vague de panique s'est emparée du marché face à la crainte que l'intelligence artificielle ne devienne assez puissante pour briser la sécurité des cryptomonnaies.",
-    "source": "maville.com",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbzcwYThPNUxrZzBRQ0ttZVEwLXFtM3hRblNjZkNFV0g4N0xBVVNYek11T0U2ZWlJQlNhdmhzVzk2MldLQmk2c1ZiYy12NFVKYzdFcWhQMjI4bmNjaThsa3hJNnY3bmhmR0JmZjJnRkxKZ2pmd3RONFZXdUVtWUwyVVFwZnRiMzgxQWM0emJ1ejU5M04xQnhsTUowTnhsTmcydk1sekR0WlpjSDAySnlaRWZvR01DTll1bzBDcmdhS1Y4WEhxMUVha0h5SWtING1UUHVGRlFPVXhQUFZXLVNYZDVGMXFkYVpJMXd6RzNmWTJEdExFeW50UXhaNmNpY1RWUndmdjhTT1lBQQ?oc=5",
-    "date": "5 déc.",
-    "impact": "baisse"
-   },
-   {
     "titre": "Le bitcoin approche 40 000 $, liquidations crypto à 4,34 milliards",
-    "resume": "La chute brutale des cours a provoqué la liquidation de positions pour un montant total de 4,34 milliards de dollars.",
+    "resume": "La baisse généralisée du marché a provoqué la liquidation de positions crypto pour un montant total de 4,34 milliards de dollars.",
     "source": "Bitcoin News",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX2pwQjRwOWM2OERqTTh4R3MtMzlKZlYzS0pKZS0wOFNydVk2cUkxbTNUdUpoT09nV1RtN3lYMHRCUEloV2tadlNBYjktVWpYQk5NT3VyNGsxV3phWlZMN09nNnJRX2hDLTlhcDFKaHN4UVdXMXoycXpHN08wcWZEQ095QnU3QjN2dzNDNjVEdDg3Tl9JeEFoQ21KM0VGY3Z1amF6UDVscS1PV3M?oc=5",
     "date": "5 déc.",
@@ -118,27 +110,35 @@
    },
    {
     "titre": "ETF Bitcoin spot : plus de 1,25 milliard de dollars de sorties en deux jours",
-    "resume": "Les investisseurs institutionnels retirent massivement leurs fonds, avec plus de 1,25 milliard de dollars de sorties nettes des ETF Bitcoin spot en deux jours.",
+    "resume": "Les ETF Bitcoin spot américains ont enregistré des sorties massives, dépassant 1,25 milliard de dollars en seulement deux jours.",
     "source": "Cryptoast",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Sb1RfcWNkbS1DOEhxeHZLTTN0bThQcV93MVBlOXFrRmF2dV9rWWJBSVkzT0FMWDRVZ2dpY3lKWHczVktWQ041cnJaNnNqTVJkT2ZORFo3RXk2QzJwYVE5dHFnQ0Y3YngwTnlZWV9tLXZUcmFoLXc?oc=5",
     "date": "5 déc.",
     "impact": "baisse"
    },
    {
+    "titre": "Panique sur les cryptomonnaies : et si l’intelligence artificielle devenait assez puissante pour briser leur défense",
+    "resume": "Une vague de panique s'est propagée face à la crainte que l'intelligence artificielle puisse briser les défenses cryptographiques des monnaies numériques.",
+    "source": "maville.com",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbzcwYThPNUxrZzBRQ0ttZVEwLXFtM3hRblNjZkNFV0g4N0xBVVNYek11T0U2ZWlJQlNhdmhzVzk2MldLQmk2c1ZiYy12NFVKYzdFcWhQMjI4bmNjaThsa3hJNnY3bmhmR0JmZjJnRkxKZ2pmd3RONFZXdUVtWUwyVVFwZnRiMzgxQWM0emJ1ejU5M04xQnhsTUowTnhsTmcydk1sekR0WlpjSDAySnlaRWZvR01DTll1bzBDcmdhS1Y4WEhxMUVha0h5SWtING1UUHVGRlFPVXhQUFZXLVNYZDVGMXFkYVpJMXd6RzNmWTJEdExFeW50UXhaNmNpY1RWUndmdjhTT1lBQQ?oc=5",
+    "date": "5 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Strategy de Saylor affiche 29 milliards de pertes latentes en bitcoin",
+    "resume": "La société MicroStrategy de Michael Saylor enregistre désormais 29 milliards de dollars de pertes latentes sur ses avoirs en Bitcoin.",
+    "source": "Pasquale Pillitteri",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM200MEx0OVVLTkJ1U2o0d1BJR1RMbWRLaXREeVhkdjluT3g2MnI4TW5KWU1CLU00bWJyWGQ2WHRCWEpNalBXT2JONWdXTjYzemo4dlhIYjlhdUNYSlZ3ZmVlM1Z0V1pjbER0NE1rMjN6U3JwVWNfVHNmWEpENWp1TlR5WndaWVlpSzhIQ2lKeFY2R28wU1BCOTJiZXE?oc=5",
+    "date": "5 déc.",
+    "impact": "baisse"
+   },
+   {
     "titre": "Vitalik Buterin juge la transition post-quantique d'Ethereum« assez simple et désormais bien comprise »",
-    "resume": "Vitalik Buterin se veut rassurant quant à la capacité d'Ethereum à effectuer une transition vers une sécurité post-quantique.",
+    "resume": "Vitalik Buterin s'est montré rassurant quant à la capacité d'Ethereum à effectuer une transition post-quantique, jugeant le processus bien compris.",
     "source": "Cryptoast",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTTFfMVB6X0xSV0c1QTdyZFhUZ2U3cm9ZSVVhQWtWZEtmRE9pRTdWMVVneU1WRGlkWUZPSDlwQ0lzQWo2cHRxUHdyWXZHMkpVNFNkZkpMdWhOMjdYVFdXcjZnRE10OFMyLTNoQWx5NXVsUkNmUHdZR2g4b214VmRDZmFrbGdILXdWcWZaWE1tdmZ3LVlFYXcyRE13WFJVYzdxUkIwM2dMWQ?oc=5",
     "date": "5 déc.",
     "impact": "flat"
-   },
-   {
-    "titre": "Le prêt en Bitcoin de Trump Media présente un risque de 200 millions de dollars",
-    "resume": "L'entreprise de Donald Trump, Trump Media, a dû faire face à un appel de marge de 25 millions de dollars sur un prêt adossé au Bitcoin.",
-    "source": "BeInCrypto FR",
-    "url": "https://fr.beincrypto.com/trump-media-appel-marge-insuffisant/",
-    "date": "5 déc.",
-    "impact": "baisse"
    }
   ],
   "par": "ia",
@@ -150,16 +150,25 @@
     "source": "CryptoTicker.io",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4REpqcDM1eHg4MFYxaG8xNElaQnBKSFZaVlh2MDdTb2htZW1TazlsYjVDSG1abl9QaGEtWW1LLU9WZGVmejFpemdkcFRpYTgtNlF3SDlLcWhZbThHenJkbDlmSnFXMmdwbFdMS01LZDl1ejNY?oc=5",
     "date": "5 déc.",
-    "pourquoi": "Cela indique une forte activité et volatilité sur l'écosystème Solana, les traders cherchant possiblement à échanger des altcoins rapidement.",
+    "pourquoi": "Cela indique une forte activité et volatilité sur l'écosystème Solana, les traders cherchant à échanger rapidement des tokens.",
     "impact": "flat"
    },
    {
     "titre": "XRP pourrait subir un nouveau krach à cause de la dette institutionnelle",
-    "resume": "XRP risque un nouveau krach en raison de la pression exercée par la dette institutionnelle et des appels de marge potentiels.",
+    "resume": "XRP risque un nouveau krach en raison de la pression de vente liée au remboursement d'une dette institutionnelle.",
     "source": "BeInCrypto FR",
     "url": "https://fr.beincrypto.com/xrp-chute-prix-risque-dette-institutionnelle/",
     "date": "5 déc.",
-    "pourquoi": "Il faut surveiller les niveaux de prix critiques qui pourraient déclencher des liquidations forcées de XRP.",
+    "pourquoi": "Un margin call a déjà forcé un remboursement, et d'autres niveaux de liquidation pourraient amplifier la baisse du XRP.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Le prêt en Bitcoin de Trump Media présente un risque de 200 millions de dollars",
+    "resume": "Trump Media a dû payer 25 millions de dollars suite à un appel de marge sur un prêt adossé à des Bitcoins.",
+    "source": "BeInCrypto FR",
+    "url": "https://fr.beincrypto.com/trump-media-appel-marge-insuffisant/",
+    "date": "5 déc.",
+    "pourquoi": "Cela montre le risque pour les entreprises utilisant le Bitcoin comme garantie, une chute continue pouvant forcer d'autres ventes.",
     "impact": "baisse"
    },
    {
@@ -168,23 +177,14 @@
     "source": "The Market Periodical",
     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdXBha2J4X0hVcktHbjJqaW1PSVR0dHY1TDdjSEpGeGxRNzl3WUplOFdxeEZsLTFMWHpMcFlXT05xdm8wLU9ZaTktdmFuSFFPWWU1emtmMzlEWmplNDFRYmhpS2k5Vl8tZl9CclZ6WC1ySmdzdjROZ1pXOXdCYm5GR1RybGhUNkpCV3hqR2lEWER6TEpCYU9XODBCYlM3dDhNd0tEN2NZd3E3ZmcxbkJCQmlkLVJ0U21ZblB3MW0xOVk5MWJUbHFaOXREbXdKdHlfczFfVlNnZl9tazhNT0RJYk0tTjc3elB6WFp5M244UURaNDBkdnlMM1cwVWlRbmVJbnIwZ3J2bw?oc=5",
     "date": "5 déc.",
-    "pourquoi": "La performance de l'action Coinbase est souvent corrélée à la santé globale du marché crypto et au volume des transactions.",
+    "pourquoi": "La santé financière des plateformes est corrélée à l'activité du marché ; une baisse durable peut impacter les revenus de Coinbase.",
     "impact": "baisse"
-   },
-   {
-    "titre": "Ethereum gagne 9 % face au Bitcoin lors de sa meilleure journée de krach depuis 2019",
-    "resume": "Ethereum a surperformé le Bitcoin de 9 % lors de cette journée de krach.",
-    "source": "CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRWhNLVMydWR6R29OS21xQ0l2cFRzVnI0eVVPTUZMTjVWazY2UFN3LTZwbGpRUjdiTzZFdzlnS0x4cTdYRzZIaUhrWkEzeGFfcGt6bndLWTVlU1ByT0FVQmxqRk5RdmZNRkJaNXlNaUs2Y1dUUUJnX2o2dkJZWm1zOVBGQzlNUTAz?oc=5",
-    "date": "5 déc.",
-    "pourquoi": "Cela peut signaler une résilience relative de l'Ether ou une rotation des capitaux vers l'ETH au détriment du BTC pendant la panique.",
-    "impact": "hausse"
    }
   ]
  },
  "actions": {
-  "updatedAt": "2026-12-05T22:16:24+00:00",
-  "resume": "La Réserve fédérale américaine s'apprête à relever ses taux d'intérêt, une décision très attendue par les marchés dans un contexte macroéconomique incertain. Le secteur technologique, particulièrement l'intelligence artificielle, montre des signes de fragilité à Wall Street, tandis que de nombreux dirigeants d'entreprises américaines vendent massivement leurs actions. En Europe, Mercedes-Benz a annoncé un investissement majeur de 7 milliards d'euros en Allemagne.",
+  "updatedAt": "2026-12-06T01:11:19+00:00",
+  "resume": "La Réserve fédérale américaine s'apprête à relever ses taux d'intérêt, une décision très attendue par les marchés malgré des données sur l'emploi décevantes aux États-Unis. Le secteur de l'intelligence artificielle montre des signes de faiblesse, pesant sur la tendance à Wall Street. Par ailleurs, de nombreux dirigeants d'entreprises américaines ont vendu des actions de leur propre société ces dernières heures.",
   "chiffres": [
    {
     "label": "Nvidia (NVDA)",
@@ -214,7 +214,7 @@
   "items": [
    {
     "titre": "La Fed s'apprête à relever ses taux d'intérêt malgré des pertes d'emplois inattendues aux États-Unis",
-    "resume": "La Fed prévoit d'augmenter ses taux d'intérêt prochainement, malgré des données récentes indiquant des pertes d'emplois inattendues aux États-Unis.",
+    "resume": "La Fed devrait augmenter ses taux directeurs prochainement, une mesure prise en dépit de pertes d'emplois inattendues aux États-Unis.",
     "source": "Business AM",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXgtbFRMb3dCYlBOdko3VW0yU21GbDFLLXR2TWN1N1JabTdOaUctQ1BKQVM3WjJZN0tTV0RSNWFmcjdxSXFUbDBabllKN3ZVS3NLWkI0VUFLdTU1R29zUEdGTy1JN2NHSnlIUWU0SWJSYjVuVUlsa2pPbGxlRzR1bHZ3Xy1sMlllejJRNjMyb2t1N0tYMGNZdXBzdUlxQkNkeFhrNldyZ0c5VlVjdm9tdG9TbkVZaC0yOHMwQmNQVVA?oc=5",
     "date": "5 déc.",
@@ -222,7 +222,7 @@
    },
    {
     "titre": "Wall Street : le secteur de l’IA fragilise les marchés américains",
-    "resume": "Le secteur de l'intelligence artificielle, moteur de la récente hausse, montre des signes de faiblesse et fragilise actuellement les indices boursiers américains.",
+    "resume": "Les valeurs liées à l'intelligence artificielle connaissent une phase de fragilité, ce qui impacte négativement les indices boursiers américains.",
     "source": "Leconomiste Maghrebin",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDZPNk5xbFpnQ2VFOEkxVXlRR0dfR2hJU0NaWFR6VTlOTzh1cjE2b0Zjb3lCOFktTU1UMlBERTNMX3BTdmtublhpTUozNUtSOVBTN3pBbUdYcVZ3blA3ZHRRRE5ETzBXUlZfai1BQVN5MzZLYTg4Qkw1NFdPT3l2NXFrY1c4dkhLNFFHV1RzSEFmVTFPLTY2VUpfc1dIcXlxWEZ6b3NGVW9lbE1ETXZXUQ?oc=5",
     "date": "5 déc.",
@@ -230,7 +230,7 @@
    },
    {
     "titre": "Mercedes-Benz scelle un accord d’investissement de 7 milliards € en Allemagne",
-    "resume": "Le constructeur automobile Mercedes-Benz a conclu un accord pour investir 7 milliards d'euros en Allemagne, un signal fort pour son marché domestique.",
+    "resume": "Mercedes-Benz a conclu un accord pour investir 7 milliards d'euros en Allemagne.",
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/stock-market-news/mercedesbenz-scelle-un-accord-dinvestissement-de-7-milliards--en-allemagne-3724722",
     "date": "5 déc.",
@@ -238,27 +238,27 @@
    },
    {
     "titre": "Le PDG de Thermo Fisher Scientific vend des actions pour 7,2 M$",
-    "resume": "Le PDG de Thermo Fisher Scientific a vendu pour 7,2 millions de dollars d'actions de sa société, marquant une cession importante parmi de nombreuses autres ventes de dirigeants.",
+    "resume": "Le PDG de Thermo Fisher Scientific a vendu pour 7,2 millions de dollars d'actions de son entreprise.",
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-thermo-fisher-scientific-vend-des-actions-pour-72-m-93CH-3724739",
     "date": "5 déc.",
     "impact": "flat"
    },
    {
-    "titre": "Seulement la moitié des titres restent au-dessus de leur première clôture après trois mois...L'ivresse des records de SpaceX et d'Anthropic masque la fragilité du marché des introductions en Bourse",
-    "resume": "Le marché des introductions en Bourse (IPO) montre des signes de fragilité, la moitié seulement des nouvelles actions restant au-dessus de leur cours de clôture initial après trois mois.",
-    "source": "BFM Bourse",
-    "url": "https://www.tradingsat.com/actualites/marches-financiers/seulement-la-moitie-des-titres-restent-au-dessus-de-leur-premiere-cloture-apres-trois-moisl-ivresse-des-records-de-spacex-et-d-anthropic-masque-la-fragilite-du-marche-des-introductions-en-bourse-1174836.html",
+    "titre": "Un directeur de DoorDash cède des actions pour 4,05 M$",
+    "resume": "Un administrateur de DoorDash a cédé des actions pour un montant de 4,05 millions de dollars.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-doordash-cede-des-actions-pour-405-m-93CH-3724678",
     "date": "5 déc.",
-    "impact": "baisse"
+    "impact": "flat"
    },
    {
-    "titre": "Cheniere et Roivant entreront dans le S&P 500 le 21 décembre",
-    "resume": "Les sociétés Cheniere et Roivant s'apprêtent à rejoindre l'indice boursier de référence S&P 500 à partir du 21 décembre.",
-    "source": "https://www.leconseilpatrimoine.fr/",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLTdTRGZDUXBFaUVMTzhjZHkxT25leUVra2RSdWkzalQwMkNoelpJWF9QRDJIamRITGdOaGctQUpubDBtbTNDQThaNEhSUmgtQWYtWEZBMVJRSEVtLVZpY0I1MFBhcDNiQnhzUHpFSkFTdzhObnliTVV4Vlh1OVlzOGZaOEJ3eTU1R3cxRTZQYUw2cHRYdF9PWWM0TmlFeFRHaDhvd0YwRmhGb09PajR5WE5mQUxVZ2o4M3lmMmdwekR2Zw?oc=5",
+    "titre": "Un actionnaire majeur de Talos Energy cède pour 53,19M$ d’actions",
+    "resume": "Un actionnaire important de Talos Energy a vendu des titres pour une valeur dépassant 53 millions de dollars.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/insider-trading-news/un-actionnaire-majeur-de-talos-energy-cede-pour-5319m-dactions-93CH-3724727",
     "date": "5 déc.",
-    "impact": "hausse"
+    "impact": "flat"
    }
   ],
   "par": "ia",
@@ -266,49 +266,57 @@
   "niche": [
    {
     "titre": "Un administrateur de Henry Schein achète pour 833.130$ d’actions",
-    "resume": "Un administrateur de Henry Schein a acheté pour plus de 833 000 dollars d'actions de l'entreprise.",
+    "resume": "Un administrateur de Henry Schein a acheté pour plus de 833 000$ d'actions.",
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-henry-schein-achete-pour-833130-dactions-93CH-3724682",
     "date": "5 déc.",
-    "pourquoi": "Cet achat d'initié important peut signaler une confiance dans les perspectives de l'entreprise du secteur de la santé, à contre-courant des nombreuses ventes actuelles.",
+    "pourquoi": "Cet achat important par un initié peut signaler une confiance dans la valorisation actuelle ou les perspectives de l'entreprise du secteur de la santé.",
     "impact": "hausse"
    },
    {
-    "titre": "Binance déplace ses actifs en cold wallet et investit 10 millions $ dans la sécurité quantique",
-    "resume": "Binance transfère ses actifs vers des portefeuilles sécurisés et investit dans la sécurité quantique.",
+    "titre": "Anthropic et OpenAI affirment que leurs modèles d’IA ont détecté des failles cryptographiques",
+    "resume": "Anthropic et OpenAI affirment que l'IA peut détecter des failles cryptographiques.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/cryptocurrency-news/binance-deplace-ses-actifs-en-cold-wallet-et-investit-10-millions--dans-la-securite-quantique-3724671",
+    "url": "https://fr.investing.com/news/stock-market-news/anthropic-et-openai-affirment-que-leurs-modeles-dia-ont-detecte-des-failles-cryptographiques-3724730",
     "date": "5 déc.",
-    "pourquoi": "Cette action souligne l'importance croissante de la sécurité face aux futures menaces technologiques, ce qui pourrait influencer le secteur de la crypto et de la cybersécurité.",
+    "pourquoi": "Cela souligne les risques et opportunités pour le secteur de la cybersécurité et les entreprises dépendantes du chiffrement.",
     "impact": "flat"
    },
    {
-    "titre": "L’action FormFactor a chuté de 47 % après le signal de surévaluation d’InvestingPro Par Investing.com",
-    "resume": "L'action FormFactor a perdu près de la moitié de sa valeur suite à un signal de surévaluation.",
-    "source": "Investing.com France",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX1lueHhaVDRYak5JTDIzN21qaTRNVEI4Yk4yZlBUU1RVcnZNMXM5R2dfMkZpbklFNEwyM3EtandkdVJaNmdJZkdJM3EwZ3FidzRvcUs3VTNJemlRZFdEYTRMSTZUTUN4VnpvNDYzOWhoYWd4aU1aa1llTlVIQ0lhSVZoUTUxdWJ2QUhlRTBxMnNrc0R1RXZTX3hqLUZ3US1LTURLa2ozcVJfdzNBRkdVWWQ3c0VTQWg3a3pzelB3aXZYdGh4MmJ1S2ZtNFlQcV9XdW5lNzhVbw?oc=5",
+    "titre": "Binance déplace ses actifs en cold wallet et investit 10 millions $ dans la sécurité quantique",
+    "resume": "Binance investit 10 millions $ dans la sécurité quantique.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/cryptocurrency-news/binance-deplace-ses-actifs-en-cold-wallet-et-investit-10-millions--dans-la-securite-quantique-3724671",
     "date": "5 déc.",
-    "pourquoi": "Cela montre l'impact potentiel des outils d'analyse financière sur le cours des petites capitalisations technologiques et l'importance de surveiller les indicateurs de valorisation.",
-    "impact": "baisse"
+    "pourquoi": "Cet investissement montre l'importance croissante de la menace quantique pour la sécurité des crypto-actifs à long terme.",
+    "impact": "flat"
    }
   ]
  },
  "immo": {
-  "updatedAt": "2026-12-05T22:16:24+00:00",
-  "resume": "La hausse des taux de crédit immobilier s'accélère, dépassant les 4 % sur 25 ans, ce qui entraîne une baisse des ventes de maisons en Île-de-France et augmente les marges de négociation pour les acheteurs. Parallèlement, le marché locatif pourrait être impacté par des décisions sénatoriales concernant les dispositifs fiscaux et par l'échec d'un projet de loi de relance du logement. La performance énergétique devient un facteur clé de valorisation, l'écart de prix se creusant entre les logements bien classés et les passoires thermiques.",
+  "updatedAt": "2026-12-06T01:11:19+00:00",
+  "resume": "Les taux de crédit immobilier poursuivent leur hausse, dépassant parfois les 4 % sur 25 ans, et les banques exigent davantage d'apport personnel. Le marché immobilier subit un ralentissement, notamment en Île-de-France où les ventes de maisons chutent, tandis que l'écart de prix se creuse entre les logements performants et les passoires thermiques. Par ailleurs, les acteurs du secteur explorent l'intelligence artificielle et les fintechs pour l'avenir de l'immobilier.",
   "chiffres": [],
   "items": [
    {
     "titre": "Crédit immobilier : le cap des 4 % franchi sur 25 ans, voici le montant que votre mensualité ne peut plus financer",
-    "resume": "Les taux de crédit immobilier franchissent le cap des 4 % sur 25 ans, réduisant la capacité d'emprunt des ménages.",
+    "resume": "Les taux de crédit immobilier continuent de grimper, atteignant plus de 4 % pour les prêts sur 25 ans, ce qui réduit la capacité d'emprunt des ménages.",
     "source": "Bourse Inside",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3lrbWZDWDVwaU5JQTQyX3pzTElfRHB0SVFLaG13cUZqb29XR2x1UzQ2T1hmeFJCNzMya09Ub0RRbmxpS0toak1UWU1VanB1X2plOUdhdGhSYlFoQ3BNUU9VVkNDdU9WUTBCUlQteFMxbGhLM1hIVkZPSEI1RFRvWkFHbm9kTldybUpCb1lYa043akI5dFB2dHZ2dlRmcTUwWHVIeVZvRnhxMlVzbERib3BZZk11SlJGQjNjYXlBUGlQN2c5QjBRV1RvdmdReVdHaTc2YmNOSWc0LTg?oc=5",
     "date": "5 déc.",
     "impact": "baisse"
    },
    {
+    "titre": "Crédit immobilier : Avec des taux à plus de 4 %, les banques réclament aussi davantage d’apport",
+    "resume": "En plus de la hausse des taux, les établissements bancaires demandent désormais un apport personnel plus conséquent pour accorder un prêt.",
+    "source": "MySweetImmo",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2JQR0hzQTc4Nk9oVGZqWVlkOUlhVWxiTlF1SGk2eTlINm5FbjdBcXRuc2lwelRudFl1VVVTTkJKQzViVjJ1WEl4TGZfdUk2VzJ4aVVCcEI2YmZ1VHpyYTNDLWFDT2hkQnNjNGJTTlpmUkpFaUkzOVlsRHN0UjJ6Qy1sY1ktMzM4em1pUHZQdWRIOGxoSXFZN0pBV05EUQ?oc=5",
+    "date": "5 déc.",
+    "impact": "baisse"
+   },
+   {
     "titre": "Maisons en Île-de-France : les ventes chutent de 9 %, quelle marge pour négocier un pavillon ?",
-    "resume": "En Île-de-France, les ventes de maisons chutent de 9 %, ouvrant la voie à des négociations plus importantes.",
+    "resume": "Le volume des ventes de maisons en Île-de-France enregistre une baisse significative de 9 %, ouvrant la voie à de plus grandes marges de négociation.",
     "source": "www.leconseilpatrimoine.fr",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTkxXV2dXdW1JVWFxcTNyaklzcjVSenZEeGwwUmZzOVk5alVPd0JsX1BESWpHRDVHMUZGdkhuMkc1bEJLYUFuenM5elNlbDdIVHJzMlRnMDdIUEJHd283M2ttNmdmRy1UTFE1cU1zQnNqTEx5VXVydXZwVElvRUUxV3FLZGdvT290WXo0bDVtZTVhMzZtR2ZDaHFDUTAwUEwzTWZCUmlqZTZUN0N2TW9LeWJjZUpoSFRjVGtkSFQwT2x0OHYwZ094c2xWNA?oc=5",
     "date": "5 déc.",
@@ -316,7 +324,7 @@
    },
    {
     "titre": "Maison classée G : 25 % moins chère qu'une maison classée D selon les notaires, un écart qui s'est creusé de 8 points en 3 ans",
-    "resume": "L'écart de prix entre les maisons classées G et D s'est accentué, atteignant 25 % en défaveur des passoires thermiques.",
+    "resume": "La décote des logements classés G s'accentue, atteignant 25 % par rapport aux biens classés D, sous l'effet de la réglementation thermique.",
     "source": "JeChange",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZkJkeEhMZ1J6MEtzdVZxM0hjaG91dG5VYTg3YXl2X3VDQzBXYVVmZGF4M2M3N3ItQ1pUZWVfaVpXdmtmVXkxRDNrUk5LS2xjVDRGZzFiU0NlX3dXYVkxbGp4bDU2cHlCOHdaYVlCTlVWd1BSTHkzbWR3RXRXdzdNNm5ydW0ySDQ1dGNWMXFlNkJQTl9HVWNKZXBZV2VyWnRoTTBHMHluMFVIWngzQmxwTzg2NHdmdw?oc=5",
     "date": "5 déc.",
@@ -324,19 +332,11 @@
    },
    {
     "titre": "Députés et sénateurs ont échoué à trouver un compromis sur le projet de loi de relance du logement",
-    "resume": "Le Parlement n'a pas réussi à s'accorder sur le projet de loi visant à relancer le secteur du logement.",
+    "resume": "Le projet de loi visant à relancer le secteur du logement est bloqué suite à l'échec des discussions entre députés et sénateurs.",
     "source": "Sud Radio",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YYm8tQ05FSzJIVjNDbGZCanBVTzhibUpGQ3lWcWo3X1l0Ni15QU51cHBwTDdoUUtJVWlPc2xhUWVrd2o4aEloelRTYlZFUUdZNFhtSVhzU19wQjFpWDNXRm8tRmkwRzFvZ2FHYnNn?oc=5",
     "date": "5 déc.",
     "impact": "flat"
-   },
-   {
-    "titre": "Immobilier professionnel : les transactions décrochent, les bureaux sous pression",
-    "resume": "Le marché de l'immobilier professionnel est sous pression, marqué par un décrochage des transactions de bureaux.",
-    "source": "Challenge.ma",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcVU1WjlQLWF6V2x2V2VpREJvMkdSYUZtcms5VEtpQ2xhR09feG45V1NTRDZQVmhPNzlxcEFBcGE4dXc4MXhNa0pKclZxUHhMajZiRHJsUVg4SEx4LXJ0V2ZIMU1vNDNhVE5BZ1gtLUJfTzY3QmUwLUpQbnN1NHZ4TXhHRXhCd0ZXNHdxeE1OeGZoVWJFNW10UThWNXpVeVhNckIya0xCby1oZ010czc2Rg?oc=5",
-    "date": "5 déc.",
-    "impact": "baisse"
    },
    {
     "titre": "Leboncoin immo prépare ses annonces à l’essor des assistants IA",
@@ -351,40 +351,31 @@
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Loc'Avantages et Denormandie : les 3 votes du Sénat qui concernent les bailleurs pour 2027",
-    "resume": "Le Sénat a voté des mesures concernant les dispositifs Loc'Avantages et Denormandie pour 2027.",
-    "source": "Actual Immo",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6bDlkOGNHU0owOFNKV2dPSTAxdGVyTEgzUlhJek0wbXQ3a3Bscno5V1dhWHFId1c3eV94WVdxYkV1bVAzaHZNUlI4QkwyTjBSeDhmOHFGMU96UQ?oc=5",
+    "titre": "Viager : Viagimmo ouvre une agence à Bordeaux",
+    "resume": "Le réseau Viagimmo étend son maillage en ouvrant une nouvelle agence spécialisée en viager à Bordeaux.",
+    "source": "MySweetImmo",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xbVZzNUdvdlBUYnJNeUpqdHNleXV6eTZIcE5PMmluWlR2MDBoOXZ2em1lNkUzVzcyaHNlelk1MTFPVzdSempYamxOMHhHTzkzaVg5ZjAzSjIxSmptelpTSXM1eW9odWIwWWZlNTl5anJOc0ZVcmNHV25FWQ?oc=5",
     "date": "5 déc.",
-    "pourquoi": "Utile pour les investisseurs locatifs ; surveiller l'évolution de la fiscalité et des incitations à la rénovation.",
+    "pourquoi": "Cela signale un intérêt croissant pour le viager, une stratégie d'investissement alternative. Il faut surveiller le volume de transactions dans ce secteur de niche.",
     "impact": "flat"
-   },
-   {
-    "titre": "Résidence secondaire invendue : Vous avez jusqu’au 31 décembre pour réclamer un remboursement d’impôt",
-    "resume": "Les propriétaires de résidences secondaires invendues ont jusqu'au 31 décembre pour demander un remboursement d'impôt.",
-    "source": "MySweetImmo",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWN2LVlGV2Q5WDFySGFsUm10bHpPY0xGSkJ5SFJKNXlxelE1cWZKMDctSjl1alNMblQ5VHFMd0lkWlo5S1lzNU9OTmhRUDROOHBvRzJHaTRDTGtFZml2dVgwQ3V3WWRBWDdBSFpGUWdNQ2wtV2tSNWI4blFLTW1peGlqZHZsdHZlTkpmaU5IR0E3cDAzdXFwX2NLWVhsSjlG?oc=5",
-    "date": "5 déc.",
-    "pourquoi": "Concerne la trésorerie des propriétaires ; une opportunité fiscale à court terme à vérifier.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "Maison et sécheresse : Ce simulateur gratuit vous permet d’évaluer le risque de fissures",
-    "resume": "Un simulateur gratuit permet d'évaluer le risque de fissures liées à la sécheresse pour les maisons.",
-    "source": "MySweetImmo",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ3I4R2ZTbmNxM1h1dDJOYmpNNUhwZzZ0Zk00a3ZiTmc3Nnl1WWZGbC1TYU90YTNrdG10QlRlWjgxU3RQX2JQN0owckFqYnVHa3IwcDE1X0VXRlQwV2tLZjdVZm1tZVBXSWRMaEtaRk51MDVxOGU0emN0anlGNmxsN0NGTGRtbWJVNmtoag?oc=5",
-    "date": "5 déc.",
-    "pourquoi": "Utile pour l'évaluation des risques climatiques avant achat, pouvant impacter la valeur ou nécessiter des travaux.",
-    "impact": "baisse"
    },
    {
     "titre": "L'avenir de l'immobilier dépend également des fintechs",
-    "resume": "L'avenir du secteur immobilier est de plus en plus lié au développement des fintechs.",
+    "resume": "L'évolution future du secteur immobilier est de plus en plus liée au développement des technologies financières (fintechs).",
     "source": "The Portugal News",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTERrOEc5bFhKMG1tcU1YWURLZTJESzY3NFZtWHJ0WWRMQVMxNXhQb0ltQkJ3MDVyczFrU2lqeVROdk1jeEk4VHBjQVh0cnhvWDJXbFR1ODNHQVEyVGRBd0lXWFoyR09pcGE4SGdJX1FOSFRjU2JGVVpESTd3cFpJY1d2SjBlaGFibW96NGN3NlFnWEdaSmVwOG9zSU1UQVhfSjhrd3VWRDB3ampKa0xaNnRucnFQWVU?oc=5",
     "date": "5 déc.",
-    "pourquoi": "Surveiller l'émergence de nouveaux services financiers ou technologiques pour l'investissement.",
+    "pourquoi": "Cela pourrait transformer la gestion de patrimoine immobilier ou la tokenisation. Surveiller les startups qui facilitent l'investissement fractionné.",
     "impact": "flat"
+   },
+   {
+    "titre": "Maison et sécheresse : Ce simulateur gratuit vous permet d’évaluer le risque de fissures",
+    "resume": "Un simulateur gratuit permet d'évaluer les risques de fissures sur les maisons liés à la sécheresse.",
+    "source": "MySweetImmo",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ3I4R2ZTbmNxM1h1dDJOYmpNNUhwZzZ0Zk00a3ZiTmc3Nnl1WWZGbC1TYU90YTNrdG10QlRlWjgxU3RQX2JQN0owckFqYnVHa3IwcDE1X0VXRlQwV2tLZjdVZm1tZVBXSWRMaEtaRk51MDVxOGU0emN0anlGNmxsN0NGTGRtbWJVNmtoag?oc=5",
+    "date": "5 déc.",
+    "pourquoi": "Cet outil aide à évaluer les risques climatiques avant un achat, impactant la valeur à long terme des maisons individuelles.",
+    "impact": "baisse"
    }
   ]
  }
