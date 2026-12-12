@@ -1,70 +1,70 @@
 {
  "general": {
-  "updatedAt": "2026-12-11T23:20:04+00:00",
-  "resume": "En France, le gouvernement de Sébastien Lecornu a survécu à deux motions de censure déposées après l'utilisation du 49.3 pour le budget de la Sécurité sociale. À l'international, Gadi Eisenkot a été investi Premier ministre d'Israël, succédant à Benjamin Netanyahu. Dans le secteur de la tech, Grand Theft Auto 6 a été sacré jeu de l'année lors des Game Awards.",
+  "updatedAt": "2026-12-12T03:44:38+00:00",
+  "resume": "L'actualité est marquée par l'annonce de trêves pour les fêtes en Ukraine acceptées par la Russie, tandis que le Sénat américain a voté un budget provisoire pour éviter le shutdown. Sur le plan technologique, OpenAI a lancé GPT-6.3 Astra pour corriger sa précédente version et les États-Unis durcissent les règles sur l'informatique quantique. En France, le gouvernement a de nouveau engagé sa responsabilité sur le budget via le 49.3.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Budget : les deux motions de censure sont rejetées à l'Assemblée",
-    "resume": "L'Assemblée nationale a rejeté les deux motions de censure déposées contre le gouvernement, permettant à l'équipe de Sébastien Lecornu de rester en place et de poursuivre l'adoption du budget.",
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-budget-les-deux-motions-de-censure-sont-rejet%C3%A9es-%C3%A0-l-assembl%C3%A9e",
+    "titre": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+    "resume": "Donald Trump a annoncé que Vladimir Poutine acceptait deux trêves en Ukraine pour le Nouvel An et le Noël orthodoxe, ainsi qu'un important échange de prisonniers.",
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump",
     "date": "11 déc.",
+    "impact": "flat",
+    "categorie": "Monde"
+   },
+   {
+    "titre": "Aux Etats-Unis, le shutdown évité de justesse avant Noël avec l’adoption au Sénat d’un budget provisoire",
+    "resume": "Le Sénat américain a adopté un budget provisoire, qui doit être promulgué par Donald Trump, évitant ainsi une paralysie budgétaire avant les fêtes.",
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html",
+    "date": "12 déc.",
+    "impact": "flat",
+    "categorie": "Monde"
+   },
+   {
+    "titre": "OpenAI corrige le tir en urgence avec GPT-6.3 Astra : quotas triplés dans ChatGPT, analyse vidéo native et prix cassé face à Claude",
+    "resume": "OpenAI a déployé GPT-6.3 Astra, augmentant les quotas et ajoutant l'analyse vidéo native, moins d'un mois après la sortie de la version précédente.",
+    "source": "Frandroid",
+    "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/openai-chatgpt/3362965_openai-corrige-le-tir-en-urgence-avec-gpt-6-3-astra-quotas-triples-dans-chatgpt-analyse-video-native-et-prix-casse-face-a-claude",
+    "date": "11 déc.",
+    "impact": "flat",
+    "categorie": "Tech"
+   },
+   {
+    "titre": "Budget de l'Etat : \"La perspective d'une crise financière est, à cette heure, écartée\", se satisfait Sébastien Lecornu, que le RN ne compte pas censurer",
+    "resume": "Le Premier ministre français a utilisé l'article 49.3 pour faire adopter la partie recettes du budget de l'État, malgré les motions de censure de l'opposition.",
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html#xtor=RSS-3-[lestitres]",
+    "date": "12 déc.",
     "impact": "flat",
     "categorie": "France"
    },
    {
-    "titre": "Gadi Eisenkot devient Premier ministre d’Israël avec une majorité fragile",
-    "resume": "Gadi Eisenkot a été désigné nouveau Premier ministre d'Israël par la Knesset avec une courte majorité, mettant fin au long mandat de Benjamin Netanyahu.",
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-gadi-eisenkot-devient-premier-ministre-d-isra%C3%ABl-avec-une-majorit%C3%A9-fragile",
-    "date": "11 déc.",
+    "titre": "Les Etats-Unis durcissent les règles d’exportation sur l’informatique quantique pour protéger la sécurité nationale",
+    "resume": "Les États-Unis restreignent les exportations de technologies liées à l'informatique quantique pour des raisons de sécurité nationale.",
+    "source": "Le Monde",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html",
+    "date": "12 déc.",
     "impact": "flat",
     "categorie": "Monde"
    },
    {
-    "titre": "Games Awards : Sacré jeu de l’année, « GTA 6 » réalise un braquage en matière de récompenses",
-    "resume": "Le jeu vidéo Grand Theft Auto 6 a remporté le titre de jeu de l'année lors de la cérémonie des Game Awards.",
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/gaming/jeux_video/4269351-20261211-games-awards-sacre-jeu-annee-gta-6-realise-braquage-matiere-recompenses?at_medium=display&at_campaign=149",
-    "date": "11 déc.",
-    "impact": "flat",
-    "categorie": "Tech"
-   },
-   {
-    "titre": "Le risque d'attaque israélienne unilatérale contre l'Iran baisse: le pétrole se réduit de près de 5% après la prise de fonction du successeur de Benjamin Netanyahu",
-    "resume": "Les cours du pétrole ont baissé de près de 5 %, les investisseurs estimant que le risque géopolitique diminue suite au changement de Premier ministre en Israël.",
-    "source": "BFMTV",
-    "url": "https://www.bfmtv.com/economie/entreprises/energie/le-baril-de-brent-s-approche-des-85-dollars-le-wti-americain-sous-les-78-dollars-le-petrole-chute-de-pres-de-5-apres-la-prise-de-fonction-du-nouveau-premier-ministre-israelien_AD-202612110433.html",
-    "date": "11 déc.",
-    "impact": "flat",
-    "categorie": "Économie"
-   },
-   {
-    "titre": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
-    "resume": "Selon l'OCDE, l'adoption de l'intelligence artificielle au travail progresse lentement, la plupart des cadres l'utilisant principalement pour des tâches non essentielles.",
-    "source": "Le Monde Pixels",
-    "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-utilisation-de-l-intelligence-artificielle-au-travail-peine-a-decoller-selon-l-ocde_6820699_3234.html",
-    "date": "11 déc.",
-    "impact": "flat",
-    "categorie": "Tech"
-   },
-   {
-    "titre": "Au moins quatre morts dans des frappes russes sur plusieurs villes ukrainiennes, Volodymyr Zelensky estime que \"la Russie ne s'intéresse qu'à la poursuite des tueries\"",
-    "resume": "De nouvelles frappes russes ont touché plusieurs villes ukrainiennes, faisant au moins quatre morts, peu après une conférence de presse de Vladimir Poutine.",
+    "titre": "EuroMillions : le jackpot de 157 millions d'euros remporté en France",
+    "resume": "Un joueur en France a remporté le jackpot de l'EuroMillions s'élevant à plus de 157 millions d'euros.",
     "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-quatre-morts-dans-des-frappes-russes-sur-plusieurs-villes-ukrainiennes-volodymyr-zelensky-estime-que-la-russie-ne-s-interesse-qu-a-la-poursuite-des-tueries_8324655.html#xtor=RSS-3-[lestitres]",
+    "url": "https://www.franceinfo.fr/culture/euromillions-le-jackpot-de-157-millions-d-euros-remporte-en-france_8325975.html#xtor=RSS-3-[lestitres]",
     "date": "11 déc.",
     "impact": "flat",
-    "categorie": "Monde"
+    "categorie": "France"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview"
  },
  "crypto": {
-  "updatedAt": "2026-12-11T23:20:04+00:00",
-  "resume": "Le Bitcoin connaît une forte baisse, repassant sous les 47 000 dollars, pénalisé par une inflation américaine persistante et la chute des valeurs technologiques. Malgré cette panique, exacerbée par les craintes liées à l'informatique quantique, l'activité sur le réseau Bitcoin atteint des sommets. En parallèle, l'adoption institutionnelle se poursuit avec l'ouverture des cryptos aux clients de Société Générale-FORGE.",
+  "updatedAt": "2026-12-12T03:44:38+00:00",
+  "resume": "Le marché du Bitcoin reste sous pression, chutant brièvement sous les 46 000 dollars face aux craintes liées à l'informatique quantique et à la remontée des taux. Parallèlement, Goldman Sachs a suspendu son projet d'ETF Bitcoin à revenu premium. Malgré la baisse générale, certaines cryptomonnaies comme le Litecoin affichent une progression.",
   "chiffres": [
    {
     "label": "Bitcoin (BTC)",
@@ -93,50 +93,50 @@
   ],
   "items": [
    {
-    "titre": "Inflation tenace à 3,7 % : Wall Street décroche et janvier s’assombrit",
-    "resume": "L'inflation américaine stagne à 3,7 %, provoquant une chute de Wall Street et augmentant la probabilité d'une hausse des taux de la Fed en janvier.",
+    "titre": "Bitcoin : Le spectre d’une chute sous les 45000 $ refait surface",
+    "resume": "Le cours du Bitcoin a affiché une baisse significative, touchant brièvement les 45 620 dollars, pénalisé par une corrélation défavorable avec les marchés traditionnels.",
     "source": "Cointribune",
-    "url": "https://www.cointribune.com/inflation-tenace-a-37-wall-street-decroche-et-janvier-sassombrit/",
+    "url": "https://www.cointribune.com/bitcoin-le-spectre-dune-chute-sous-les-45000-refait-surface/",
     "date": "11 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "Cours du BTC : le bitcoin chute de près de 5 % à 46 700 dollars, alors que les craintes liées à l’IA plombent les valeurs technologiques asiatiques",
-    "resume": "Le cours du Bitcoin chute sous les 47 000 dollars, entraîné par la baisse des actions technologiques asiatiques et les craintes liées au financement de l'IA.",
-    "source": "CoinDesk",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdVVBaGJYYlpKdDJSWWxiaEpyLUVMYWhKYlRGTDRqNkhVSkc3SV9iaTZsaC1iM1pjY3cydjFpa0wwUFhWZUxCbloxbUUxRzlOTkd6QUZfZzRWS0RHcmt3Zjk3c2pQZDJlamI0X2dMSHpZR1JqMFNQcFU1VjBDVkJNQzlNc1ljMUVfSE1BRHp5TmxNcWgxLVAzSURPMzBoV3R0OTBCQzB5X0ZhaG1qSzdwMzlsWGlONmJxbmpB?oc=5",
-    "date": "11 déc.",
-    "impact": "baisse"
+    "titre": "Goldman Sachs renonce à son projet de lancement d'un ETF « Bitcoin Premium Income »",
+    "resume": "Goldman Sachs a décidé de ne pas lancer son ETF « Bitcoin Premium Income » suite à un accord stratégique majeur.",
+    "source": "Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdmlmb1luTU1fc0lXLVdiTFo3Z1VMU2FvWkVUYXg2Yk81ZGFzdGRSc3RCc0NjSUMwSmpaNDdENEc0MndNQVYwVUhUZE93Z0g4MHJwOUFnOGVybF9oVnpGSVBrZ1lBa1U1ZV9hNk9waUJYbFZDa0s4QzdqZFJaRFZiTlhlMEFPakxRMmJjdkN0ckJObXNRZDY4S2tGbU5tdVlyZkVrRDRyd2g0T0RZU0UySHI4dU1mdw?oc=5",
+    "date": "12 déc.",
+    "impact": "flat"
    },
    {
-    "titre": "Société Générale-FORGE ouvre l'achat et la vente de bitcoin, d'ether et de solana à ses clients institutionnels",
-    "resume": "Société Générale-FORGE permet désormais à ses clients institutionnels d'acheter et de vendre du Bitcoin, de l'Ether et du Solana.",
-    "source": "Journal Du Coin",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkItU18yYTAxeHYweTBwckpHeUhNeWNHdTkwMGhVZ0I2S0pXT0wzVWpZMGNkdkN0b2RUNGxlQUVyYllzMWVjQ05nZF8zT1dFN0J5QTUzTGNNVkpOTlRGYk8yb1c2aTN1cEItQzVWbU1walFPMHFGa3NnX3QwWXhhdTBtMHNPcWZlbEtsTm5IYV90bzVhQ0otdEhHZw?oc=5",
-    "date": "11 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "Bitcoin : Coinbase se donne jusqu’au 19 janvier pour protéger ses BTC",
-    "resume": "Coinbase migre les fonds de ses clients vers des portefeuilles résistants aux attaques quantiques, se donnant jusqu'au 19 janvier 2027 pour finaliser l'opération.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/bitcoin-coinbase-se-donne-jusquau-19-janvier-pour-proteger-ses-btc/",
+    "titre": "30 milliards de dollars de Bitcoin vulnérables aux ordinateurs quantiques transférés vers des adresses plus sûres en une semaine",
+    "resume": "Face à la menace potentielle des ordinateurs quantiques, environ 30 milliards de dollars en Bitcoin ont été déplacés vers des adresses plus sécurisées en une semaine.",
+    "source": "CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVF0cENJaHgyVlgtb1lBcVZxaEdrdS1ySjloeHp5c09SSkdrcGNUM05jdVUxN3FYYV92R2NwdHNtVDhDemZwcHNpU0lrb2lYckRQNFRJMTh3VGF4djJ0aFQ5Ym9nODA2ckhCNFRUVlYxSGtfMTEzV1RyQTJva0c2eWliQmVtbFpXZVZYM2VlbzE1a3gwc2lqdQ?oc=5",
     "date": "11 déc.",
     "impact": "flat"
    },
    {
-    "titre": "Bitcoin : Le réseau n’a jamais été aussi actif depuis août 2025",
-    "resume": "Malgré la baisse des prix, le nombre d'adresses actives sur le réseau Bitcoin a atteint son plus haut niveau depuis août 2025.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/bitcoin-le-reseau-na-jamais-ete-aussi-actif-depuis-aout-2025/",
+    "titre": "Faille Ledger : vos Bitcoin sont-ils concernés par la faille des adresses Taproot ?",
+    "resume": "Ledger a confirmé une vulnérabilité liée aux adresses Taproot dans une ancienne version de son application Bitcoin, conseillant aux utilisateurs de déplacer leurs fonds.",
+    "source": "Cryptoast",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRHZkT1VFajNUUnl4cUpjcldPRGZkZmhpTUh4bmRabjA1QlFIdW1mdUhtNk1qZXI4aEpUTWNhMDcxZXpfR0h6SEVUaDU4dWtJTjd2Y2s2N1pvZVVPR2piWVV4OVhLT0FRMGFrLVVpNUp6SW5FUHBIM1VEajdka3NZZWNrMA?oc=5",
+    "date": "11 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "BlackRock voit une opportunité de 319 000 milliards de dollars arriver dans la crypto",
+    "resume": "BlackRock estime que le marché des actifs tokenisés représente une opportunité massive de 319 000 milliards de dollars, dont seulement une infime partie est actuellement exploitée.",
+    "source": "BeInCrypto FR",
+    "url": "https://fr.beincrypto.com/blackrock-tokenisation-trois-cent-dix-neuf-trillion-crypto-tokens/",
     "date": "11 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "Un juge de l’État de Washington estime que le staking de Coinbase n’est pas une valeur mobilière",
-    "resume": "Un juge de l'État de Washington a statué que le service de staking proposé par Coinbase ne constitue pas une offre de valeurs mobilières.",
-    "source": "TradingView",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqY2libklqV19DOEd2a0x5TDRUN0FxcklWcDdUQUd3cnMtZHJ6QndWanRWdUlYd0RvUDEybmZ2MXJMUGRGVG81YlJYMEFRWWRYSTdaOHg4TUVZMzNmMTJFaGRFZFhwRlA2Z2hXR21vbw?oc=5",
+    "titre": "Actualité crypto : le litecoin bondit de 13 % malgré un marché en baisse",
+    "resume": "Le Litecoin s'est distingué en enregistrant une hausse de 13 % alors que la tendance générale du marché crypto était à la baisse.",
+    "source": "CryptoTicker.io",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BdTVzVXhVdFRUOWw0VzN6WGlIcjgxUUs0STQybjdwX1Z0azdLamN0TW9JRU82MnV5eEFwYlVnXzQ1TGl6S01kbTRSMGZqYUUwdTRMaDBIS05YazlHQ2FvTFdTSi1BMFBPUmlVbW5HNmwtSXQ3Z05kYURuZW0?oc=5",
     "date": "11 déc.",
     "impact": "hausse"
    }
@@ -145,46 +145,46 @@
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "ETF Bitcoin : 632 millions de dollars d'entrées avant la Fed",
-    "resume": "Les ETF Bitcoin ont enregistré 632 millions de dollars d'entrées de capitaux juste avant la réunion de la Fed.",
-    "source": "Actufinance",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcDliUjFuc2Q2V2dBdnRQVWtJZ0RfUVduZ2VDSXB4Y2JYYVAzX1FMNWVMNkxheFF0ZTA1Q1Z6RlNVSm84QmhBS0pnUUlWd0xvang1Z0dxS3FBcXdMTDhtZE12RU1QOUNLVFY3eFdldWxkRzVDVHdJSXFYaWRiZXRkS3ppbVJVXzc0Y253RnVwSVdwdmNKVWtndy14RzUxWWRJUTltYXF0VzU?oc=5",
+    "titre": "Tony G Corp rachète 72 BTC six mois après avoir liquidé sa trésorerie Hyperliquid",
+    "resume": "Tony G Corp a racheté 72 BTC six mois après avoir vendu sa trésorerie.",
+    "source": "Cryptopolitan",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORDExMXBucFpVa1pZT29MWW43cVVtTkVzTWlTNDlwM19STnhfRldWS0traXdxdHl2WmtOYURpa1VCMERURlZQNTNhakJfUkRZS1RDc1hzMWs3bDFkUFJ0RkUwOVNpTHh3cEV2dGlkTHcxcnh0cmtsdDVYM1Z1YXo5TWtRRQ?oc=5",
     "date": "11 déc.",
-    "pourquoi": "Cela montre un fort intérêt institutionnel persistant malgré la volatilité à court terme, à surveiller pour le sentiment de marché.",
+    "pourquoi": "Cela signale un retour d'intérêt institutionnel pour le Bitcoin à ces niveaux de prix, à surveiller comme indicateur de sentiment.",
     "impact": "hausse"
    },
    {
-    "titre": "Le groupe japonais SBI accuse une perte latente de 100 millions de dollars sur Evernorth, société de trésorerie en XRP",
-    "resume": "Le groupe japonais SBI enregistre une perte latente de 100 millions de dollars sur sa trésorerie en XRP via Evernorth.",
-    "source": "CoinDesk",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2ZzTFoyMkZNYUUtMlhLTzNnM0xGd3hnOXo4blB6MVJockdkaW9GTzN1czVhUEk1MF8yUDhmOE5KekNCN0VQam5nLXhBMnU4SzdTMV9taFJCRHJIZjRKekZ6RjFnSHBESnZqcURfU1g2Y2VRVUxiMldCM1hjd3ZReElLYnI1NW5wTzZjMUQ3VjZxM2dYZUtZQ29YbmZUUzM4aFVNRVBqMHZpblRldnBqQkZEb1ptOWE2U0o2SEp3?oc=5",
-    "date": "11 déc.",
-    "pourquoi": "Cette information souligne le risque de trésorerie pour les entreprises détenant des altcoins et pourrait impacter le cours du XRP.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Moins-values crypto : règles et déclaration en France",
-    "resume": "Les règles de déclaration des moins-values crypto en France sont rappelées dans un contexte de marché baissier.",
+    "titre": "Prévision bitcoin : 9,5 milliards de dollars d’options expirent à Noël",
+    "resume": "9,5 milliards de dollars d'options sur Bitcoin arrivent à expiration à Noël.",
     "source": "CryptoTicker.io",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55cXZ3Y3UxdGF3bmdaOWwxSmdnbThtM29GTS03YTkwR0JHUGxjb0lTOEREWFp0TkNGY2dHXzNwSURMTDdTaHZqQnY1UVFQdEkxNnBuNkNhSjRZSnpOVjI0bFhjYTJtR1ppdFVVNEwwWDVOX0Nf?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNmJvTV9RQ1dxNUQ0NkVhWkxZV2ZicEk4REJVN2FJYkhDdk45Z1pEc1ZXcjVOczUxU0g0V3ZHUjFZYy00cjgycWkxQm1uczZ4VzdsTEwyY3RSODg2ZG9GeDVDQTUtQUpTMnN3MjFRczFYR2Z5MllUMmZEYy1vUC1zNl9id3BQTkhVUks4?oc=5",
     "date": "11 déc.",
-    "pourquoi": "Utile pour l'investisseur français afin d'optimiser sa fiscalité en déclarant correctement ses pertes.",
+    "pourquoi": "Cette échéance massive pourrait entraîner une forte volatilité sur le prix du Bitcoin autour de cette date.",
     "impact": "flat"
    },
    {
-    "titre": "D'anciennes « baleines » d'Ethereum transfèrent 133 millions de dollars d'ETH inactifs alors que des fortunes oubliées refont surface",
-    "resume": "D'anciennes adresses 'baleines' Ethereum ont transféré 133 millions de dollars d'ETH après une longue période d'inactivité.",
-    "source": "Bitcoin News",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMG96YV9jdVpQVGFoSE5NLWhNbXN4bUJ3RkRmbml0VUhwSjNzSndfWGxpcjhidkg0cXRGWURla18xNjEyWC1DWEY2YkYyeW1ndV9YblNxUHNCV2R6QWxndkZudm1vWnd6a0RHakUzdkVZaVlJeWZNMUQzQmNibldKVWFRcDl5N1pmby1rVVdOWjRsU3IzZURZUm04Tnh5aDJXbm8zNUkxVmctUWhadmQwU1BKcVlPZFZxaVdZb3RJUWVkdkNCM0V0LVpZZ1NvSVZremlTOW9ab1M4RFloMEhnTkRQc0k2Ykp5OW0wNktPSzAzZEg5MThv?oc=5",
+    "titre": "Le Bitcoin a-t-il enfin atteint son plancher ? Les particuliers achètent au rythme le plus rapide depuis FTX",
+    "resume": "Les investisseurs particuliers achètent du Bitcoin au rythme le plus rapide depuis la chute de FTX.",
+    "source": "CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1hUNkxIMnZJM3NKVThyMWJEd3ZBSkRsX284dWtWLUpLV0VNLVlJN1RiNjlpZE1mS1lUdUdNR2lZdVJLTGV3ZGRpQmVSRE9Hazg5dXZuMnlEeDBPbGdWTG41MEJGZ2lxSnp0MVJXQS1PVzBnSTYySGEyZ29WZGFvUWM1djdsdVp6cHZBZTZ5U3E1bi1u?oc=5",
     "date": "11 déc.",
-    "pourquoi": "Le retour de vieux tokens sur le marché peut signaler une intention de vente et augmenter la pression baissière sur l'ETH.",
-    "impact": "baisse"
+    "pourquoi": "Cet afflux d'achats de détail pourrait indiquer la formation d'un plancher de marché, malgré le sentiment baissier global.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "Les liquidations de positions longues sur Bitcoin approchent les 10 milliards de dollars au T4, un record seulement dépassé une fois",
+    "resume": "Les liquidations de positions longues sur Bitcoin approchent les 10 milliards de dollars au quatrième trimestre.",
+    "source": "CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaDdfMURxbnVyUjh0dDh6OTNjUGhGLUVXMGx0dFZBY3NNN3hOZGVWcmhUS0drMWxybnpieVMwcWxvV2RuMmdOdTJCYjV1MjZBbEFkWG1tNmhCRldvWXZ6a2dXQmJCZ1FpMnhlNmZsV2gzRXJjTFZkYlIzRW0tWDBGOWw0dWVlY09rd3U0Tk5xMFc1d2NMSGlPRTYxbGVreXVETjlldzltWQ?oc=5",
+    "date": "11 déc.",
+    "pourquoi": "Ce niveau record de liquidations montre une purge massive des traders haussiers, ce qui pourrait assainir le marché.",
+    "impact": "flat"
    }
   ]
  },
  "actions": {
-  "updatedAt": "2026-12-11T23:20:04+00:00",
-  "resume": "Les marchés boursiers, notamment le CAC 40 et Wall Street, connaissent une forte baisse en raison des craintes liées à l'inflation et aux futures décisions de la Fed et de la BCE sur les taux. Le secteur technologique est particulièrement touché par des inquiétudes concernant le financement de l'intelligence artificielle. Parallèlement, plusieurs analystes ont ajusté leurs objectifs de cours sur diverses actions individuelles.",
+  "updatedAt": "2026-12-12T03:44:38+00:00",
+  "resume": "La semaine boursière s'est achevée sur une note mitigée à Wall Street, marquée par des inquiétudes persistantes concernant l'inflation et la politique monétaire de la Fed. Malgré un léger rebond en fin de semaine soutenu par le secteur technologique, les indices américains affichent des pertes hebdomadaires. Les investisseurs restent attentifs aux perspectives de taux d'intérêt, tant aux États-Unis qu'en Europe.",
   "chiffres": [
    {
     "label": "Nvidia (NVDA)",
@@ -213,168 +213,177 @@
   ],
   "items": [
    {
-    "titre": "CAC 40 : la Bourse de Paris rouge vif après le plongeon du Nasdaq, les taux de la Fed et de la BCE mal orientés",
-    "resume": "La Bourse de Paris chute lourdement, entraînée par le plongeon du Nasdaq et les perspectives de taux défavorables de la Fed et de la BCE.",
-    "source": "Capital.fr",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNazhIcU1iblFmRXpCc0F5RzVMa09HYlBTT1Jxd01UVzhaaW93dVBLY01qRnBreS0tbkhJZ2NOX2NZVjB4WUlmRHlPZFozczN5VV9fTW0yX051Yjdqd216SWMySUNOc3U2LXI4bGFzMWd1elB3QnJ4N1N3UWtjeEttQmt1TzVnV0p0X2xOQnVQU0dPdldLVXZxeldFNkt6djhhY0szN2hkdEZpRFpnWElLWGIxUVViVzJ0aXhLRzVYSjJvOU1aelA2d2NWTXBuVXhHc3l0STZKQ2wxVzZQMVdXWmdMTTBnc19qQ0ZjVzdrT0w?oc=5",
+    "titre": "Wall Street accuse des pertes hebdomadaires malgré le rebond du Nasdaq et du S&P 500",
+    "resume": "Wall Street termine la semaine en baisse malgré un sursaut final du Nasdaq et du S&P 500, pénalisée par les craintes liées à l'inflation.",
+    "source": "Zonebourse Suisse",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaG1EcnZobm9qanozR0FZYnF1c2gtOHJTVDhManRqZmF4aTdIRDZSUl9NS1ZNMTBSUWt0SERuY2ZVUFM2RkpRaWRBd1lOaGNZVlJEX2tqeGZsTDJWNXVTTHAweXVaYnJFZlcwLWhuWXBTWTFGeHhjTEJuaE0wV21VVjFkRm4xZ0swUlItcXNFN21DU3NBQU5qMnJRNGN5cjV0cFBFbU5iVlh3eV9BdUtpXzJrV21BbUFocVpPR3RNSjRNQldUZldyUkJONUtvYTgyaW5ZWWVGa3VES3lJ?oc=5",
     "date": "11 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "CAC 40 : Secoué à tous les étages par les craintes sur le financement de l'IA, le CAC 40 s'enfonce dans le sillage de Wall Street",
-    "resume": "Le CAC 40 recule nettement, pénalisé par les doutes des investisseurs sur la rentabilité et le financement des investissements dans l'IA.",
-    "source": "BFM Bourse",
-    "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-secoue-a-tous-les-etages-par-les-craintes-sur-le-financement-de-l-ia-le-cac-40-s-enfonce-dans-le-sillage-de-wall-street-1175458.html",
+    "titre": "Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation",
+    "resume": "Des responsables de la Réserve fédérale américaine ont exprimé leurs préoccupations face à l'évolution de l'inflation, influençant les anticipations de taux.",
+    "source": "Boursorama",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTF9aNWNHRVJkTW9ZNFBCaGhpaFZEbFBoRGthTWFVUGx6M2s0MHctNGpTWTVBQVhCWldLX2pqMFh1YkxZS21fbkpuUUtLamd0RlZ5QkNsTXZDS05jcDQ4Y1pVWnNBN3hTcEFjSnlya1VkR1VHRjlPNE1SX0thSXNMc3hKWjBGUGl3Q2hmd3NIRDJ3eFZGbWYzcDJiaU5tWVpYM01MY2RRVEpSRmt5dUZ5TUN3bGZNNWtPenBCOV8tb1ozREtYcFd3MUI1N0ZnNDl0TVJHQkpFY3pkODM0UmVoRGItTF9CREhBcEFPOVhmWFRrLWo2RlRLYk1LQdIBgAJBVV95cUxPb1JYS0ZGS2RiaXFOZEhmX1dxeXAxWEhJbjZWZUVLaE5MdnZQdlNiMTFYRjMzcGZELXhFOTlQYWhmYTg0UGN6cTJBT2xNTmlISnlEd1JfRDBWaU9ib1lvQ291eXR4ZmdsNDBwZm5lRUQ3Q0NsdWdfOXNzdnpmNHlPbWZUcnJBaEp4RDRnSVpTMDZVNEZlb0F4QmxvQVpVVFAxNUZpeW81cE9VbHBjVVR1Q2ZneE9vV2FtR1N5MUdEclVJdTgzVFZDc3doYXc2aWhtaTlHLVBNRDBDVjBfQ2lyNnVlcklKOXZBUVNDZUJxSzRaUmExaHVIbWlSdm9PTTJl?oc=5",
     "date": "11 déc.",
-    "impact": "baisse"
+    "impact": "flat"
    },
    {
-    "titre": "Le marché actions américain peut-il résister à deux nouvelles hausses de taux de la Fed ?",
-    "resume": "L'incertitude plane sur la capacité du marché d'actions américain à absorber deux potentielles hausses de taux supplémentaires de la Réserve fédérale.",
-    "source": "Investing.com France",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcGw0WXE2N2RBc0t6Z0gzNXllaVE4RGx5eXVZaEQ1eGF3SEFYdVJkVFVJY0VhZDRQOHZVMWhXRHhFY2tVeVNMZUtYY3F1WDhZZGFZZmY5NngtSmw3VGFwTXlHWXJfeVpyZUY5TjRuaU9aLWpmYUtnOHlRdU05ZTZ0Y1dBUUs3N3h2NTZadmJoT3VWd09CR1RoMlNzNzNVT2pjZW9WdlkxQWE5cGMwMTlVUENOWjhXNXVTdG9aOVZ2OGJhNENSRG41WFMxNXJsS2FiSGdBbVdBbHFZVUE?oc=5",
-    "date": "11 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "La note de Roblox relevée par JPMorgan grâce aux perspectives de croissance 2027",
-    "resume": "L'action Roblox progresse suite au relèvement de sa note par JPMorgan, qui anticipe de bonnes perspectives de croissance pour 2027.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/analyst-ratings/la-note-de-roblox-relevee-par-jpmorgan-grace-aux-perspectives-de-croissance-2027-93CH-3733111",
+    "titre": "Les puces électroniques soutiennent Wall Street, sans rattraper les pertes de la veille",
+    "resume": "Le secteur des puces électroniques a soutenu la tendance à Wall Street vendredi, sans toutefois compenser les pertes subies plus tôt dans la semaine.",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vYmZQckRKTlZ3VzB6YUNKSEQ4OXhEWkZ3ZVUyX3p0RFQydFhKODVTbW1DZWZINGFkR2dRQW1PekcwaUlTS004YWNYLW5zRHdlUUZFY01tQTQ4aTN2TGJoSFFSVQ?oc=5",
     "date": "11 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "BMO abaisse la note d’Adyen en raison d’incertitudes sur les marges",
-    "resume": "Le titre Adyen est dégradé par BMO, qui s'inquiète de l'incertitude pesant sur les marges de l'entreprise.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/analyst-ratings/bmo-abaisse-la-note-dadyen-en-raison-dincertitudes-sur-les-marges-3733171",
+    "titre": "action GME chute de 13% après le dépôt de GameStop pour vendre jusqu’à 600 millions d’actions",
+    "resume": "L'action GameStop a chuté de 13% suite à l'annonce par l'entreprise d'un projet de vente de jusqu'à 600 millions d'actions.",
+    "source": "FinanceFeeds",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XaHNMaXlkOWNxN3R1YjR5MDBtS0ZIbTVGaHFTWF9MaUdDU0d3VWlFMHhsRmVHSVFVUjdxN1RuWnE2Z044Y283NGpLaHBaa01pRXlldzhhb3llVWJMV0ExRWhjTTcybFEybVZaMHBRd0xPYXp1V0JLdEJhZWw?oc=5",
     "date": "11 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "BofA abaisse son objectif de cours sur Birkenstock à 35$ en raison de perspectives de croissance limitées",
-    "resume": "BofA abaisse son objectif de cours sur Birkenstock, estimant que les perspectives de croissance de la marque sont limitées.",
+    "titre": "OpenAI reporte la présentation de son premier appareil grand public à 2027",
+    "resume": "OpenAI a décidé de reporter à 2027 le lancement de son premier appareil destiné au grand public.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/analyst-ratings/bofa-abaisse-son-objectif-de-cours-sur-birkenstock-a-35-en-raison-de-perspectives-de-croissance-limitees-93CH-3733169",
-    "date": "11 déc.",
-    "impact": "baisse"
+    "url": "https://fr.investing.com/news/company-news/openai-reporte-la-presentation-de-son-premier-appareil-grand-public-a-2027-3734142",
+    "date": "12 déc.",
+    "impact": "flat"
+   },
+   {
+    "titre": "Christine Lagarde et la BCE : quelles perspectives pour les taux d’intérêt en 2027 ?",
+    "resume": "Les perspectives concernant l'évolution des taux d'intérêt de la Banque Centrale Européenne pour 2027 sont actuellement débattues.",
+    "source": "www.focusur.fr",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTVfbFBsTzZFeUhlVnNTZk9VTGtHYkFSVzR1VHFMb3g2UFpCRENJeGxoRW1rWjd3aXdpRk8yaURJQm1LU2pJZlc1ME5PeEhsZjVRR243dXk3Ym0wWGpHNGFWYWhBVGtNTTF5Z0RHc1lpWHBkelJ2dERBeXpzNXRnbVJWMF9sZ0lYT2kwcGh6Z0p0X3hyTGhveFBkQ0tjUHdTZHNSaU16eVc1MWduNk9abmJXQ21nNW5ScjdzRVFOZjI?oc=5",
+    "date": "12 déc.",
+    "impact": "flat"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Constellium rachète 75 millions $ de ses obligations senior à 5,625% échéant en 2028",
-    "resume": "Constellium annonce le rachat anticipé de 75 millions de dollars de ses obligations senior à 5,625% venant à échéance en 2028.",
+    "titre": "Le PDG d’Agora achète pour 205.576$ d’actions de la société",
+    "resume": "Le PDG d’Agora a acheté des actions de sa propre société pour un montant de 205 576$.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/company-news/constellium-rachete-75-millions--de-ses-obligations-senior-a-5625-echeant-en-2028-93CH-3733154",
-    "date": "11 déc.",
-    "pourquoi": "Cela indique une gestion active de la dette et une trésorerie potentiellement solide. Il faut surveiller l'impact sur les coûts financiers futurs de l'entreprise.",
+    "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dagora-achete-pour-205576-dactions-de-la-societe-93CH-3734134",
+    "date": "12 déc.",
+    "pourquoi": "Un achat d'initié de cette ampleur peut signaler une confiance de la direction dans l'avenir du titre. À surveiller pour le secteur technologique.",
     "impact": "hausse"
    },
    {
-    "titre": "NXP Semiconductors conclut un accord de garantie pour sa coentreprise à Singapour",
-    "resume": "NXP Semiconductors a conclu un accord de garantie concernant sa coentreprise située à Singapour.",
+    "titre": "Diameter et Redwood profitent de la hausse de la dette de Merlin Entertainments",
+    "resume": "Diameter et Redwood tirent profit de l'augmentation de la dette de Merlin Entertainments.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/sec-filings/nxp-semiconductors-conclut-un-accord-de-garantie-pour-sa-coentreprise-a-singapour-93CH-3733216",
-    "date": "11 déc.",
-    "pourquoi": "Cet accord sécurise les opérations de sa joint-venture. C'est un signal à surveiller pour le secteur des semi-conducteurs et les investissements en Asie.",
+    "url": "https://fr.investing.com/news/company-news/diameter-et-redwood-profitent-de-la-hausse-de-la-dette-de-merlin-entertainments-3734136",
+    "date": "12 déc.",
+    "pourquoi": "Cela indique des mouvements spéculatifs sur la dette d'entreprises du secteur des loisirs, un signal pour les investisseurs obligataires.",
     "impact": "flat"
    },
    {
-    "titre": "Le gaz européen se dirige vers une 4e perte hebdomadaire",
-    "resume": "Le prix du gaz européen s'achemine vers une quatrième semaine consécutive de baisse.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/commodities-news/le-gaz-europeen-se-dirige-vers-une-4e-perte-hebdomadaire-3733047",
+    "titre": "Le président de la Fed de Chicago déclare que l'inflation s'aggrave, en raison du développement de l'IA.",
+    "resume": "Selon le président de la Fed de Chicago, le développement de l'IA aggrave l'inflation.",
+    "source": "Quartz en Français",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEl2VlpVMEVtQndGUDZ4RnhBc1VGSmpVWGVibDl5T3NvT1UwM29KcVd6a2ZvVDFvV1pjZFVTVU0wS0kwcXkxZzlZXzI5cGN6dmlYOTNkN0E4dENJbGJiN0h4bkt3T2NDbGFFVllhTWhwdXkwUC1aRm53X3ZfalhQWXg2cw?oc=5",
     "date": "11 déc.",
-    "pourquoi": "Cette tendance pourrait alléger les coûts énergétiques des entreprises et l'inflation globale. À surveiller pour les secteurs intensifs en énergie.",
+    "pourquoi": "Cette analyse pourrait influencer la politique monétaire future si ce lien est avéré, impactant l'ensemble des marchés d'actions.",
     "impact": "baisse"
    }
   ]
  },
  "immo": {
-  "updatedAt": "2026-12-11T23:20:04+00:00",
-  "resume": "Le marché immobilier français reste sous pression en raison de la hausse des taux de crédit, freinant les ventes et poussant certains propriétaires à privilégier les extensions plutôt que les déménagements. Face à la crise du logement, le gouvernement envisage des mesures fiscales comme l'augmentation du plafond des dons familiaux exonérés et l'extension du prêt à taux zéro. Parallèlement, les prix affichent une explosion historique sur le long terme dans certaines grandes villes, alimentant un sentiment de déclassement.",
+  "updatedAt": "2026-12-12T03:44:38+00:00",
+  "resume": "Le gouvernement retient des mesures fiscales sur le LMNP et le PTZ dans le budget 2027 via le 49.3. Les taux de crédit immobilier fixes en France font face à des perspectives incertaines, tandis que les promoteurs demandent un plan de relance à l'État. Les prix de l'immobilier commencent à baisser dans certaines villes comme Thouars après une décennie de hausse.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Les ventes immobilières pâtissent de la hausse des taux hypothécaires",
-    "resume": "La hausse continue des taux d'intérêt pèse lourdement sur le volume des transactions immobilières.",
-    "source": "Investing.com France",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYklLOThJLVBIZUFhcjRjellwbnBVeFI5OHN1SGRoVFhtV0hKWG9paXBxeHpEM0gxM2lGM1lyNXhzdmd3WHdTSG52NnNMbjd6YW56ZjBzSEFXNDhlRTlEQWdqUTdsQjJfUUZ3WlRpQ0IybjhJbzFnazNTSGF6TkxZd2E1VGNVWXNZMlkyVjg0QU5ZR2o0YVVaN2ZNRFl5TmtUMm5BUkRRck1DQ2hrUkcyZjRZZw?oc=5",
-    "date": "11 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Sébastien Lecornu propose de relever le plafond des dons familiaux à 70.000 euros et d'étendre le prêt à taux zéro pour l'achat d'un logement (mais il doit en parallèle trouver 4 milliards d'euros supplémentaires)",
-    "resume": "Le gouvernement propose de relever le plafond des dons familiaux défiscalisés à 70 000 euros et d'élargir l'accès au prêt à taux zéro.",
-    "source": "BFM",
-    "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQZDdqM19CbFZqMTZrU0t1eGVpclY4UnVaUjhHNTE2dFgzM3g4ZFJjODltMVZJZVdPa3M5Q2djWktiMmpSc3ZHbW1ObC1jVjAzRE1DMEhTSXpEMFBrNmdSS21TV0dQYlRnMmVwNHE2N0kwcldycTFGMVpJWlcycFdZejMtMFBfa254TkptVmFsaUMzckZnSXA1aW9RSlpwUnRmX2tKWE5rSlZmUGttTkFjd1FMQ3ZVRm54UWRvdl9SeUtvOFhtRlpyVU9vYk0tTXozVWkwQVQ5Nm0waHRQMUxwVXk5VTdteC1jVVFxeGVVcm9WVFA3OGZhTktEVjVGdVZ6QmRvWGJRbHNUdVRRR3pmeHlwbEo4aDk0MV9BejA4X1hwS29ZWlBYQm5rZHRmYWZlN1A1VVFrRXZVYW1oNklHN2VVMk1NeXZ5SV9PLTMyNTBDcldmcmFKWmJYcXIxRktiQkZRZ2ticW1ObW14WjBLYUIycURvWTVJSHBz?oc=5",
-    "date": "11 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "Immobilier : + 178 % en 25 ans, flambée à Bordeaux et Paris... Les chiffres fous de l’explosion des prix",
-    "resume": "Sur les 25 dernières années, les prix de l'immobilier ont flambé de 178 %, notamment à Paris et Bordeaux, dépassant largement l'évolution des salaires.",
-    "source": "Le Parisien",
-    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOWUdRVlR4UWJsRlREX3FhZDlHaE1fZ2hRY3FzUmdTc2N1NUl2bm1pbGd1UmNPWXEzTmF0UHppQlkwTk82Y29fN1Vwcm0weEx5RmJFVXJwUjRQZ2YyZG9jdG1NbE5sNWtHVmcyekNsQVk5dVJjMlUzaGtyTFJTWEMtYkE4YXE2TmczMlRWN0xZNFp3NF9raWUwZjZ1bVh1dVR5c1JtYTVXOUs4WVV6NzYzWlFXaDdxdkRqYnZvdE5USk55aWJFaEh2ZmJ2UXl5dlVtUURaMllHX1MwNnN3N1ZSaWdSNFdCeS1yeUNnVGx6VUtvbVVBbzdDQ3NOLTlrcXBDaWhOdGIyNDRsbGVWcDNRdkdhSG1RQUw3NWxWX05KSjhEaWM?oc=5",
+    "titre": "LMNP, Jeanbrun, PTZ : ce que le gouvernement retient dans le budget 2027 après le 49.3",
+    "resume": "Le gouvernement utilise le 49.3 pour valider le budget 2027, incluant des décisions sur la fiscalité LMNP et le Prêt à Taux Zéro.",
+    "source": "Capital.fr",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNnp3cG1Ed09waVpIMUtWN3Zoa1MtaDdWWVlCN0J3QXRUbVBRZ0dsUlhvYjJJNmw5a3UyZUh6UDlXdjk0WkFQVUVEbnctbXZEMkJmRHhEcFJvZHZLMjE2SmtEeVFBT0w5RmdzTzJZQzExdXZVc0plZURGR3dwb2o2Zmc2MWFudTFwRnRQb1k3UnVkcHdUTUlHWHhyU2R4RnlkaGEwZkh4dHpPOC1QeHZFd1F3VS1FSXlaclQyY2lDQkg?oc=5",
     "date": "11 déc.",
     "impact": "flat"
    },
    {
-    "titre": "Immobilier : pourquoi rénover ou agrandir son logement plutôt que déménager en 2027 ?",
-    "resume": "En raison du coût des crédits, de plus en plus de propriétaires choisissent de rénover ou d'agrandir leur bien actuel plutôt que d'acheter plus grand.",
-    "source": "Le Revenu",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNenJ2YXJ5cm1pSV9UcE80SklIdG0xcUJBVEM3QmVKeUpUQ3QzS0hZMFJadk5jejBZclhoczluaXQ0TXVQcTdQTHVrUTJGQVdTeVFUWEJxSkppMXR5eWZkdDZUT1Ruc3ptNWFRT1VmUy1Ba0tZenpJLTJaTmpidGZrQWdRaTlHdlp4M1lKOUxXajdEb2l0aW1kX2I0aGxMQ09mWERRbXBzN2lFMjRWaVhCYU1iTzNyeHV1VzR6SzdUbDVyRUw3ZXhhdDZiMUtUSVFkbzJoNTlpMGh4RzJITUE?oc=5",
-    "date": "11 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "Investissement locatif : Les villes les plus rentables ne sont pas toujours les plus recherchées",
-    "resume": "En investissement locatif, les villes offrant la meilleure rentabilité ne sont pas forcément les plus demandées par les acheteurs.",
-    "source": "MySweetImmo",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVTlubUxVT202X1hadmVYN1N3eFBpaEN4ZjNKLUFvQ3BnUE1JZGVKQ0pKV1JfNHNWRGhTUEE4ZlRzT2s0NU5TWVlxcndZMUVBakQ1YTRqcW52MVMzNU9kVUVaZzFSRGVOVTZRV3AyczZaeXB2VEJjQ2FpODlXd2dNQXlFd1A4QjNyVF9lSnRBcmZoQQ?oc=5",
+    "titre": "Crédit immobilier : les taux fixes sont-ils vraiment menacés en France ?",
+    "resume": "L'avenir des taux fixes pour les crédits immobiliers en France est questionné dans un contexte économique incertain.",
+    "source": "https://www.leconseilpatrimoine.fr/",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUlYbVJOMTBxTEdpa1E2bWFtWVdMcTRCbWZncEV0TlYtVUR6WXZxTXQyRkx2N2pfSlMyakphVEF6SjU5blNUX05lQVo4Q3ZhWVFHaVpmeWw2NDNLSmtqbFBXUG55aFJtM1UxM3NMY3ZJUmszbnFvLWJiRnZvLTVzdDRZTUlYNmlEZ0RLVm9QcjRYaWcxZGtCX1U0X2NKY3FPc1NGeGVqYkRnOWd0?oc=5",
     "date": "11 déc.",
     "impact": "flat"
    },
    {
-    "titre": "Crédit immobilier : 100 euros de crédit conso par mois peuvent vous faire perdre 16 500 euros de capacité d’emprunt",
-    "resume": "Un crédit à la consommation de seulement 100 euros par mois peut amputer la capacité d'emprunt immobilier de 16 500 euros.",
-    "source": "MySweetImmo",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa09jNVpiX244VTFWWG5YUFNYSlZ2T2lLbHpWUUV3VVVIajAtc21vT05TcTEyOHBLaXh2VnU0TkVGdUxfOHJUMEwtSmRVUi1OajZxcmU5TGFSSFk4aWZUOU9qYU9WQWJHVWl2Y2RXNFpHTzcxQnIxQnBtVExYTWp1ZERCSjQ3TklBczNaUVZpdEZSM1F0cUtDWFFZajBwWmlubGRzZ2plOWxXYzhSbUFZbVR2WHdMLXhESUVUYzY4TjNDa1otb2xDREZtd25jX1U2bWJRSWN1ekRFZlFfUjBxMGZtaUdvTXc?oc=5",
+    "titre": "Les promoteurs immobiliers réclament un nouveau pacte avec l’État pour \"tripler les investissements\" d'ici 2035",
+    "resume": "Les promoteurs immobiliers sollicitent un partenariat avec l'État pour stimuler massivement les investissements d'ici 2035.",
+    "source": "Medias24",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTzU0eUVfWGVzSDhYS0NJVDY3ejFxeWhWZDV0RTlYdTJqU0JrNTdwZ0JUbi1lMWNLTlJOdGZGNXRfU2g1OVRHeGNobFN0clEtMmtNREtPOXY4bWVSQllsTU5mNkxxbFJoVjBONDViODV4UVExN3ZwRUJ0QzBleXBTbm9xZmoxTmJLdTltdnRzOWFxLXFhNkJmbjNhYkswOFctSGl4MWZOdlB3eWJ0RnBBTTdkLTJwNHVjdFFaZFRQWm1UZi1CT01NU0pFVXA2Q0FyY183dDlQNU42QVRwNmlJSUJn?oc=5",
+    "date": "11 déc.",
+    "impact": "flat"
+   },
+   {
+    "titre": "« Un marché qui respire » : à Thouars, les prix de l’immobilier entament une baisse après dix ans de hausse - Ouest-France",
+    "resume": "À Thouars, le marché immobilier montre des signes de ralentissement avec une baisse des prix consécutive à dix ans d'augmentation.",
+    "source": "Ouest-France",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNnZPQVBDZ1pPYWtyUk1jWVFXYVF5ZS1KMkNVMXY5eHhoQWJEZWQ4QjNfZnkxejJBbkVNbWcwSkJ0VjlGMjR2c3pJVnBQUVVIUHh1R1ltMk9nMTc0SW1BRnJ3U1R4TnotSjRmOTVFODRlcHJPWDJOS0hqUTZYUUNDSS1tcm1oRDBjdFBsZlFrbDU4ZEwyVG1FZFE1MnAxUXlVUTlPRER1SE9GTmRvWWRWY3hZN0g1dUktSHJNX3JCNG10aFQzclA0WGJ1MW82MlM5a2JESTVnZlh5U1A4dHM3YXh0cnFjYUdZRTFTTTM0MXRDazZTX1NmaFB5aXI5OVdsUTlhSXlCSnk1OE1fX21wQlJ3?oc=5",
     "date": "11 déc.",
     "impact": "baisse"
+   },
+   {
+    "titre": "Taxe d’habitation : qui serait concerné par son retour, propriétaires ou locataires ?",
+    "resume": "Le retour potentiel de la taxe d'habitation soulève des interrogations sur les personnes, propriétaires ou locataires, qui seraient impactées.",
+    "source": "Infosimmo",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYzF4LU5CX09iMEIyQUthaWpmMlN0ZTFsOF9fSHRXaUM0cFFSVzNRbnVfa1hqZF9uMlpzeGJJZDVYNXJHVFhFXzNHWlBnT09IQm9QSmNPWXItT2pwX2JjZ0o1WW90QUFiY25rVUswbHJuRjlyS2w1VndqRVBnTEE4RU8wbGxvYmlIMTVr?oc=5",
+    "date": "11 déc.",
+    "impact": "flat"
+   },
+   {
+    "titre": "13e mois, prime de fin d'année : combien emprunter en plus pour un achat immobilier",
+    "resume": "Les primes exceptionnelles, comme le 13ème mois, peuvent augmenter la capacité d'emprunt pour un projet immobilier.",
+    "source": "Capital.fr",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdGdSTDNveTRjazRaSTNaSlpLVW1BVGhQVkdmS21hR2luUFNGWjAyMXpIZnhLVzlxZFR1a0FGaXNOeFpDUlBsSDZ3bHh5dFI1dVg3VTVYSXRFU3ZqdEZpd2wyRmZnWHFYQVFFd3pwMUNobjUyb3hQLS1XekZ4YklabDVnVl9EMlM1U2JTVGF1NmVOZnYwc2JLWW5fSGx5bTZfY3JmYk5FUk1zVlBlbDA2Q2dVX1NYN0FMVjZseGZZNA?oc=5",
+    "date": "11 déc.",
+    "impact": "hausse"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Immobilier : Avec Imwork, Expertimo ouvre son modèle à 100 % d’honoraires aux spécialistes bureaux et commerces",
-    "resume": "Expertimo ouvre son modèle à 100 % d'honoraires aux spécialistes des bureaux et commerces via Imwork.",
+    "titre": "Pompe à chaleur : Des aides en hausse dès le 11 décembre",
+    "resume": "Les aides financières pour l'installation de pompes à chaleur sont revalorisées depuis le 11 décembre pour certains foyers.",
     "source": "MySweetImmo",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFFLZWY1SlJ5UkVlS0JtY3RvWU9US0JzUkVNbE5fRFpYUFQyZ3piOWV5ZmU0RnVVLWhfOXlNeDRpRjBoZkNGNkFvQTIzazNaV1pxa1hTaTBoelVteE51Y00xWncyeGIzV18wazhLZ0psWDU0MVdTZDI3S1Frb294bHMtblg?oc=5",
+    "url": "https://www.mysweetimmo.com/2026/12/11/pompe-a-chaleur-des-aides-en-hausse-des-le-11-decembre/",
     "date": "11 déc.",
-    "pourquoi": "Cela pourrait attirer plus de professionnels vers l'immobilier commercial, potentiellement dynamiser ce secteur de niche pour les investisseurs.",
-    "impact": "flat"
+    "pourquoi": "Cela peut influencer le coût de rénovation énergétique des logements et la valeur verte des biens.",
+    "impact": "hausse"
    },
    {
-    "titre": "DPE : vérifier les règles applicables en janvier 2027",
-    "resume": "De nouvelles règles concernant le Diagnostic de Performance Énergétique (DPE) seront applicables en janvier 2027.",
-    "source": "LeSiteImmo",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc1VzMk9DTVFfb0dKbF9TUGZvUVh3b3dHWDJtcDNyYzJPQWtuZEE5VFgyc3ljRzFBX2NuaEVpeDdsRGJqMGllS2twcWpLaUpVczJ6cThfMkowdkZ0Y3hqclZrZjV3OWxvSDk0M1J1T3E1cGtQYlZ5Tk9oeWthY2xzbEF5SktyU2wzSWlrYWliSFE?oc=5",
+    "titre": "Trêve hivernale et loyers impayés : cette erreur d'inaction qui annule votre garantie et vous coûte 5 mois de revenus",
+    "resume": "Une erreur d'inaction face aux loyers impayés durant la trêve hivernale peut annuler la garantie et causer une perte de revenus importante.",
+    "source": "Bourse Inside",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMmYxSTJQN3FMN1plU0thdkZBTlMzbFhoQ2JFM1hkYUZTMEhFeWFoTS1rUkVhS0QwVGJXNUhRNzQ2RW1XQ0FOUm9Ja25tTHp1ZzF4emY5U2dxMUE5Tml5YjFNVVpNRGxqV2Y3RHQ1TzVmQl9vNWtZcFZMLW45dDFsRkF2QThQenFRSExCM05LSC16cElrcnVMRTktQXl5Z096eGlSMnUweXdxTzUwMW9jMXQ4Y180cDJGX2h4VzVmVU5vV2xST3BHS3lxaTJUczRocm1tRXUtUVprQ0d4aGhJM0lsdkI?oc=5",
     "date": "11 déc.",
-    "pourquoi": "La valeur des biens et la possibilité de les louer dépendront fortement de leur conformité, à surveiller pour les investissements locatifs.",
+    "pourquoi": "Les investisseurs locatifs doivent être vigilants sur les procédures pour protéger leur rendement.",
     "impact": "baisse"
    },
    {
-    "titre": "Crédit Mutuel Immobilier acquiert le réseau de mandataires Les Porteclés",
-    "resume": "Crédit Mutuel Immobilier a fait l'acquisition du réseau de mandataires Les Porteclés.",
-    "source": "Le Journal des Entreprises",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdVlvRFcyMDd0ZjZMRVlWa1A1QXEtdmVLdGZuNC14VEFZOXl2U1htdmVBZ0NObDgtLUtsSGVocEdaR0Z3eXVjNmhlX1dHM1hNT1o2blA5X0dMVXN1dUVfNm1USldPRjR0dnNjaDRWVXB4T3BkUE04YWNaRDZWeTg3bkZvMWtvOVlhMkVraG1ZZFdVcVJ6M1BMeXJmQm9EeU91TUhhYnZUOGFOeEFRamQxSmlBQ3Vfb3FLbVRLbG5YY0JxVS1QSmc4?oc=5",
+    "titre": "Immobilier : Altarea en négociations exclusives avec Citya pour céder sa filiale de gestion immobilière",
+    "resume": "Altarea négocie la vente de sa filiale de gestion immobilière à Citya.",
+    "source": "MySweetImmo",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMnkyc1k0SWhlVkNKc3p2V0NuSW1aVVQyaGwza3c0Q0VfSXNXUmpzR09MSnJ2Wk5QQ0FjbnlRVE9NcGFXRU1TakNaNEtrTDVGVXBTVEYxMWZMWnJLU2Y1amdHblIxMFM0SDhuTE80Z3dIOUd4VmsxT1NCcUdvSE1La3ZxbDBlQmRQdWlHYUplMXFhR0N1OEFjWTBsM2pxLTdkSmJVQ1JIb0pGc2Zz?oc=5",
     "date": "11 déc.",
-    "pourquoi": "Cette consolidation montre l'intérêt des grands groupes bancaires pour les réseaux d'agents indépendants, pouvant modifier la distribution des biens.",
+    "pourquoi": "Ce mouvement signale une consolidation dans le secteur de la gestion de biens.",
+    "impact": "flat"
+   },
+   {
+    "titre": "La Rochelle : des logements dès 163.000 € à deux pas du port de plaisance des Minimes",
+    "resume": "Des logements neufs sont proposés à la vente à La Rochelle à partir de 163 000 € près du port.",
+    "source": "PAP",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDY3WTREWmFvYUZqX1F3a2ZSdmRWYldWUXVacjVyLUlWUTJOZUlfa3BNQ0cwSzhDbUN4MnhxbFQyaGRQRlZFYmZYYzh1Ui04X1JJejFPcktCTi10eElqMjhrUXNUVDJBU3ViZkRNSzlzQ2dPN0lNLWNNUmxKWVlWZm1TNEd3UGwwVElWM0g5Qi1MTDRsbUFHTUZHTTdaNGNZdjVhY0JDQ01UaE05d0xYeUV2R0docmlB?oc=5",
+    "date": "11 déc.",
+    "pourquoi": "Indique des opportunités d'investissement dans des zones côtières attractives à des prix d'entrée spécifiques.",
     "impact": "flat"
    }
   ]
