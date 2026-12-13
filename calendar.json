@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-13T03:01:48+00:00",
+"updatedAt": "2026-12-13T06:53:00+00:00",
 "events": [
 {
 "d": "2026-12-14T22:05:00+01:00",
@@ -11,6 +11,62 @@
 "tick": "ORCL"
 },
 {
+"d": "2026-12-15T08:30:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Prix à la production sous-jacents",
+"sub": "🇺🇸 États-Unis · prévu 0.2% · précédent 0.3%",
+"imp": 3
+},
+{
+"d": "2026-12-15T08:30:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Prix à la production (PPI)",
+"sub": "🇺🇸 États-Unis · prévu -0.2% · précédent 0.3%",
+"imp": 3
+},
+{
+"d": "2026-12-16T08:30:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Ventes au détail hors auto",
+"sub": "🇺🇸 États-Unis · prévu -0.1% · précédent 0.6%",
+"imp": 3
+},
+{
+"d": "2026-12-16T08:30:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Ventes au détail",
+"sub": "🇺🇸 États-Unis · prévu 0.0% · précédent 0.2%",
+"imp": 3
+},
+{
+"d": "2026-12-17T08:15:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Décision de taux de la BCE",
+"sub": "🇪🇺 Zone euro · prévu 2.90% · précédent 2.65%",
+"imp": 3
+},
+{
+"d": "2026-12-17T08:15:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Communiqué de politique monétaire",
+"sub": "🇪🇺 Zone euro",
+"imp": 3
+},
+{
+"d": "2026-12-17T08:45:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Conférence de presse de la BCE",
+"sub": "🇪🇺 Zone euro",
+"imp": 3
+},
+{
 "d": "2026-12-17T13:00:00+01:00",
 "allday": false,
 "cat": "resultats",
@@ -18,14 +74,6 @@
 "sub": "ACN · avant l'ouverture de Wall Street · trimestre clos Nov/2026",
 "imp": 2,
 "tick": "ACN"
-},
-{
-"d": "2026-12-17T14:15:00+01:00",
-"allday": false,
-"cat": "banques",
-"title": "Décision de taux de la BCE",
-"sub": "Banque centrale européenne · conférence de presse à 14h45",
-"imp": 3
 },
 {
 "d": "2026-12-17T22:05:00+01:00",
