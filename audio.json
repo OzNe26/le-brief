@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T05:41:33+00:00",
+ "updatedAt": "2026-12-15T01:50:17+00:00",
  "radios": [
   {
    "label": "franceinfo",
@@ -102,12 +102,12 @@
    "cat": "Marchés US",
    "name": "Bloomberg Radio",
    "url": "https://tunein.cdnstream1.com/3521_96.mp3",
-   "logo": "logos/bloomberg-radio.jpg",
+   "logo": "logos/bloomberg-radio.png",
    "homepage": "https://bloomberg.com/",
    "codec": "MP3",
    "bitrate": 96,
    "uuid": "bed6056a-86b8-4f7f-92b7-e11f3c72d5e7",
-   "logoSource": "https://cdn-profiles.tunein.com/s165740/images/logod.jpg"
+   "logoSource": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128"
   },
   {
    "label": "FIP",
@@ -158,6 +158,20 @@
    "spotify": "https://open.spotify.com/show/033mghG4DXr2l8o2wOgeZ2",
    "episodes": [
     {
+     "title": "Le point hebdo sur l'éco et les marchés - 14/12/26",
+     "date": "2026-12-14T17:00:00+00:00",
+     "audio": "https://sphinx.acast.com/p/open/s/6a12eb57294da705c31d3351/e/6b20087112f14f6e2fd4155c/media.mp3",
+     "duration": "2:44",
+     "desc": "La Fed vient de mettre une claque aux marchés financiers. Je vous explique pourquoi dans votre point hebdo ! Cette semaine, la BCE devrait monter ses taux. Alors même que l'inflation ralentit plus vite que prévu. Et côté entreprises, trois résultats à suivre :…"
+    },
+    {
+     "title": "Compte joint, Bitcoin, Fed : je réponds à toutes vos questions !",
+     "date": "2026-12-14T06:00:00+00:00",
+     "audio": "https://sphinx.acast.com/p/open/s/6a12eb57294da705c31d3351/e/6b1efa6a8a6c47888d4e8169/media.mp3",
+     "duration": "1:20:02",
+     "desc": "Dans cette vidéo, je réponds à vos questions en cette fin d'année, après un point sur une actu de la semaine très mouvementée ! Au programme : lancement du compte joint Trade Republic et comment gérer son argent en couple, Bitcoin repassé sous les 50 000 $, la…"
+    },
+    {
      "title": "Le point hebdo sur l'éco et les marchés - 07/12/26",
      "date": "2026-12-07T17:00:00+00:00",
      "audio": "https://sphinx.acast.com/p/open/s/6a12eb57294da705c31d3351/e/6b1692024ffd8682d0e26292/media.mp3",
@@ -184,20 +198,6 @@
      "audio": "https://sphinx.acast.com/p/open/s/6a12eb57294da705c31d3351/e/6b07ed4dda976410655b85f4/media.mp3",
      "duration": "46:57",
      "desc": "La retraite par capitalisation, vous en avez entendu parler, mais concrètement, c’est quoi ? Et est-ce applicable en France ? Dans cette vidéo, on décrypte un mécanisme dont tout le monde parle, mais que peu comprennent : les avantages, les inconvénients, comm…"
-    },
-    {
-     "title": "Tout déraille sur les marchés financiers : que faire ? Replay Live 22/11/26",
-     "date": "2026-12-01T20:08:34+00:00",
-     "audio": "https://sphinx.acast.com/p/open/s/6a12eb57294da705c31d3351/e/6b0f2942fae4fdba037a9ad8/media.mp3",
-     "duration": "1:41:22",
-     "desc": "Les marchés financiers déraillent ? On fait le point ! Mais aussi le scandale Nvidia, les programmes du RN et d'Édouard Philippe pour les retraites décryptés. Et bien sûr, un mot de l'introduction en bourse d'Anthropic et de la sortie de GTA VI ! J’ai répondu …"
-    },
-    {
-     "title": "Le point hebdo sur l'éco et les marchés - 30/11/2026",
-     "date": "2026-11-30T17:00:00+00:00",
-     "audio": "https://sphinx.acast.com/p/open/s/6a12eb57294da705c31d3351/e/6b0d86154877b7039208fb5e/media.mp3",
-     "duration": "2:55",
-     "desc": "Les marchés tiennent bon, la France en récession et l'Amérique en surchauffe : c'est le Point Hebdo. Mais aussi les attentes des Français envers l'économie pour 2027 et un Black Friday au top chez Zonebourse pour s'équiper des bons outils pour investisseurs ac…"
     }
    ]
   },
@@ -374,46 +374,46 @@
    "spotify": "",
    "episodes": [
     {
-     "title": "L'intégrale de Good Morning Business du vendredi 11 décembre",
-     "date": "2026-12-11T08:06:47+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/7fd54780-5601-4e68-96a5-fe206ff11f6d/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=7fd54780-5601-4e68-96a5-fe206ff11f6d&category=Business%2CNews&episode_published_at=2026-12-11T08%3A06%3A47&episode_title=L%27int%C3%A9grale+de+Good+Morning+Business+du+vendredi+11+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "02:28:19",
-     "desc": "Retrouvez l'intégrale de l'émission Good Morning Business du vendredi 11 décembre présentée par Brigitte Boucher sur BFM Business"
+     "title": "Impôts record en 2027... un nouveau concurrent pour Eurostar... Le journal de l'éco du 14 décembre",
+     "date": "2026-12-14T08:27:30+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/7bc235c9-e489-42d7-ad2d-769a86954686/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=7bc235c9-e489-42d7-ad2d-769a86954686&category=Business%2CNews&episode_published_at=2026-12-14T08%3A27%3A30&episode_title=Imp%C3%B4ts+record+en+2027...+un+nouveau+concurrent+pour+Eurostar...+Le+journal+de+l%27%C3%A9co+du+14+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:08:59",
+     "desc": "Le journal de l'éco du 14 décembre Les prélèvements obligatoires au plus haut depuis 5 ans... Dernier jour pour verser l'acompte de la CDHR... Un nouveau concurrent pour Eurostar sur le Paris-Amsterdam : c'est l'essentiel de l'actu éco du jour ! Léo Dumas"
     },
     {
-     "title": "Emmanuel Lechypre face à Marc Fiorentino : David Lisnard, les Français convertis au libéralisme ? - 11/12",
-     "date": "2026-12-11T08:01:07+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/4a7346bd-ff87-41f1-90fd-8cafc4e7d49e/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=4a7346bd-ff87-41f1-90fd-8cafc4e7d49e&category=Business%2CNews&episode_published_at=2026-12-11T08%3A01%3A07&episode_title=Emmanuel+Lechypre+face+%C3%A0+Marc+Fiorentino+%3A+David+Lisnard%2C+les+Fran%C3%A7ais+convertis+au+lib%C3%A9ralisme+%3F+-+11%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:10:46",
+     "title": "Emmanuel Lechypre face à Hedwige Chevrillon : Contrat unique de David Lisnard, une bonne idée ? - 14/12",
+     "date": "2026-12-14T08:09:40+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/cca4b8f9-df66-420d-b3d7-933fd7b60ebb/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=cca4b8f9-df66-420d-b3d7-933fd7b60ebb&category=Business%2CNews&episode_published_at=2026-12-14T08%3A09%3A40&episode_title=Emmanuel+Lechypre+face+%C3%A0+Hedwige+Chevrillon+%3A+Contrat+unique+de+David+Lisnard%2C+une+bonne+id%C3%A9e+%3F+-+14%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:09:31",
      "desc": ""
     },
     {
-     "title": "French Tech : Fairmat, deeptech qui recycle les fibres de carbone - 11/12",
-     "date": "2026-12-11T07:34:25+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/4935db72-96f6-43d0-bbf0-f474f13be534/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=4935db72-96f6-43d0-bbf0-f474f13be534&category=Business%2CNews&episode_published_at=2026-12-11T07%3A34%3A25&episode_title=French+Tech+%3A+Fairmat%2C+deeptech+qui+recycle+les+fibres+de+carbone+-+11%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:06:09",
+     "title": "L'intégrale de Good Morning Business du lundi 14 décembre",
+     "date": "2026-12-14T08:01:02+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/b14201f7-d87e-4975-b9e0-3b8ba794c97e/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=b14201f7-d87e-4975-b9e0-3b8ba794c97e&category=Business%2CNews&episode_published_at=2026-12-14T08%3A01%3A02&episode_title=L%27int%C3%A9grale+de+Good+Morning+Business+du+lundi+14+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "02:27:29",
+     "desc": "Retrouvez l'intégrale de l'émission Good Morning Business du lundi 14 décembre présentée par Brigitte Boucher sur BFM Business."
+    },
+    {
+     "title": "French Tech : La biotech Priothéra cible la leucémie aiguë myéloïde - 14/12",
+     "date": "2026-12-14T07:34:50+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/dd42de7b-eda6-4103-aeda-783eedf16239/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=dd42de7b-eda6-4103-aeda-783eedf16239&category=Business%2CNews&episode_published_at=2026-12-14T07%3A34%3A50&episode_title=French+Tech+%3A+La+biotech+Prioth%C3%A9ra+cible+la+leuc%C3%A9mie+aigu%C3%AB+my%C3%A9lo%C3%AFde+-+14%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:05:41",
      "desc": ""
     },
     {
-     "title": "Lecornu sort sa v2 du budget... Lisnard explique son programme... Le journal de l'éco du 11 décembre",
-     "date": "2026-12-11T07:18:02+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/1e8cf4c0-d2dc-43f0-a11b-d2468b79cdff/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=1e8cf4c0-d2dc-43f0-a11b-d2468b79cdff&category=Business%2CNews&episode_published_at=2026-12-11T07%3A18%3A02&episode_title=Lecornu+sort+sa+v2+du+budget...+Lisnard+explique+son+programme...+Le+journal+de+l%27%C3%A9co+du+11+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:07:42",
-     "desc": "Le journal de l'éco du 11 décembre Lecornu sort sa v2 du budget, et révèle d'abord le sucré... Lisnard explique ses principes économiques, ses soutiens s'organisent... Nscale fait tanguer les marchés : c'est l'essentiel de l'actu éco du jour ! Léo Dumas"
+     "title": "La tribune politique : David Lisnard, une démonstration de force - 14/12",
+     "date": "2026-12-14T07:26:02+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/ddf69e47-b6ca-4f6d-94e6-50ce46c2922d/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=ddf69e47-b6ca-4f6d-94e6-50ce46c2922d&category=Business%2CNews&episode_published_at=2026-12-14T07%3A26%3A02&episode_title=La+tribune+politique+%3A+David+Lisnard%2C+une+d%C3%A9monstration+de+force+-+14%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:03:03",
+     "desc": "Ce lundi 14 décembre, retrouvez le replay de la tribune politique sur BFM Business"
     },
     {
-     "title": "Jean-Noël de Galzain (Hexatrust) : Les cyberattaques se multiplient - 11/12",
-     "date": "2026-12-11T07:09:05+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/4b3891b4-cbd8-48bb-b087-718b2c888c8f/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=4b3891b4-cbd8-48bb-b087-718b2c888c8f&category=Business%2CNews&episode_published_at=2026-12-11T07%3A09%3A05&episode_title=Jean-No%C3%ABl+de+Galzain+%28Hexatrust%29+%3A+Les+cyberattaques+se+multiplient+-+11%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:07:51",
-     "desc": "Jean-Noël de Galzain, fondateur et président d'Hexatrust, était l'invité de Brigitte Boucher dans Good Morning Business, ce vendredi 11 décembre. Il évoque la multiplication des cyberattaques et le rôle de l'IA dans ce phénomène, sur BFM Business. Retrouvez l'…"
-    },
-    {
-     "title": "La tribune éco : \"Le pacte entre générations\", la grande inversion - 11/12",
-     "date": "2026-12-11T06:52:14+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/36b918c6-4ba9-4e0a-8dba-530eebd048a7/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=36b918c6-4ba9-4e0a-8dba-530eebd048a7&category=Business%2CNews&episode_published_at=2026-12-11T06%3A52%3A14&episode_title=La+tribune+%C3%A9co+%3A+%22Le+pacte+entre+g%C3%A9n%C3%A9rations%22%2C+la+grande+inversion+-+11%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:04:18",
-     "desc": "Ce vendredi 11 décembre, retrouvez le replay de la tribune éco sur BFM Business"
+     "title": "François-Xavier Huard (FNIL) : Négociations commerciales, des hausses de prix à venir - 14/12",
+     "date": "2026-12-14T07:02:41+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/13a5c793-702c-4e4d-a45b-57750faeeeb2/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=13a5c793-702c-4e4d-a45b-57750faeeeb2&category=Business%2CNews&episode_published_at=2026-12-14T07%3A02%3A41&episode_title=Fran%C3%A7ois-Xavier+Huard+%28FNIL%29+%3A+N%C3%A9gociations+commerciales%2C+des+hausses+de+prix+%C3%A0+venir+-+14%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:11:53",
+     "desc": "François-Xavier Huard, PDG de la Fédération nationale de l'industrie laitière (FNIL), était l'invité de Brigitte Boucher dans Good Morning Business, ce lundi 14 décembre. Il parle de la nouvelle vague de hausses de prix injustifiées et appelle à un effort coll…"
     }
    ]
   },
@@ -482,6 +482,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "DeFi Vaults Are Back. What Changed? | Derive CEO Nick Foster and KoolKrypto",
+     "date": "2026-12-14T13:00:00+00:00",
+     "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01M9T6QZH2DF3YYQ2Q9R6CJ6GH.mp3",
+     "duration": "2959",
+     "desc": "What if a fund that once needed 100 employees could be run by a single trader? Derive CEO Nick Forster joins David Hoffman and KoolKrypto to explore how onchain vaults could reshape asset management. They revisit why early DeFi options vaults failed, what chan…"
+    },
+    {
      "title": "ROLLUP: BTC Wartime Mode | Historic Crypto Selloff | AI’s Cryptography Threat | Satoshi’s Coins | Ethereum’s Survival Plan",
      "date": "2026-12-11T11:30:00+00:00",
      "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01M9HRJFQSVKFF4GYPF51WW474.mp3",
@@ -515,13 +522,6 @@
      "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01M91BSGJD17EE8ZJMYKZ62KMZ.mp3",
      "duration": "3367",
      "desc": "📣NEAR | PRIVATE MONEY SUMMIT https://bankless.cc/private-money --- NEAR co-founder Illia Polosukhin joins David Hoffman to break down NEAR’s post-quantum roadmap, Bitcoin’s growing quantum risk, and Ethereum’s migration challenges. They explore how AI is accel…"
-    },
-    {
-     "title": "ROLLUP: Crypto Out of Time? | The NSA’s AI Warning | Crypto’s Race to Quantum Security | Elizabeth Warren Returns",
-     "date": "2026-12-04T11:30:00+00:00",
-     "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01M8ZBQDVT6YZE22ZB1901BP0X.mp3",
-     "duration": "3742",
-     "desc": "Bitcoin hits new cycle lows as AI threatens its cryptographic foundations. Ryan and David unpack the NSA’s urgent warning, which blockchains are prepared, and whether Bitcoin can upgrade before it’s too late. --- 📣NEAR | PRIVATE MONEY SUMMIT https://bankless.c…"
     }
    ]
   },
@@ -539,7 +539,7 @@
      "title": "La résistance des libraires, confrontés à la crise",
      "date": "2026-12-14T03:00:00+00:00",
      "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b1ae385418afd86e0d9610f/media.mp3",
-     "duration": "25:10",
+     "duration": "24:27",
      "desc": "A dix jours de Noël, peut-être avez-vous déjà glissé un livre ou deux sous le sapin… C’est en tout cas ce qu’espèrent les libraires, pour qui cette période des fêtes de fin d’année est stratégique, voire vitale. En 2025, selon le Centre national du livre, 85 l…"
     },
     {
@@ -590,6 +590,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "« Jeux du goût » : Récit du procès d’un instituteur condamné pour viols",
+     "date": "2026-12-14T16:25:14+00:00",
+     "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b2017fee2f7e70e76303768/media.mp3",
+     "duration": "18:05",
+     "desc": "Elles étaient 36 anciennes élèves, scolarisées entre 2008 et 2023, à attendre des réponses. Leur ancien instituteur, Gilles Delignac, 55 ans, a été condamné le jeudi 10 décembre à vingt ans de réclusion criminelle par la cour criminelle de Gironde. Il compte f…"
+    },
+    {
      "title": "HORS-SERIE VERISURE - Télésurveillance : que se passe-t-il vraiment quand une alarme se déclenche ?",
      "date": "2026-12-13T15:00:00+00:00",
      "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b1abb0557c5141ab299f59f/media.mp3",
@@ -623,13 +630,6 @@
      "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b182ab6144e847ef6c96751/media.mp3",
      "duration": "26:49",
      "desc": "Le 12 janvier 2019, une explosion au gaz ravageait la rue de Trévise dans le IXe arrondissement de Paris, tuant une touriste espagnole, une habitante de l'immeuble, deux pompiers, et blessant plus de 200 autres personnes. La Ville de Paris et le syndic de copr…"
-    },
-    {
-     "title": "Guerre en Ukraine : comment Moscou cache ses morts",
-     "date": "2026-12-07T16:49:28+00:00",
-     "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b16e1a92a3c24dc92cec692/media.mp3",
-     "duration": "36:52",
-     "desc": "Plus de 700 000 soldats russes seraient morts en Ukraine depuis 2022. Un nombre qui a été obtenu grâce au piratage récent de l’agence nationale des statistiques russes, Rosstat. Alors que ce bilan n’a pas été confirmé par le Kremlin, qui appelle à « ne pas prê…"
     }
    ]
   },
@@ -698,6 +698,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "Ce que l'IA fait déjà aux métiers",
+     "date": "2026-12-14T15:50:00+00:00",
+     "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1ff9c4a4ef7152c937803f/media.mp3",
+     "duration": "27:22",
+     "desc": "Collaborateurs et entreprises s’emparent, chacun à leur niveau et à leur échelle de l’intelligence artificielle (IA). Dans « La Story », le podcast d’actualité des « Échos», Pierrick Fay et Matthieu Quiret décryptent l’impact qu’a déjà cette technologie sur ce…"
+    },
+    {
      "title": "[BONUS] - Les mots écos. Présidentielle 2027 : Comment est taxé l'héritage en France ?",
      "date": "2026-12-12T08:50:00+00:00",
      "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1c380816994c09b6830e2d/media.mp3",
@@ -731,13 +738,6 @@
      "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b18105b77818589a1683994/media.mp3",
      "duration": "18:24",
      "desc": "La brasserie Guinness, née il y a plus de 250 ans se réinvente alors que le marché de l’alcool souffre. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et Florence Bauchard racontent la relance de cette entreprise. Vous vous informez beau…"
-    },
-    {
-     "title": "Pourquoi tant de Chinois s'installent au Japon ?",
-     "date": "2026-12-07T15:50:00+00:00",
-     "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b16bb66211ae0db4636b1ce/media.mp3",
-     "duration": "23:16",
-     "desc": "En crise démographique, le Japon attire de plus en plus les populations chinoises aisées. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et Yann Rousseau reviennent sur un phénomène qui inquiète au Japon dans un contexte de tensions avec…"
     }
    ]
   },
@@ -751,6 +751,13 @@
    "query": "Zonebourse",
    "spotify": "",
    "episodes": [
+    {
+     "title": "Une semaine à trois hausses de taux",
+     "date": "2026-12-14T07:03:59+00:00",
+     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/fa5b043a-6e51-452c-b029-2bbee52d8cd7.mp3?_=1797231874",
+     "duration": "07:41",
+     "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
+    },
     {
      "title": "Une séance de capitulation à Wall Street ?",
      "date": "2026-12-11T07:15:16+00:00",
@@ -784,13 +791,6 @@
      "date": "2026-12-07T06:59:36+00:00",
      "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/580032cb-a73f-4877-85f9-6209ace29e97.mp3?_=1796626821",
      "duration": "08:35",
-     "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
-    },
-    {
-     "title": "Le Wall Street Journal décoche un gros uppercut à l'IA",
-     "date": "2026-12-04T06:54:42+00:00",
-     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/ae3f4b83-442f-4347-a0de-4f1d185dbde2.mp3?_=1796367324",
-     "duration": "08:10",
      "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
     }
    ]
@@ -860,46 +860,46 @@
    "spotify": "",
    "episodes": [
     {
-     "title": "La Data Room : 40%, la proportion du chiffre d'affaires de NVIDIA qui dépend des Neoclouds – 11/12",
-     "date": "2026-12-11T17:18:11+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/b42f33ad-2c24-4ce7-a5fc-e54834b5f054/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=b42f33ad-2c24-4ce7-a5fc-e54834b5f054&category=Business%2CNews&episode_published_at=2026-12-11T17%3A18%3A11&episode_title=La+Data+Room+%3A+40%25%2C+la+proportion+du+chiffre+d%27affaires+de+NVIDIA+qui+d%C3%A9pend+des+Neoclouds+%E2%80%93+11%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:02:45",
-     "desc": "Ce vendredi 11 décembre, retrouvez la Data room en replay sur BFM Business."
+     "title": "L'intégrale de BFM Bourse du lundi 14 décembre",
+     "date": "2026-12-14T17:30:21+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/60f5d79a-b8bf-49f4-b793-467ccf5d2b4a/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=60f5d79a-b8bf-49f4-b793-467ccf5d2b4a&category=Business%2CNews&episode_published_at=2026-12-14T17%3A30%3A21&episode_title=L%27int%C3%A9grale+de+BFM+Bourse+du+lundi+14+d%C3%A9cembre&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "01:49:37",
+     "desc": "Ce lundi 14 décembre, Antoine Larigaudrie, journaliste BFM Business, Bertrand Lamielle, directeur général de Portzamparc Gestion, Marc Girault, co-fondateur de HMG, Marc Girault, Marc Girault, co-fondateur de HMG, Juliette Cohen, stratégiste chez CPR AM, Guill…"
     },
     {
-     "title": "L'intégrale de BFM Bourse du vendredi 11 décembre",
-     "date": "2026-12-11T17:03:23+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/b95b7417-f744-4100-8f73-91dcb458049d/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=b95b7417-f744-4100-8f73-91dcb458049d&category=Business%2CNews&episode_published_at=2026-12-11T17%3A03%3A23&episode_title=L%27int%C3%A9grale+de+BFM+Bourse+du+vendredi+11+d%C3%A9cembre&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "01:47:29",
-     "desc": "Ce vendredi 11 décembre, Antoine Larigaudrie, journaliste BFM Business, Thierry Gautier, directeur général de GSD Gestion, Pierre Laurent, analyste financier chez EUROLAND, Léa Dauphas, chef économiste chez TAC ECONOMICS, Matthieu Louvet, fondateur de S'invest…"
+     "title": "On refait la séance : Kalray s'envole, va consacrer toute sa R&D à l'IA – 14/12",
+     "date": "2026-12-14T17:17:09+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/b56c7970-f24e-4d8e-9c14-c013d1999c80/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=b56c7970-f24e-4d8e-9c14-c013d1999c80&category=Business%2CNews&episode_published_at=2026-12-14T17%3A17%3A09&episode_title=On+refait+la+s%C3%A9ance+%3A+Kalray+s%27envole%2C+va+consacrer+toute+sa+R%26D+%C3%A0+l%27IA+%E2%80%93+14%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:12:59",
+     "desc": "Ce lundi 14 décembre, Emeric Blond, gérant chez Tailor AM, a débriefé la séance du jour, dans l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à voir ou écouter du lundi au vendredi sur BFM Business."
     },
     {
-     "title": "On refait la séance : Drones : Parrot relève ses objectifs – 11/12",
-     "date": "2026-12-11T17:03:02+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/80546fc5-e04e-4902-b360-480b6a316a8b/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=80546fc5-e04e-4902-b360-480b6a316a8b&category=Business%2CNews&episode_published_at=2026-12-11T17%3A03%3A02&episode_title=On+refait+la+s%C3%A9ance+%3A+Drones+%3A+Parrot+rel%C3%A8ve+ses+objectifs+%E2%80%93+11%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:11:41",
-     "desc": "Ce vendredi 11 décembre, Romain Josserand, gérant privé chez Financière d’Uzès, Marc-Antoine Barbé, gérant actions small caps chez MCA Finance, et Gilles Santacreu, trader algorithmique et administrateur du site Boursikoter.com, ont débriefé la séance du jour,…"
+     "title": "Les seuils techniques incontournables sur les marchés et les valeurs – 14/12",
+     "date": "2026-12-14T16:58:18+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/77d66850-6bdf-46b6-978b-79de3c39d49a/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=77d66850-6bdf-46b6-978b-79de3c39d49a&category=Business%2CNews&episode_published_at=2026-12-14T16%3A58%3A18&episode_title=Les+seuils+techniques+incontournables+sur+les+march%C3%A9s+et+les+valeurs+%E2%80%93+14%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:00:51",
+     "desc": "Ce lundi 14 décembre, retrouvez Alerte Trader en replay sur BFM Business."
     },
     {
-     "title": "Les seuils techniques incontournables sur les marchés et les valeurs – 11/12",
-     "date": "2026-12-11T16:52:51+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/b4cde33a-6d6d-4c87-921c-9cdea317ecc1/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=b4cde33a-6d6d-4c87-921c-9cdea317ecc1&category=Business%2CNews&episode_published_at=2026-12-11T16%3A52%3A51&episode_title=Les+seuils+techniques+incontournables+sur+les+march%C3%A9s+et+les+valeurs+%E2%80%93+11%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:01:22",
-     "desc": "Ce vendredi 11 décembre, retrouvez Alerte Trader en replay sur BFM Business."
+     "title": "La Data Room : 0 sur 7 = Depuis 2000, les stratégistes de Wall Street ont prévu 0 des 7 années de baisse du marché. – 14/12",
+     "date": "2026-12-14T16:45:01+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/7562a23c-3c20-4d06-86d5-3337ddb688c6/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=7562a23c-3c20-4d06-86d5-3337ddb688c6&category=Business%2CNews&episode_published_at=2026-12-14T16%3A45%3A01&episode_title=La+Data+Room+%3A+0+sur+7+%3D+Depuis+2000%2C+les+strat%C3%A9gistes+de+Wall+Street+ont+pr%C3%A9vu+0+des+7+ann%C3%A9es+de+baisse+du+march%C3%A9.+%E2%80%93+14%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:03:22",
+     "desc": "Ce lundi 14 décembre, retrouvez la Data room en replay sur BFM Business."
     },
     {
-     "title": "Le Club : Le G20 lundi sera-t-il un \"Game changer\" ? – 11/12",
-     "date": "2026-12-11T16:44:22+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/6fa3f8e0-f263-4fee-bab4-8d997b560f08/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=6fa3f8e0-f263-4fee-bab4-8d997b560f08&category=Business%2CNews&episode_published_at=2026-12-11T16%3A44%3A22&episode_title=Le+Club+%3A+Le+G20+lundi+sera-t-il+un+%22Game+changer%22+%3F+%E2%80%93+11%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:26:49",
-     "desc": "Ce vendredi 11 décembre, François Dossou, directeur de la Gestion Actions chez Sienna IM-Listed Assets, et David Kalfon, président de Sanso Investment Solutions, étaient les invités de l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à vo…"
+     "title": "Le Club : BCE et Banque du Japon, laquelle impactera le plus les marchés ? – 14/12",
+     "date": "2026-12-14T16:41:49+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/cd765045-4a3b-4e8e-aa8f-fa605cc13a81/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=cd765045-4a3b-4e8e-aa8f-fa605cc13a81&category=Business%2CNews&episode_published_at=2026-12-14T16%3A41%3A49&episode_title=Le+Club+%3A+BCE+et+Banque+du+Japon%2C+laquelle+impactera+le+plus+les+march%C3%A9s+%3F+%E2%80%93+14%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:28:27",
+     "desc": "Ce lundi 14 décembre, Olivier Malteste, directeur des investissements chez Yomoni, Geoffroy Lenoir, directeur des gestions OPC chez Ofi Invest Asset Management, et Antoine Larigaudrie, journaliste BFM Business, étaient les invités de l'émission BFM Bourse prés…"
     },
     {
-     "title": "Tech stocks : 18 datacenters suspendus au Texas... l'IA atteint-elle ses limites ? – 11/12",
-     "date": "2026-12-11T16:11:02+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/34041f8e-ec2b-4593-8427-9d336e708c4a/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=34041f8e-ec2b-4593-8427-9d336e708c4a&category=Business%2CNews&episode_published_at=2026-12-11T16%3A11%3A02&episode_title=Tech+stocks+%3A+18+datacenters+suspendus+au+Texas...+l%27IA+atteint-elle+ses+limites+%3F+%E2%80%93+11%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:25:13",
-     "desc": "Ce vendredi 11 décembre, retrouvez Tech Stocks en replay sur BFM Business."
+     "title": "Mythomètre : \"La FED et la BCE en augmentant les taux directeurs vont faire baisser l'inflation aux USA et en Europe\". FAUX répond Matthias Baccino – 14/12",
+     "date": "2026-12-14T16:32:49+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/52006154-25ad-467a-90ec-63a4a7c86d89/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=52006154-25ad-467a-90ec-63a4a7c86d89&category=Business%2CNews&episode_published_at=2026-12-14T16%3A32%3A49&episode_title=Mythom%C3%A8tre+%3A+%22La+FED+et+la+BCE+en+augmentant+les+taux+directeurs+vont+faire+baisser+l%27inflation+aux+USA+et+en+Europe%22.+FAUX+r%C3%A9pond+Matthias+Baccino+%E2%80%93+14%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:07:49",
+     "desc": "Mythomètre : \"La FED et la BCE en augmentant les taux directeurs vont faire baisser l'inflation aux USA et en Europe\"."
     }
    ]
   }
