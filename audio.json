@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T23:11:24+00:00",
+ "updatedAt": "2026-12-16T11:45:21+00:00",
  "radios": [
   {
    "label": "franceinfo",
@@ -102,12 +102,12 @@
    "cat": "Marchés US",
    "name": "Bloomberg Radio",
    "url": "https://tunein.cdnstream1.com/3521_96.mp3",
-   "logo": "logos/bloomberg-radio.jpg",
+   "logo": "logos/bloomberg-radio.png",
    "homepage": "https://bloomberg.com/",
    "codec": "MP3",
    "bitrate": 96,
    "uuid": "bed6056a-86b8-4f7f-92b7-e11f3c72d5e7",
-   "logoSource": "https://cdn-profiles.tunein.com/s165740/images/logod.jpg"
+   "logoSource": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128"
   },
   {
    "label": "FIP",
@@ -320,6 +320,20 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "#585 - Major Mouvement - Kiné, créateur de contenu - Ces idées reçues qui abîment votre corps",
+     "date": "2026-12-16T03:00:00+00:00",
+     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/6756ae9d-b72a-4572-b995-bdab8b2a75b3.mp3?_=1797332100",
+     "duration": "02:59:43",
+     "desc": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Major Mouvement a sept métiers. Il est kiné, formateur, conférencier en entreprise, auteur, créateur de contenu, producteur, et parfois chroniqueu…"
+    },
+    {
+     "title": "[EXTRAIT] Major Mouvement - Cumuler 7 métiers sans un seul employé",
+     "date": "2026-12-16T02:55:00+00:00",
+     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/2bccc3ae-a851-4564-b086-9587b8f3a477.mp3?_=1797328473",
+     "duration": "12:17",
+     "desc": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#585 - Major Mouvement - Kiné, créateur de contenu - Ces idées reçues qui abîment votre corps\" sur votre …"
+    },
+    {
      "title": "#584 - Alexandre Bompard - Carrefour - Diriger 300 000 personnes sans perdre le goût du risque",
      "date": "2026-12-13T03:00:00+00:00",
      "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/d837f0cb-7578-4df2-b0e0-606e414c5577.mp3?_=1796923865",
@@ -346,20 +360,6 @@
      "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/15b74d52-a119-45ee-914f-9088afecd919.mp3?_=1796221319",
      "duration": "09:39",
      "desc": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#583 - Tom Laperche - Skippeur - 6 jours et demi en état de flow pour pulvériser le record de la Route du…"
-    },
-    {
-     "title": "#582 - Graffi Rathamohan - PNY - Devenir l'institution des burgers",
-     "date": "2026-12-02T03:00:00+00:00",
-     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/8b11e8ac-94a8-4718-b042-3acafaece0be.mp3?_=1795700662",
-     "duration": "02:40:10",
-     "desc": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY On nous répète depuis des années que le burger, c'est de la malbouffe. Graffi Rathamohan n'est pas d'accord. Pour elle, un burger, ça reste de la …"
-    },
-    {
-     "title": "[EXTRAIT] Graffi Rathamohan - \"J'ai choisi de ralentir alors que mes investisseurs voulaient doubler\"",
-     "date": "2026-12-02T02:55:00+00:00",
-     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/007ed796-5e51-4453-8f2a-a0fd9a9568b3.mp3?_=1795701432",
-     "duration": "15:28",
-     "desc": "Notre nouveau film « Europe : il va falloir arrêter de subir 🇪🇺 » est dispo sur YouTube : https://taap.it/rewrosY Pour écouter l'épisode en entier, tapez \"#582 - Graffi Rathamohan - PNY - Devenir l'institution des burgers\" sur votre plateforme d'écoute. Héberg…"
     }
    ]
   },
@@ -374,46 +374,46 @@
    "spotify": "",
    "episodes": [
     {
-     "title": "L'intégrale de Good Morning Business du mardi 15 décembre",
-     "date": "2026-12-15T08:11:36+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/6087cafa-d9ed-4902-b33a-8154a61d2695/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=6087cafa-d9ed-4902-b33a-8154a61d2695&category=Business%2CNews&episode_published_at=2026-12-15T08%3A11%3A36&episode_title=L%27int%C3%A9grale+de+Good+Morning+Business+du+mardi+15+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "02:28:09",
-     "desc": "Retrouvez l'intégrale de l'émission Good Morning Business du mardi 15 décembre présentée par Brigitte Boucher sur BFM Business"
+     "title": "L'intégrale de Good Morning Business du mercredi 16 décembre",
+     "date": "2026-12-16T08:36:51+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/7140563b-1e8e-4ae3-861b-a3118b5f25e2/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=7140563b-1e8e-4ae3-861b-a3118b5f25e2&category=Business%2CNews&episode_published_at=2026-12-16T08%3A36%3A51&episode_title=L%27int%C3%A9grale+de+Good+Morning+Business+du+mercredi+16+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "02:28:10",
+     "desc": "Retrouvez l'intégrale de l'émission Good Morning Business du mercredi 16 décembre présentée par Brigitte Boucher sur BFM Business"
     },
     {
-     "title": "Emmanuel Lechypre face à Jean-Marc Daniel : Doit-on lier l'âge de la retraite à l'espérance de vie ? - 15/12",
-     "date": "2026-12-15T07:58:26+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/78bef730-fc2b-478c-af68-803e9861b50f/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=78bef730-fc2b-478c-af68-803e9861b50f&category=Business%2CNews&episode_published_at=2026-12-15T07%3A58%3A26&episode_title=Emmanuel+Lechypre+face+%C3%A0+Jean-Marc+Daniel+%3A+Doit-on+lier+l%27%C3%A2ge+de+la+retraite+%C3%A0+l%27esp%C3%A9rance+de+vie+%3F+-+15%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:09:38",
+     "title": "Emmanuel Lechypre face à Hedwige Chevrillon : Moins de divorces, bonne nouvelle pour l'économie ? - 16/12",
+     "date": "2026-12-16T08:15:00+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/b8446391-d4b2-49ae-b636-898543290e95/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=b8446391-d4b2-49ae-b636-898543290e95&category=Business%2CNews&episode_published_at=2026-12-16T08%3A15%3A00&episode_title=Emmanuel+Lechypre+face+%C3%A0+Hedwige+Chevrillon+%3A+Moins+de+divorces%2C+bonne+nouvelle+pour+l%27%C3%A9conomie+%3F+-+16%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:11:07",
      "desc": ""
     },
     {
-     "title": "French Tech : C.S.T conçoit des documents d'identité sécurisés - 15/12",
-     "date": "2026-12-15T07:44:45+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/39d8759a-a6f6-4a8a-b379-d02417009047/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=39d8759a-a6f6-4a8a-b379-d02417009047&category=Business%2CNews&episode_published_at=2026-12-15T07%3A44%3A45&episode_title=French+Tech+%3A+C.S.T+con%C3%A7oit+des+documents+d%27identit%C3%A9+s%C3%A9curis%C3%A9s+-+15%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:06:09",
+     "title": "French Tech : Biocodex annonce l'acquisition du Spasfon - 16/12",
+     "date": "2026-12-16T07:35:19+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/b5c4b111-37f6-44ec-bf46-edd5263d3b7d/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=b5c4b111-37f6-44ec-bf46-edd5263d3b7d&category=Business%2CNews&episode_published_at=2026-12-16T07%3A35%3A19&episode_title=French+Tech+%3A+Biocodex+annonce+l%27acquisition+du+Spasfon+-+16%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:06:02",
      "desc": ""
     },
     {
-     "title": "Tour de vis sur la location meublée... voiture autonome chez Renault... Le journal de l'éco du 15/12",
-     "date": "2026-12-15T07:26:12+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/6c04b4d2-8be9-4643-be40-8f7ba22886b1/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=6c04b4d2-8be9-4643-be40-8f7ba22886b1&category=Business%2CNews&episode_published_at=2026-12-15T07%3A26%3A12&episode_title=Tour+de+vis+sur+la+location+meubl%C3%A9e...+voiture+autonome+chez+Renault...+Le+journal+de+l%27%C3%A9co+du+15%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:08:57",
-     "desc": "Le journal de l'éco du 15 décembre Tour de vis sur la location meublée en 2027, Airbus peut sauver la croissance française, Renault se met à la voiture autonome : c'est l'essentiel de l'actu éco du jour ! Léo Dumas"
+     "title": "La tribune politique : Patrick Martin, \"le paysage politique doit se ressaisir\" - 16/12",
+     "date": "2026-12-16T07:26:59+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/2eb820ac-69de-4ecc-933d-abc5bf2ece29/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=2eb820ac-69de-4ecc-933d-abc5bf2ece29&category=Business%2CNews&episode_published_at=2026-12-16T07%3A26%3A59&episode_title=La+tribune+politique+%3A+Patrick+Martin%2C+%22le+paysage+politique+doit+se+ressaisir%22+-+16%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:03:46",
+     "desc": "Ce mercredi 16 décembre, retrouvez le replay de la tribune politique sur BFM Business"
     },
     {
-     "title": "La tribune politique : Présidentielle, Gabriel Attal loin d'avoir renoncé - 15/12",
-     "date": "2026-12-15T07:19:55+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/52ce7119-e8b3-423c-979e-2e4121690ac7/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=52ce7119-e8b3-423c-979e-2e4121690ac7&category=Business%2CNews&episode_published_at=2026-12-15T07%3A19%3A55&episode_title=La+tribune+politique+%3A+Pr%C3%A9sidentielle%2C+Gabriel+Attal+loin+d%27avoir+renonc%C3%A9+-+15%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:03:00",
-     "desc": "Ce mardi 15 décembre, retrouvez le replay de la tribune politique sur BFM Business"
+     "title": "Impôts rétroactifs pour les ruptures co, accord imminent sur Armani... Le journal de l'éco du 16/12",
+     "date": "2026-12-16T07:17:07+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/250049de-dc5a-4826-b4d0-ff775aebdf07/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=250049de-dc5a-4826-b4d0-ff775aebdf07&category=Business%2CNews&episode_published_at=2026-12-16T07%3A17%3A07&episode_title=Imp%C3%B4ts+r%C3%A9troactifs+pour+les+ruptures+co%2C+accord+imminent+sur+Armani...+Le+journal+de+l%27%C3%A9co+du+16%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:07:44",
+     "desc": "Le journal de l'éco du 16 décembre Les impôts seront rétroactifs sur les ruptures conventionnelles, Bercy appelle les fraudeurs fiscaux à se repentir, vers une entrée de L'Oréal et d'Essilor au capital d'Armani : c'est l'essentiel de l'actu éco du jour ! Léo D…"
     },
     {
-     "title": "Nicolas Notebaert (VINCI) : Autoroutes, VINCI prêt au bras de fer avec l’État - 15/12",
-     "date": "2026-12-15T07:11:54+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/143119a8-5794-43a3-8245-ff2bdb978bb4/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=143119a8-5794-43a3-8245-ff2bdb978bb4&category=Business%2CNews&episode_published_at=2026-12-15T07%3A11%3A54&episode_title=Nicolas+Notebaert+%28VINCI%29+%3A+Autoroutes%2C+VINCI+pr%C3%AAt+au+bras+de+fer+avec+l%E2%80%99%C3%89tat+-+15%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:09:58",
-     "desc": "Nicolas Notebaert, directeur général Concessions de VINCI, était l'invité de Brigitte Boucher dans Good Morning Business, ce mardi 15 décembre. Ils sont revenus sur la contestation de VINCI face à la hausse de la fiscalité sur le chiffre d’affaires des concess…"
+     "title": "Vincent Salimon (BMW Group France) : Chine, BMW veut rester compétitif malgré la chute - 16/12",
+     "date": "2026-12-16T07:07:00+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/3e5348ef-5ebb-4897-8979-2ef3931956b5/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=3e5348ef-5ebb-4897-8979-2ef3931956b5&category=Business%2CNews&episode_published_at=2026-12-16T07%3A07%3A00&episode_title=Vincent+Salimon+%28BMW+Group+France%29+%3A+Chine%2C+BMW+veut+rester+comp%C3%A9titif+malgr%C3%A9+la+chute+-+16%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:09:53",
+     "desc": "Vincent Salimon, président du Directoire BMW Group France, était l'invité de Brigitte Boucher dans Good Morning Business, ce mercredi 16 décembre. Ils sont revenus sur la stratégie du groupe afin de limiter les pertes causées par la concurrence asiatique sur l…"
     }
    ]
   },
@@ -536,6 +536,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "Israël : avec Gadi Eisenkot, la fin de l’ère Nétanyahou",
+     "date": "2026-12-16T03:00:00+00:00",
+     "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b2176b569e72c235a2c4c94/media.mp3",
+     "duration": "23:54",
+     "desc": "Après des semaines d’incertitude et de manœuvres politiques, la Knesset, le Parlement israélien, a investi, jeudi 10 décembre, le nouveau gouvernement mené par Gadi Einsenkot. Ce faisant, le chef d’état-major de 66 ans met un terme à l’ère Nétanyahou : une pér…"
+    },
+    {
      "title": "De la Révolution française aux manifestions lycéennes, en quoi la joie peut-elle être politique ?",
      "date": "2026-12-15T03:00:00+00:00",
      "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b20157ca4ef7152c94875b8/media.mp3",
@@ -569,13 +576,6 @@
      "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b19707f5d923ef52bd217e9/media.mp3",
      "duration": "24:55",
      "desc": "En Ukraine, l’hiver est un acteur à part entière du conflit. Le président russe, Vladimir Poutine, s’attaque aux réseaux énergétiques ukrainiens pour démoraliser la population civile en la plongeant dans l’obscurité et le froid. Le front est comme gelé et le d…"
-    },
-    {
-     "title": "David Lisnard, un libéral sur la ligne de départ de la présidentielle",
-     "date": "2026-12-09T03:00:00+00:00",
-     "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b18340319ad8002abdadd71/media.mp3",
-     "duration": "25:12",
-     "desc": "Il y a quelques mois, sa candidature n’était pas sondée. Aujourd’hui, David Lisnard est en train de s’imposer comme possible troisième candidat , au premier tour de l’élection présidentielle. C’est l’un des enseignements de la dernière vague de l’enquête élect…"
     }
    ]
   },
@@ -752,6 +752,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "Comment la hausse 2026 de Wall Street s'est évaporée",
+     "date": "2026-12-16T07:03:09+00:00",
+     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/ba275901-25b6-4fc5-bc55-d4a8c1f2d682.mp3?_=1797404649",
+     "duration": "09:28",
+     "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
+    },
+    {
      "title": "A Wall Street, Oracle fait le job mais peine à fédérer",
      "date": "2026-12-15T07:05:49+00:00",
      "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/b273f396-807b-46c5-b621-0f2270e00344.mp3?_=1797318384",
@@ -784,13 +791,6 @@
      "date": "2026-12-09T07:00:58+00:00",
      "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/72bd6728-840c-4646-8ca2-7713a5b687ce.mp3?_=1796799755",
      "duration": "08:51",
-     "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
-    },
-    {
-     "title": "La tech ouvre un club de la lose",
-     "date": "2026-12-08T07:11:00+00:00",
-     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/439d2746-40a0-4a30-9ee2-c0aeff6b771a.mp3?_=1796713903",
-     "duration": "08:39",
      "desc": "🎧 La Chronique Bourse – Podcast sur les marchés financiers, actualité économique et analyse boursière Bienvenue sur La Chronique Bourse, le podcast quotidien animé par Anthony Bondain, rédacteur en chef de Zonebourse. Chaque épisode vous propose un condensé de…"
     }
    ]
