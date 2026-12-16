@@ -1,12 +1,12 @@
 {
  "general": {
-  "updatedAt": "2026-12-16T07:22:13+00:00",
-  "resume": "Le sommet du G20 à Miami s'est achevé sans mentionner l'Ukraine dans sa déclaration finale, tandis que Donald Trump s'est opposé à une régulation mondiale de l'IA. En France, le calendrier de l'élection présidentielle de 2027 reste incertain après l'échec de nouvelles consultations politiques. À l'international, l'Ukraine et la Russie ont réalisé leur plus important échange de prisonniers de guerre.",
+  "updatedAt": "2026-12-16T08:58:52+00:00",
+  "resume": "Le sommet du G20 à Miami s'est achevé sans mentionner l'Ukraine dans sa déclaration finale, tandis que Kiev et Moscou ont réalisé un important échange de prisonniers. Aux États-Unis, un agent fédéral a été inculpé pour le meurtre d'un manifestant, et Donald Trump s'oppose à une régulation mondiale de l'IA. En France, le débat politique se poursuit sur la date de la présidentielle et l'hommage à Ginette Kolinka.",
   "chiffres": [],
   "items": [
    {
     "titre": "La déclaration finale du G20 ne mentionne pas la guerre en Ukraine",
-    "resume": "Le sommet du G20 en Floride s'est conclu par une déclaration finale qui omet la guerre en Ukraine, malgré les demandes européennes.",
+    "resume": "Le sommet du G20 en Floride s'est terminé par une déclaration finale commune qui omet toute référence à la guerre en Ukraine.",
     "source": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine",
     "date": "16 déc.",
@@ -15,7 +15,7 @@
    },
    {
     "titre": "Ukraine-Russie : 3 404 militaires libérés dans le plus grand échange de prisonniers",
-    "resume": "Kiev et Moscou ont procédé à un échange massif de 3 404 prisonniers de guerre, le plus important depuis le début du conflit.",
+    "resume": "L'Ukraine et la Russie ont procédé à leur plus grand échange de prisonniers de guerre, libérant un total de 3 404 militaires.",
     "source": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-ukraine-russie-3-404-militaires-lib%C3%A9r%C3%A9s-dans-le-plus-grand-%C3%A9change-de-prisonniers",
     "date": "15 déc.",
@@ -23,8 +23,17 @@
     "categorie": "Monde"
    },
    {
+    "titre": "États-Unis : Un agent fédéral inculpé pour le meurtre d’Alex Pretti",
+    "resume": "Un agent fédéral américain a été inculpé pour le meurtre d'Alex Pretti lors d'une manifestation contre la politique migratoire à Minneapolis.",
+    "source": "20 Minutes",
+    "url": "https://www.20minutes.fr/monde/etats-unis/4270347-20261216-etats-unis-agent-federal-inculpe-meurtre-alex-pretti?at_medium=display&at_campaign=149",
+    "date": "16 déc.",
+    "impact": "flat",
+    "categorie": "Monde"
+   },
+   {
     "titre": "G20 : Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA",
-    "resume": "Donald Trump a rejeté toute régulation mondiale de l'intelligence artificielle, estimant que cette responsabilité incombe aux pays leaders.",
+    "resume": "Donald Trump a rejeté l'idée d'une régulation mondiale de l'intelligence artificielle, préférant laisser l'initiative aux pays leaders.",
     "source": "France 24",
     "url": "https://www.france24.com/fr/%C3%A9co-tech/20261215-g20-donald-trump-rejette-cat%C3%A9goriquement-toute-forme-de-r%C3%A9gulation-mondiale-de-l-ia",
     "date": "16 déc.",
@@ -33,7 +42,7 @@
    },
    {
     "titre": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
-    "resume": "Les forces politiques françaises ne sont pas parvenues à un accord sur le calendrier de l'élection présidentielle de 2027 lors de nouvelles consultations.",
+    "resume": "Les forces politiques françaises ne parviennent pas à s'accorder sur une éventuelle modification du calendrier électoral pour la présidentielle de 2027.",
     "source": "Le Monde",
     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
     "date": "15 déc.",
@@ -41,30 +50,21 @@
     "categorie": "France"
    },
    {
-    "titre": "Le Premier ministre indien Narendra Modi se rend à Bruxelles pour signer l'accord de libre-échange Inde-UE",
-    "resume": "Le Premier ministre indien se rend à Bruxelles pour signer un accord de libre-échange avec l'Union européenne, présenté comme historique.",
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/europe/20261216-le-premier-ministre-indien-narendra-modi-se-rend-%C3%A0-bruxelles-pour-signer-l-accord-de-libre-%C3%A9change-inde-ue",
+    "titre": "La loi sur le logement revient à l’Assemblée nationale après un premier échec parlementaire",
+    "resume": "Le projet de loi sur le logement, visant à accélérer la construction et remettre des biens sur le marché, revient devant l'Assemblée nationale.",
+    "source": "Le Monde Économie",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/16/la-loi-sur-le-logement-revient-a-l-assemblee-nationale-apres-un-premier-echec-parlementaire_6822061_3224.html",
     "date": "16 déc.",
     "impact": "flat",
     "categorie": "Économie"
-   },
-   {
-    "titre": "Harry Potter sur HBO : Pourquoi la magie ne s'arrête jamais ?",
-    "resume": "La saga Harry Potter va faire son retour avec une nouvelle série sur HBO Max, dont l'avant-première mondiale a lieu à Londres.",
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261215-harry-potter-sur-hbo-pourquoi-la-magie-ne-s-arr%C3%AAte-jamais",
-    "date": "16 déc.",
-    "impact": "flat",
-    "categorie": "Culture"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview"
  },
  "crypto": {
-  "updatedAt": "2026-12-16T07:22:13+00:00",
-  "resume": "Le cours du Bitcoin connaît une forte volatilité, oscillant autour des 44 000 $ à 45 000 $ dans un contexte de craintes macroéconomiques et de liquidations importantes. Parallèlement, le secteur des ETF continue de se structurer avec des lancements de produits et des changements de noms, tandis que la pression réglementaire s'intensifie en Europe. La sécurité reste une préoccupation majeure avec des pertes record dues aux piratages annoncées pour 2026.",
+  "updatedAt": "2026-12-16T08:58:52+00:00",
+  "resume": "Le marché des cryptomonnaies connaît une forte volatilité, le Bitcoin oscillant nerveusement autour des 45 000 $ face aux incertitudes macroéconomiques. Malgré des sorties massives récentes, les ETF Bitcoin affichent toujours un bilan d'entrées nettes positif sur le long terme. Parallèlement, la pression s'accroît sur les réserves de Tether et les délais de retrait du staking Ethereum.",
   "chiffres": [
    {
     "label": "Bitcoin (BTC)",
@@ -93,52 +93,52 @@
   ],
   "items": [
    {
-    "titre": "Piratage crypto : pertes record de 9,6 milliards $ en 2026, Certik",
-    "resume": "L'année 2026 enregistre un record de pertes dues aux piratages crypto, atteignant 9,6 milliards de dollars selon Certik.",
-    "source": "Bitcoin News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb2gyaVdQUE5MLVJPZVpFZ0c3Y21QNXFpcTVQdGZXb1hqVnJuQ3hVOGZ5R0xRWmsyTGVQRlNSc3BjNFBNRmNnck85R0trM1g5d3U2LUdhV19hN20wZlU5MmhRSEVKdURlaTFBMlM3QVgxekJsSDdPdnJUeVZXX3Rka3NVY19hRnRDMXZXVXg2SWhSYUxGTUZPTTg2bFI4aVVf?oc=5",
+    "titre": "Le Bitcoin reste bloqué sous 45 000 $ malgré les craintes de hausse des taux",
+    "resume": "Le cours du Bitcoin peine à franchir durablement la résistance des 45 000 $, freiné par les craintes liées à la politique monétaire.",
+    "source": "Investing.com France",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQkZzUkg5U2h0Wlk5NG10LTU1MGRCN09KTk5rbjMwcG5KYUhxR2VDUks1R3lwZ1JkLUpjX3U3MGNWOXBNbUJCQmJGZzBZd2F5bVdxSlNEWURTVmlZVlk1SEVLY1dEVmoxemp0YzhZcFdxZmRuVnJZMEtybDNwQVpocDlZMW03RW9NNy1GS3JpWUx0WldaWnRhNE5rVTFrbHN2aGZoX2U1WkJudHE2eXJkM0huMmticnZIWVg2Yy1MWUlkLVRrcHNVREQta09hdw?oc=5",
     "date": "16 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "Le Bitcoin reste bloqué sous 45 000 $ malgré les craintes de hausse des taux",
-    "resume": "Le Bitcoin peine à franchir durablement la barre des 45 000 $, freiné par les inquiétudes liées à la hausse des taux d'intérêt.",
-    "source": "Investing.com France",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQkZzUkg5U2h0Wlk5NG10LTU1MGRCN09KTk5rbjMwcG5KYUhxR2VDUks1R3lwZ1JkLUpjX3U3MGNWOXBNbUJCQmJGZzBZd2F5bVdxSlNEWURTVmlZVlk1SEVLY1dEVmoxemp0YzhZcFdxZmRuVnJZMEtybDNwQVpocDlZMW03RW9NNy1GS3JpWUx0WldaWnRhNE5rVTFrbHN2aGZoX2U1WkJudHE2eXJkM0huMmticnZIWVg2Yy1MWUlkLVRrcHNVREQta09hdw?oc=5",
-    "date": "16 déc.",
-    "impact": "flat"
-   },
-   {
     "titre": "ETF Bitcoin : -293 M$, plus de la moitié des entrées effacée",
-    "resume": "Les ETF Bitcoin ont enregistré d'importantes sorties nettes de 293 millions de dollars, effaçant plus de la moitié des entrées précédentes.",
+    "resume": "Les ETF Bitcoin ont enregistré d'importantes sorties de capitaux, effaçant plus de la moitié des entrées récentes.",
     "source": "Bitcoin News",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVZPQjY1VFc0TXAxLWpfNmw4bmNRM1hyOG1NRURwOVFfSm5xWjRHVENFZTZITFRlUTg5ZUxGcF94TUpyOGt4UHY1ZEVyckxWUHRFYXJVVm5QLTV2NVlsRVFqOHFzeklvSFN6amdvekZzTkJZcU4zbmlGcE9Xc09sRUhqRXZZMzJsUDBYTEJtSk9sTFh3TG44RDFFaXI?oc=5",
     "date": "15 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "Crypto : L’ESMA appelle les Européens à retirer leurs fonds des plateformes non agréées MiCA",
-    "resume": "L’ESMA exhorte les investisseurs européens à retirer leurs fonds des plateformes crypto non agréées MiCA.",
+    "titre": "Bitcoin : Les réserves de Tether sous pression après la chute de l’or et du BTC",
+    "resume": "La baisse conjointe de l'or et du Bitcoin met sous pression les réserves de l'émetteur du stablecoin USDT, Tether.",
     "source": "Cointribune",
-    "url": "https://www.cointribune.com/crypto-lesma-appelle-les-europeens-a-retirer-leurs-fonds-des-plateformes-non-agreees-mica/",
+    "url": "https://www.cointribune.com/bitcoin-les-reserves-de-tether-sous-pression-apres-la-chute-de-lor-et-du-btc/",
     "date": "15 déc.",
-    "impact": "flat"
+    "impact": "baisse"
    },
    {
     "titre": "Les stakers Ethereum doivent attendre 26 jours pour sortir, et la solution n’arrivera pas à temps",
-    "resume": "Les investisseurs ayant staké de l'Ethereum font face à une file d'attente de 26 jours pour retirer leurs fonds, malgré des tests pour accélérer le processus.",
+    "resume": "Les investisseurs ayant staké de l'Ethereum font face à des délais d'attente de 26 jours pour retirer leurs fonds.",
     "source": "BeInCrypto FR",
     "url": "https://fr.beincrypto.com/ethereum-staking-file-attente-sortie-eip-8061/",
     "date": "16 déc.",
     "impact": "flat"
    },
    {
-    "titre": "Chainlink intègre 30 000 milliards $ de données NYSE sur blockchain",
-    "resume": "Chainlink intègre 30 000 milliards de dollars de données du NYSE sur la blockchain, marquant une avancée dans la tokenisation d'actifs réels.",
+    "titre": "Piratage crypto : pertes record de 9,6 milliards $ en 2026, Certik",
+    "resume": "L'année 2026 a enregistré un record de pertes dues aux piratages crypto, atteignant 9,6 milliards de dollars.",
     "source": "Bitcoin News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdy0tSnk2b0Z3NURtRTNtMTFERTFmdTFKVkdSckFSZzNyVzRKYVluVTl2NG12OXBHZHhGUU4xLTR1X1h4RHNnWUhyeDMyZFhEZURTT0RIQndvQ3l1dl9fYXhIb0ljU0VXRm8tdXBJNl9TaEQ3NkNsM3Y5S0lFTUhfZjRrMkRka2Nwb0FCYkR4ODRNa2xaNlR2Mms5Y2UtSXVoaUl1eFZ5WVY?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb2gyaVdQUE5MLVJPZVpFZ0c3Y21QNXFpcTVQdGZXb1hqVnJuQ3hVOGZ5R0xRWmsyTGVQRlNSc3BjNFBNRmNnck85R0trM1g5d3U2LUdhV19hN20wZlU5MmhRSEVKdURlaTFBMlM3QVgxekJsSDdPdnJUeVZXX3Rka3NVY19hRnRDMXZXVXg2SWhSYUxGTUZPTTg2bFI4aVVf?oc=5",
+    "date": "16 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "La Banque d'Angleterre fixe un plafond de 40 milliards de livres sterling pour les stablecoins dans ses règles définitives",
+    "resume": "La Banque d'Angleterre impose une limite de 40 milliards de livres sterling pour l'utilisation des stablecoins.",
+    "source": "Cryptopolitan",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVE50RzBoZFlOVFFrVF9jN0twYkJ1QklHazlqMHFRcVhkOTMxanpWWjhQX3IwZUlPbktMWlIwUmprNU5oTGpzT0FNdUZGMkVCSzZWTW1nNjB0Rl9Ub3RXUG16ckZRMXdGOXFsa0NfTzlZY2ozekROQUtkRHYxUQ?oc=5",
     "date": "15 déc.",
-    "impact": "hausse"
+    "impact": "flat"
    }
   ],
   "par": "ia",
@@ -146,45 +146,36 @@
   "niche": [
    {
     "titre": "À 150,16 $, TAO évolue à l’opposé du Bitcoin sur 24 heures selon les données de CMC",
-    "resume": "Le token TAO progresse à contre-courant du Bitcoin sur 24 heures.",
+    "resume": "Le token TAO progresse à contre-courant du Bitcoin, atteignant 150,16 $.",
     "source": "CoinMarketCap",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CUzRGSHBjN2FNTXRrWGh5eXF1TDc4UDJac2s5V0ZKblFmTWI5M1U3Nk9iVGd0aVFISDN2N2NlejFVd3Nad2dMOTJuM3RqYk5MakNOVWpZZE5xVlpwX3ZUYVNaS1ZOOVNwcjRHQWFTaHUzbkx6?oc=5",
     "date": "16 déc.",
-    "pourquoi": "Cela signale une décorrélation potentielle de certains altcoins comme TAO, à surveiller pour la diversification.",
+    "pourquoi": "Utile pour identifier des actifs décorrélés du marché principal lors des phases de baisse.",
     "impact": "hausse"
    },
    {
-    "titre": "La Banque d'Angleterre fixe un plafond de 40 milliards de livres sterling pour les stablecoins dans ses règles définitives",
-    "resume": "La Banque d'Angleterre limite à 40 milliards de livres le volume pour les stablecoins.",
-    "source": "Cryptopolitan",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVE50RzBoZFlOVFFrVF9jN0twYkJ1QklHazlqMHFRcVhkOTMxanpWWjhQX3IwZUlPbktMWlIwUmprNU5oTGpzT0FNdUZGMkVCSzZWTW1nNjB0Rl9Ub3RXUG16ckZRMXdGOXFsa0NfTzlZY2ozekROQUtkRHYxUQ?oc=5",
-    "date": "15 déc.",
-    "pourquoi": "Cette règle pourrait impacter l'adoption et la liquidité des stablecoins en livres sterling au Royaume-Uni.",
+    "titre": "Bitcoin : le MVRV Z-score repasse sous zéro, le point bas est-il fait ? L'analyse de Vincent Ganne",
+    "resume": "L'indicateur MVRV Z-score pour le Bitcoin est repassé sous la barre de zéro.",
+    "source": "Cryptoast",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekJ6bFpjeFRaZE9ObWdBWFlpOU5JRHdnNnBTYndVZUdPSmo5dFNiMmIzYWs4ZGc3ZWs1TWJrSnBJY1F1RXlmdVRMUTdoNEREZDhJWjVuY0pBbTMzRUthU19pbHVFUnY4cjBMSENCN1dLQjNGZW90OXFTV3I4YWZfZnZXQWZMeVEtNnRLcVNlUFlDRlY5dk1td2VZc0dJS2dmNHYtdEJId05jd0NZcml3QVVKVjk?oc=5",
+    "date": "16 déc.",
+    "pourquoi": "Cela peut signaler une zone de sous-évaluation historique du Bitcoin à surveiller.",
     "impact": "flat"
    },
    {
     "titre": "Le Bitcoin dormant depuis 15 ans évolue à un rythme record : Galaxy",
-    "resume": "Des Bitcoins inactifs depuis 15 ans se déplacent à un rythme record.",
+    "resume": "Des Bitcoins inactifs depuis 15 ans sont déplacés à un rythme record.",
     "source": "TradingView",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52SlRDcHB5QlNCdmxyUGRFZ0l3ZXZvYXVoZEdtZmg3bW9NMlMweW9VaDV3YVc0YWZvZWlQTXZtdnBqVGlRNE5LZDdUejlTYzU2bnR5RnhYZ0NxRHUxY3JTYmNiczltckRKdnFsVkJ6SQ?oc=5",
     "date": "15 déc.",
-    "pourquoi": "Le mouvement de très vieux Bitcoins peut indiquer une prise de profit ou une redistribution par des baleines historiques.",
+    "pourquoi": "Le retour sur le marché d'une offre ancienne peut influencer le sentiment et les prix.",
     "impact": "flat"
-   },
-   {
-    "titre": "XRP : Evernorth renforce sa réserve malgré un revers financier de 271 millions $",
-    "resume": "Evernorth continue d'accumuler du XRP malgré une dépréciation comptable de 271 millions de dollars.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/xrp-evernorth-renforce-sa-reserve-malgre-un-revers-financier-de-271-millions/",
-    "date": "15 déc.",
-    "pourquoi": "L'accumulation institutionnelle continue malgré les pertes comptables montre une confiance à long terme dans l'actif XRP.",
-    "impact": "hausse"
    }
   ]
  },
  "actions": {
-  "updatedAt": "2026-12-16T07:22:13+00:00",
-  "resume": "Les marchés boursiers mondiaux sont sous pression en raison des craintes persistantes de hausse des taux de la Fed, alimentées par l'inflation et le secteur de l'IA. Wall Street et les places asiatiques reculent, tandis que le CAC 40 enchaîne les séances de baisse. L'action Nvidia subit une chute importante, perdant la moitié de sa valeur par rapport à son sommet.",
+  "updatedAt": "2026-12-16T08:58:52+00:00",
+  "resume": "Les marchés boursiers mondiaux sont sous pression, affectés par les craintes persistantes de hausses de taux de la Fed et les tensions dans le secteur technologique. En Asie et en Europe, les indices reculent, tandis que Wall Street montre des signes de faiblesse malgré quelques sursauts. Nvidia connaît une chute significative, et le Bitcoin peine à franchir durablement les 45 000 dollars.",
   "chiffres": [
    {
     "label": "Nvidia (NVDA)",
@@ -213,16 +204,8 @@
   ],
   "items": [
    {
-    "titre": "Le Dow Jones chute de plus de 600 points alors que Nvidia atteint un nouveau plus bas pour l'année.",
-    "resume": "Wall Street recule fortement, le Dow Jones perdant plus de 600 points, plombé notamment par le nouveau plus bas annuel de Nvidia.",
-    "source": "Quartz en Français",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15SlhuZ2JpUmhDdHEwWmZhTXJHMGtQTjdsdU1wTVk3N2RaVGFId0RaanAyanB5bFlrbUpaNFMtLU54aHZGYlcyNWpOaHpHaUQwWHJpYmlWT0xsaFRxdWhjVU1oWmxrOHB4eXByYg?oc=5",
-    "date": "15 déc.",
-    "impact": "baisse"
-   },
-   {
     "titre": "Williams : la Fed pourrait devoir relever ses taux l'an prochain, le boom de l'IA continuant de faire grimper les prix",
-    "resume": "Un responsable de la Fed, John Williams, évoque de futures hausses de taux, l'essor de l'IA contribuant à la pression inflationniste.",
+    "resume": "Un responsable de la Fed, John Williams, suggère de nouvelles hausses de taux l'an prochain face à l'inflation alimentée par le boom de l'IA.",
     "source": "深潮TechFlow",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeGo3TUdGTy0zVUlGazU0WDRyZUlZTm9IbHY4Nzk5ZVQ4bk1ZTjVDRFRwb2Z6Ry1YalZLcUp5R1g4RF9XSzVzQ1pEYUJQYmtEbUxrdVVXOFZrY2xaMzVac1U0bVNWNGdDY082NzlaeWhyUktYUktaR0dDNVBYZlVjY0FzODJGNkFkTDRXcFNjbHRMWkE?oc=5",
     "date": "16 déc.",
@@ -230,7 +213,7 @@
    },
    {
     "titre": "Nvidia perd 2.900 milliards $ de capitalisation, l’action chute de 50%",
-    "resume": "La capitalisation boursière de Nvidia fond de 2 900 milliards de dollars, marquant une chute de 50 % depuis son plus haut historique.",
+    "resume": "L'action Nvidia subit une correction massive, perdant 50 % de sa valeur par rapport à son sommet historique.",
     "source": "Investing.com France",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWhRcU1ma1BnbDJhMGJzbXIxZC1sRE9sNkRvMDVHTTZkdkJ0T2dsR0RXZ1R5Q3pQZ1lkTHJvSXdsdzc5LThQVnR6SUFDMFpOZlBYTkNYSElMZUd4ckZOeDRmRC1RUjk1X1Z4WWIzZHA3ZGJpOXBVajYyNWM5M0NRWmZVWTIzTkJzcmJEaTdYQ05yeTF0NmU0Um5pY3JXelJ0ajhfbDlvOUhtUXVMdFFyRlVJUHFPTUMxbVZVUGVn?oc=5",
     "date": "15 déc.",
@@ -238,7 +221,7 @@
    },
    {
     "titre": "Les marchés actions asiatiques reculent sous la pression de l’IA et de la Fed",
-    "resume": "Les indices boursiers en Asie terminent en baisse, affectés par les tensions sur les valeurs technologiques liées à l'IA et les anticipations de la Fed.",
+    "resume": "Les places boursières asiatiques reculent, plombées par le secteur de l'intelligence artificielle et la perspective de taux américains plus élevés.",
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/stock-market-news/les-marches-actions-asiatiques-reculent-sous-la-pression-de-lia-et-de-la-fed-3737690",
     "date": "16 déc.",
@@ -246,7 +229,7 @@
    },
    {
     "titre": "Le CAC 40 aligne quatre baisses, la BCE concentre les regards",
-    "resume": "La Bourse de Paris enregistre sa quatrième baisse consécutive, les investisseurs se focalisant sur les prochaines décisions de la BCE.",
+    "resume": "À Paris, le CAC 40 enregistre sa quatrième séance de baisse consécutive, les investisseurs restant prudents avant les annonces de la BCE.",
     "source": "Bourse Direct",
     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTGRsTlpxcUx2WTQzN2FGRnllRmRzTFU4MXF3N1lyVXhjWVFOdVNya1phdFkwTi1kUXc3d0JHZ0laelZhYVMwSnh3SW5uMmozbUQzSmRMUlhWVU5UNDNySjE4YlNKWHFlaFd4di03cWZOcnYydVpZY2h4WDh2OUR3ZHVhZWZ2TWNzZ1ZxRlo1YUJCTHhFenIzODlmd3BxLVEweFNzSXYyeGpVd0Rueld0aF8yZ1E0UXRQWFJwTEQ0bERLZXlscmpneFpuY2g0OG9KMjJ5aUkzTlZsd3FuaHo3ZGVLTi1qS3dvQlVZRkplSldLbjlib1laRmpaaHkyZ2pNVHEtWTZmb1lQckh4QldCNV94UV8xVmRJcmZmRFdCTVlZVGo5al93?oc=5",
     "date": "15 déc.",
@@ -254,23 +237,31 @@
    },
    {
     "titre": "Le Bitcoin reste bloqué sous 45 000 $ malgré les craintes de hausse des taux",
-    "resume": "Le cours du Bitcoin reste sous le seuil des 45 000 dollars, freiné par les perspectives de resserrement monétaire américain.",
+    "resume": "Le cours du Bitcoin stagne sous le seuil des 45 000 dollars, freiné par les anticipations de politique monétaire restrictive.",
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-reste-bloque-sous-45-000--malgre-les-craintes-de-hausse-des-taux-3737691",
     "date": "16 déc.",
     "impact": "flat"
+   },
+   {
+    "titre": "TSMC choisit le comté de Brazos au Texas pour une usine à 22,6 milliards $",
+    "resume": "TSMC prévoit d'investir 22,6 milliards de dollars pour construire une nouvelle usine au Texas.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/stock-market-news/tsmc-choisit-le-comte-de-brazos-au-texas-pour-une-usine-a-226-milliards--93CH-3737684",
+    "date": "16 déc.",
+    "impact": "hausse"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "TSMC choisit le comté de Brazos au Texas pour une usine à 22,6 milliards $",
-    "resume": "TSMC va investir 22,6 milliards de dollars pour construire une usine au Texas.",
+    "titre": "Adam Portnoy acquiert pour 504.785$ d’actions de Seven Hills Realty Trust",
+    "resume": "Adam Portnoy a acheté pour plus de 500 000 dollars d'actions de Seven Hills Realty Trust.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/stock-market-news/tsmc-choisit-le-comte-de-brazos-au-texas-pour-une-usine-a-226-milliards--93CH-3737684",
+    "url": "https://fr.investing.com/news/insider-trading-news/adam-portnoy-acquiert-pour-504785-dactions-de-seven-hills-realty-trust-93CH-3737701",
     "date": "16 déc.",
-    "pourquoi": "Ce mouvement stratégique du géant des puces renforce la chaîne d'approvisionnement aux États-Unis et concerne le secteur des semi-conducteurs.",
+    "pourquoi": "Cet achat d'initié important peut signaler une confiance dans la valorisation actuelle ou les perspectives de cette société immobilière.",
     "impact": "hausse"
    },
    {
@@ -279,39 +270,30 @@
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-unity-software-vend-des-actions-pour-25m-93CH-3737685",
     "date": "16 déc.",
-    "pourquoi": "Une vente importante par un dirigeant peut signaler un manque de confiance interne ou une anticipation de difficultés à court terme pour l'entreprise.",
+    "pourquoi": "Une vente massive par un dirigeant clé peut parfois indiquer une vision moins optimiste de la croissance future de l'entreprise technologique.",
     "impact": "baisse"
    },
    {
-    "titre": "Adam Portnoy acquiert pour 504.785$ d’actions de Seven Hills Realty Trust",
-    "resume": "Adam Portnoy a acheté pour plus de 500 000 dollars d'actions de Seven Hills Realty Trust.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/insider-trading-news/adam-portnoy-acquiert-pour-504785-dactions-de-seven-hills-realty-trust-93CH-3737701",
-    "date": "16 déc.",
-    "pourquoi": "Un achat d'initié conséquent peut être perçu comme un signal positif sur la valorisation actuelle ou les perspectives futures de cette société immobilière.",
-    "impact": "hausse"
-   },
-   {
     "titre": "Inversion des taux des bons du Trésor américain à 2 et 5 ans : l'attention se porte sur la fin du resserrement de la Fed",
-    "resume": "L'inversion des rendements sur les bons du Trésor américain à 2 et 5 ans s'accentue.",
+    "resume": "Une inversion des rendements obligataires américains à 2 et 5 ans a été observée.",
     "source": "재경일보",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMMUVkZEVzN1ExMVdqdHZ1Wi1XOU0wRURsTEc5aTBGUUhseEZ5Tk9CY2pmd2FiX09qdC04czdiSWJGLTBJM2RldFNqRmVySEl6UVlUekk5VEZIRUNOckRCVw?oc=5",
     "date": "16 déc.",
-    "pourquoi": "Ce phénomène obligataire est souvent considéré comme un indicateur avancé de récession économique à surveiller.",
-    "impact": "flat"
+    "pourquoi": "Ce phénomène est souvent surveillé comme un indicateur avancé de récession potentielle, influençant l'allocation d'actifs.",
+    "impact": "baisse"
    }
   ]
  },
  "immo": {
-  "updatedAt": "2026-12-16T07:22:13+00:00",
-  "resume": "Le marché immobilier français traverse une crise profonde, marquée par une baisse continue du pouvoir d'achat immobilier des ménages et un recul des ventes. Les taux de crédit immobilier poursuivent leur hausse, tandis que les prix des passoires thermiques chutent et que ceux du neuf restent élevés dans certaines métropoles. Face à cette situation, les acheteurs reprennent la main dans les négociations et des discussions politiques sont en cours pour tenter de relancer le secteur.",
+  "updatedAt": "2026-12-16T08:58:52+00:00",
+  "resume": "Le marché immobilier français traverse une crise profonde marquée par une baisse continue du pouvoir d'achat des ménages et un recul des ventes. Les taux de crédit immobilier poursuivent leur hausse, tandis que les prix des passoires thermiques chutent. Face à cette situation, les acheteurs retrouvent du pouvoir de négociation et des évolutions réglementaires sur le DPE et le PTZ sont envisagées.",
   "chiffres": [],
   "items": [
    {
-    "titre": "La crise actuelle du logement a réduit de 4 m² le pouvoir d'achat immobilier des Français, selon les notaires",
-    "resume": "Selon les notaires, la crise actuelle a entraîné une perte de 4 m² de pouvoir d'achat immobilier pour les Français depuis 2021.",
-    "source": "Le Figaro",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTllTNG9tLTlvcnJmMjFCRVNjRHVObkVORGljMGJoTE5Ya0U1QzA0VWRvWFNrMmF3RjFmeUhYYzgxeG40ejRxckdCc3FkQzBZcG9QbmVPVld2ZmdDbXZ6M3RqRThzejl3OXNtUVhzeTd1WHFraE55Y2ZabHF3ZmdHeVlRekNqWXl4QU5fd2VjWnBHS0hLQ0JNVkNJTzdVYTg3Z3NFNGRUcDFqaWZoMGczcDRNOFNLZWU2MXBwaFNmWkxGQmQ4bUotYmx3RGllaGY3aHFsZzhiazBNTjFkT1pIbExTZkVmalNm?oc=5",
+    "titre": "Immobilier : hausse des taux d’intérêt, pouvoir d’achat en baisse, 4 m² perdus depuis 2021… Un bilan 2026 marqué par la crise du logement",
+    "resume": "Le bilan immobilier 2026 confirme la crise avec une hausse des taux d'intérêt et une perte de 4 m² de pouvoir d'achat pour les Français depuis 2021.",
+    "source": "Sud Ouest",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZDNQYU1XLUY1YzZlSTFsU3QzTXl4dVYzenZjT2hmQ0lzYzhPdTlwdFZpZWRBN09FeEdzd1hYeGRseDFiNFZfaXFEUDhkdTZJcDVRajdMNFJGUEJSSld2d2RNcTk4cnBiUFFIX1FTOWVZSGNLWW9lSVYwdzZNbGNEalhyU2VJaG1oNV9pMjVmVU5XT2JCR055d2Z1dkhpOG5PdmxqTnZtaXFYUXFuWlM5Rl9JYVFkSEJ1OXozUGNQRGh4QjlwM1l1VEVrRzhzVjh3R0R6Y2hsb3RnOWl2VW1ETkMzYlJNNjFyYmNfYVZjbk9jMk5EczluSFVqc25PNThnWXZsc3hDWjc0ckRhTTVLSGNiMWRmcVVK?oc=5",
     "date": "15 déc.",
     "impact": "baisse"
    },
@@ -321,71 +303,43 @@
     "source": "Le Télégramme",
     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdEpONFJXWmxURmlwb1Z3MTRBWXFrZG9FX0d6OURiQklPamFpb0Y0YTRCN1FHTzU1cmdHeFY0dDlmRXlxRzROc1VQQm9RRTNxdURLdmJNZnVvZGhqaGpReGJCdXk0T3BZUzhVQ1I5cWYtUFRHTkMtTTdOQTBTTTBZNWoyMTRtTmdTSnNXLUh1UlFQb1FOWXp1N1dCQjYzSllYZkhZSmdEdEJaOWVvSVVwUUJCZ2o3TktLSVZZeWZ3WUROZG9Kc05GaWFEYUdPOTg0alBiZDZxVzVrS25zWVk0OV9zeFg1MnN4eDJfaEQwTDNOSlAzQWhhWFhWX203Y08xQWF4ZlZ2eG9ERHlISVdTQWkxSnlydmY5QU1J?oc=5",
     "date": "15 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "Immobilier : vers une nouvelle baisse des ventes l'an prochain, sans décrochage brutal des prix",
-    "resume": "Une nouvelle baisse du volume des ventes est anticipée pour l'année prochaine, sans toutefois provoquer un effondrement brutal des prix.",
-    "source": "Les Echos",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZUVzQXVlMG43NkVxMm9vN0EyZjROSnJESS1WZ05mZ2FMRkticjZ6NW1wRmJMUXFWNEs0Szd4U1QwSTNHam5Tdkk0YlNvaWx3QXFUX1JHNnJWTkd0WTlDTk1vRmlPbElWbjAzLUc0Nm9fVkM3UGtfWUU1T0N5TmQxSmpkR2JYQVpOb2VxVmU0Q09RaDZzZG5FU3ZWaU8yd2VIOUdubFFhQ0F1X0ZXNURsNmYyYnJWWUN0M0pDdHJpUmdDWnQ2MDBlZEJNa245MEF6M3VNOEJRRGJOLUVFSUE3eERxbjZvdExBM3lsajZR?oc=5",
-    "date": "15 déc.",
     "impact": "baisse"
    },
    {
     "titre": "Immobilier : les prix des passoires thermiques plongent en France",
-    "resume": "Les prix des logements considérés comme des passoires thermiques connaissent une forte diminution en France.",
+    "resume": "Les prix des logements considérés comme des passoires thermiques sont en forte baisse en France.",
     "source": "Dosya Haber",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSWJVS0stcHdETXp6Y2t6cURLTnBuR3JhSWlXREdodkNLajE1Z2llbE9QdTkzbW5RTm83UW56TVA4NXpHMWowbzRONzRNc1BYd055OGtKUlBrb2c0cDdaMGE4N3V5cHJnV1VaQV9zek9wUW9zLXVlY0lCZWl3Y1hNbUJqc1BaZ2lvQTAzbkxYNDltdEdMa1ZBV1kxam9VTmdJT1FrMlpTNVRqQQ?oc=5",
     "date": "16 déc.",
     "impact": "baisse"
    },
    {
+    "titre": "Immobilier : vers une nouvelle baisse des ventes l'an prochain, sans décrochage brutal des prix",
+    "resume": "Une nouvelle baisse du volume des ventes est attendue pour l'année prochaine, sans toutefois provoquer un effondrement brutal des prix.",
+    "source": "Les Echos",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZUVzQXVlMG43NkVxMm9vN0EyZjROSnJESS1WZ05mZ2FMRkticjZ6NW1wRmJMUXFWNEs0Szd4U1QwSTNHam5Tdkk0YlNvaWx3QXFUX1JHNnJWTkd0WTlDTk1vRmlPbElWbjAzLUc0Nm9fVkM3UGtfWUU1T0N5TmQxSmpkR2JYQVpOb2VxVmU0Q09RaDZzZG5FU3ZWaU8yd2VIOUdubFFhQ0F1X0ZXNURsNmYyYnJWWUN0M0pDdHJpUmdDWnQ2MDBlZEJNa245MEF6M3VNOEJRRGJOLUVFSUE3eERxbjZvdExBM3lsajZR?oc=5",
+    "date": "15 déc.",
+    "impact": "flat"
+   },
+   {
     "titre": "Délais de ventes allongés et négociations : les acheteurs prennent la main",
-    "resume": "Avec l'allongement des délais de vente, les acheteurs se retrouvent en position de force pour négocier.",
+    "resume": "Avec l'allongement des délais de vente, les acheteurs reprennent l'avantage dans les négociations.",
     "source": "ladepeche.fr",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcHlCM2Mxak41c0dKUXJlZHM4Sjl2bC05Y3BFQjlmcjVDZmpraERUX1lRSUJHbEJuZmVWampuZC0xTjV2MmpyUUd4RENQZk9Jc0JUWVlRY3NxTndCMGZFY2lONWdxbm1hb0k1X1hVOFktRU8zTTV5cW4wRFZtQS1reC1VbmU2SG5NLU1KOWtUcGhhY1JjT2ZLWENFXzZLUVFuYnkwaDFlZUZVWGxWdWJ6V2RGZXJaM0JUMWpzd2ZR?oc=5",
     "date": "15 déc.",
-    "impact": "baisse"
+    "impact": "hausse"
    },
    {
-    "titre": "Le coût du terrain augmente alors les Français réduisent la taille des maisons: en 2025, faire construire son chez soi coûte 309.000 euros en tout",
-    "resume": "En raison de l'augmentation du coût des terrains, le coût total pour faire construire une maison atteint environ 309 000 euros en 2025.",
-    "source": "BFM",
-    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNbTZIcUFLZHQzN0RMQlNNdmlxRHRtTHBUZ1dlUzd0VlpNVHRVM0stR0F4TFNXWU9SZUc3U1VBNDhEWHFTSnNIZzJONk5yc192aC1oTHBrcW9XUVJjLXh2RkRrTFkyZEZMM3YtNUhPQWZXOXZPc0VyTzBlalhVS24zUmZlU2hDYWxBWWgtalZ5SWQ4Skk5Y0pTV0JET3N1TEhNcGI3c2lHSGhOVmdtNGNTS2lianY0akc5dGQta3lQNG9pN3VrNXZnUUdnc0hoV3Z5Y19QSGN0aFNveFVNczhkZFdBNWx3TnV3NDA4OHFUQmNXLTZ6NHM1STkwR0pkYjJndHpUc2VHRmlsN3JELVpmY05BckJjaFhoZGdCeThFLWNjTjJw?oc=5",
+    "titre": "DPE, à l’Assemblée, un sursis jusqu’en 2032 se dessine pour les logements classés F",
+    "resume": "Un sursis jusqu'en 2032 pour les logements classés F au Diagnostic de Performance Énergétique (DPE) est discuté à l'Assemblée nationale.",
+    "source": "Infosimmo",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdzZYX2dVSXJaTzJ0c2ZjVllScGlPZWQ3QW9iQkZ0ZndLeHJaWkEyUlhBRFZTSm5KalcxY040d3YweFlDdkxqNEdXNkwwYVdGYlZEWnprNGhsbkxCalNiRUpWZlZHb3V1SHRhSHdvbTBKaG9WTms4bWo5bXBKendDMXJB?oc=5",
     "date": "15 déc.",
     "impact": "hausse"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
-  "niche": [
-   {
-    "titre": "DPE, à l’Assemblée, un sursis jusqu’en 2032 se dessine pour les logements classés F",
-    "resume": "Un sursis jusqu'en 2032 pour les logements classés F est envisagé à l'Assemblée nationale concernant le DPE.",
-    "source": "Infosimmo",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdzZYX2dVSXJaTzJ0c2ZjVllScGlPZWQ3QW9iQkZ0ZndLeHJaWkEyUlhBRFZTSm5KalcxY040d3YweFlDdkxqNEdXNkwwYVdGYlZEWnprNGhsbkxCalNiRUpWZlZHb3V1SHRhSHdvbTBKaG9WTms4bWo5bXBKendDMXJB?oc=5",
-    "date": "15 déc.",
-    "pourquoi": "Cela pourrait retarder l'obligation de rénovation pour ces biens et influencer leur valeur sur le marché locatif et à la vente.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Tu n'as plus d'excuses : avec Revolut, tu peux gagner des points même en payant ton loyer et ton crédit immobilier",
-    "resume": "Revolut permet désormais de gagner des points en payant son loyer ou son crédit immobilier.",
-    "source": "The Flight Club",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR2dnZkFKNGZTV3ZmWkpqMk9pdUhWUmlUUndqZTFRem1CanNvdmVCYVdkam85UjZrQUg1RjRDV2J4T2FrVlBIYUZLRVdITXR0UVVaN2VuSmJOeHMxb0VuZmh1MHJNcDJEV3dOWXc5dS1sUTNpZlZfT3hVZWJ0SmRHeGVrNEg1YlpxZ1pSTHV6NVBLMFlwSHpTS1piTlBrSTVMTkxxMA?oc=5",
-    "date": "15 déc.",
-    "pourquoi": "Cette initiative pourrait modifier les habitudes de paiement et offre un léger avantage financier indirect aux locataires et emprunteurs.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Fin de la 2G : des milliers d’ascenseurs menacés d’arrêt en France, quelles conséquences pour les copropriétaires ?",
-    "resume": "La fin du réseau 2G menace d'arrêt des milliers d'ascenseurs en France.",
-    "source": "Le Revenu",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNUdSbGFuMHJrWkI2T3NKMkNpVVVnNGhmd0JBVkxfTzZLUElGYmlOVk8xb19EY3JuTDRLWmhZMUlibnFjSHo0a2hJUzFtSnBPaVVmSC1SZTI5ZE1TZW5GV0g3aEZMdHhuUVRGdUppS2pVaE5TNnJqdVNETW1OUlBaak1VeW8wYUVJNnp1S25kSkJuYnFndnZFbmd4SzhmMExRcEdIM1lFVTN0QVFOWkg2ZE01Q2VtRzljRVVzUU5Bb0RyMXZyUmFaVkxDU1VZWlowYkd6VEwyR0ZyTDJrUDFQM3Mybi05b3NTMDhXdjNWeEg5THF4ZG80?oc=5",
-    "date": "15 déc.",
-    "pourquoi": "Cela pourrait entraîner des coûts de mise aux normes imprévus pour les copropriétés, impactant les charges.",
-    "impact": "baisse"
-   }
-  ]
+  "niche": []
  }
 }
