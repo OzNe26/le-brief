@@ -1,12 +1,12 @@
 {
  "general": {
-  "updatedAt": "2026-12-16T17:06:41+00:00",
-  "resume": "L'actualité est marquée par l'adoption définitive du budget 2027 en France après le rejet de motions de censure, dans un climat politique tendu. À l'international, l'Union européenne et l'Inde ont signé un accord commercial majeur, tandis que le Brésil a aboli la semaine de six jours. Dans le secteur technologique, la Turquie cherche à intégrer le marché automobile européen et des entreprises de la tech subissent des pressions économiques.",
+  "updatedAt": "2026-12-16T20:01:44+00:00",
+  "resume": "L'actualité est marquée par l'adoption définitive du budget 2027 en France après le rejet de motions de censure, dans un climat de forte tension au Parlement. À l'international, l'Union européenne et l'Inde ont signé un accord commercial majeur, tandis que le Brésil a aboli la semaine de travail de six jours. Dans le secteur technologique, la Turquie cherche à faire reconnaître sa production automobile comme européenne et Amazon propose des promotions sur des produits audio.",
   "chiffres": [],
   "items": [
    {
     "titre": "Un quart du PIB mondial et 2 milliards d'habitants: après 20 ans de négociations, l'UE et l'Inde signent un accord commercial pour créer l'une des plus grandes zones de libre-échange au monde",
-    "resume": "L'Union européenne et l'Inde ont conclu un accord de libre-échange historique après deux décennies de négociations, créant une zone commerciale immense.",
+    "resume": "L'Union européenne et l'Inde ont conclu un accord de libre-échange historique après deux décennies de négociations, créant une zone commerciale couvrant 2 milliards de personnes.",
     "source": "BFMTV",
     "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/un-quart-du-pib-mondial-et-2-milliards-d-habitants-apres-20-ans-de-negociations-l-ue-et-l-inde-signent-un-accord-commercial-pour-creer-l-une-des-plus-grandes-zones-de-libre-echange-au-monde_AD-202612160577.html",
     "date": "16 déc.",
@@ -15,7 +15,7 @@
    },
    {
     "titre": "🔴 Le budget de l'État adopté à l'Assemblée après l'échec de nouvelles motions de censure",
-    "resume": "En France, l'Assemblée nationale a définitivement adopté le budget de l'État pour 2027 suite à l'échec de nouvelles motions de censure déposées par la gauche.",
+    "resume": "En France, le budget de l'État pour 2027 a été définitivement adopté à l'Assemblée nationale suite à l'échec de nouvelles motions de censure déposées par la gauche.",
     "source": "France 24",
     "url": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
     "date": "16 déc.",
@@ -32,8 +32,17 @@
     "categorie": "Monde"
    },
    {
+    "titre": "Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la \"mascarade budgétaire\" du gouvernement",
+    "resume": "De nombreux sénateurs de droite et du centre ont quitté l'hémicycle pour protester contre les choix budgétaires du gouvernement, dénonçant une mascarade.",
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]",
+    "date": "16 déc.",
+    "impact": "flat",
+    "categorie": "France"
+   },
+   {
     "titre": "La Turquie fabrique les Clio des Français mais Bruxelles ne veut pas les considérer comme des voitures européennes: Erdogan réclame à Macron de faire partie du \"Made in Europe\"",
-    "resume": "La Turquie fait pression sur la France pour être incluse dans le label « Made in Europe », craignant d'être exclue des aides publiques européennes pour ses véhicules.",
+    "resume": "La Turquie fait pression sur la France pour que ses véhicules, comme la Clio, soient considérés comme produits en Europe afin d'éviter des restrictions sur les aides publiques.",
     "source": "BFMTV",
     "url": "https://www.bfmtv.com/economie/entreprises/industries/la-turquie-fabrique-les-clio-des-francais-mais-bruxelles-ne-veut-pas-les-considerer-comme-des-voitures-europeennes-erdogan-reclame-a-macron-de-faire-partie-du-made-in-europe_AV-202612160565.html",
     "date": "16 déc.",
@@ -41,17 +50,8 @@
     "categorie": "Économie"
    },
    {
-    "titre": "IA : la tech sous pression",
-    "resume": "Le secteur technologique européen fait face à des incertitudes liées à de possibles restrictions américaines sur les puces et aux difficultés de projets d'IA.",
-    "source": "BFMTV",
-    "url": "https://www.bfmtv.com/economie/replay-emissions/usa-today/video-ia-la-tech-sous-pression_VN-202612160567.html",
-    "date": "16 déc.",
-    "impact": "flat",
-    "categorie": "Tech"
-   },
-   {
     "titre": "\"Dunesday\": à peine en salles, déjà un record de fréquentation à l'UGC des Halles",
-    "resume": "La sortie simultanée des films « Avengers: Doomsday » et « Dune: troisième partie » a généré une fréquentation record dans certains cinémas parisiens.",
+    "resume": "Les sorties simultanées des films « Avengers: Doomsday » et « Dune: troisième partie » ont généré des records de fréquentation dans certains cinémas parisiens.",
     "source": "BFMTV",
     "url": "https://www.bfmtv.com/culture/cinema-series/dunesday-a-peine-en-salles-deja-un-record-de-frequentation-a-l-ugc-des-halles_AV-202612160569.html",
     "date": "16 déc.",
@@ -63,8 +63,8 @@
   "modele": "gemini-3.1-flash-live-preview"
  },
  "crypto": {
-  "updatedAt": "2026-12-16T17:06:41+00:00",
-  "resume": "Le marché des cryptomonnaies connaît une forte volatilité, le Bitcoin chutant sous les 44 000 dollars suite à des sorties massives des ETF spot. Parallèlement, Coinbase et BlackRock collaborent pour tokeniser des ETF sur la blockchain Base. L'année 2026 est marquée par un record de vols de cryptos, atteignant 9,6 milliards de dollars selon CertiK.",
+  "updatedAt": "2026-12-16T20:01:44+00:00",
+  "resume": "Le marché des cryptomonnaies connaît une forte volatilité, le Bitcoin chutant sous les 44 000 dollars suite à d'importantes sorties de capitaux des ETF spot. Parallèlement, Coinbase et BlackRock collaborent pour tokeniser des ETF sur la blockchain Base. Enfin, l'année 2026 est marquée par un record de vols de cryptomonnaies s'élevant à 9,6 milliards de dollars.",
   "chiffres": [
    {
     "label": "Bitcoin (BTC)",
@@ -93,24 +93,32 @@
   ],
   "items": [
    {
-    "titre": "Les ETF bitcoin perdent 782 M$ en 4 jours, le cours sous 44 000 $",
-    "resume": "Les ETF Bitcoin spot ont enregistré 782 millions de dollars de sorties en quatre jours, entraînant le cours sous les 44 000 dollars.",
-    "source": "Bitcoin News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzVlWEdkdG5ONkxGZHZHTnlCUjRsZFRCZG1wTDNGTkRESElRcnFUdkJFRlFyVWdwTUhTV05tbHpUVjJSZHB4TVRsaVpNbmtSeHl4dl94OFFjdVc0bTRYU3Q1bldtRE42MEJzN29wLU5wOGVMY1lxY2hIWFhUSGI1ZlFWUGxZWTZrRHZjeDFxUnBqSWJ4TDBNWUFRallxamlpcldXdExrbV8?oc=5",
-    "date": "16 déc.",
-    "impact": "baisse"
-   },
-   {
     "titre": "Coinbase et BlackRock tokenisent 11 ETF iShares sur Base, négociables 24h/24 et 7j/7",
-    "resume": "Coinbase et BlackRock tokenisent 11 ETF iShares sur la blockchain Base, permettant leur négociation en continu.",
+    "resume": "Coinbase et BlackRock ont tokenisé 11 ETF iShares sur la blockchain Base, permettant leur négociation en continu.",
     "source": "Cryptoast",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15QkZRZlJncHBGMGdJdThDT3RzeFFnTVVwbU9CQmVkbml4QU9wSFkwNW9Qem5zWDBSRTEtcmlLb3E2LUluY09SOTdPMmxqSjVfT3hCdFJaZU4zOWFGaW9HTGQ4VUNDcDhNdUltN3NmSzlqbEFtWGhDWUJYTmRFdw?oc=5",
     "date": "16 déc.",
     "impact": "hausse"
    },
    {
+    "titre": "💥Bitcoin : nouvelle chute de plus de 3 %, sous les 44 000 $",
+    "resume": "Le cours du Bitcoin a enregistré une nouvelle baisse de plus de 3 %, repassant sous le seuil des 44 000 dollars.",
+    "source": "XTB.com",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNThOOUNuZHhPVkpqQmthVG1oRFJ4UnhzbnlOUF9rX2dhemlyQkZJcGZ2T2hDT3J0RHBHOU9VVzdJaFJESk5KOTFNRDE2UTJEVGNhY1BsSTFobGgxeG84QzNYUDhUZHRUSDI0YjhiTGlQamZHVk5GQ1Vvam0xSDRMN1M0VXg2V1JWRXBTY1ZsZjVoTG90OUpQZGpB?oc=5",
+    "date": "16 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Les ETF spot sur le Bitcoin enregistrent une sortie nette de 251 millions de dollars pour le quatrième jour consécutif",
+    "resume": "Les ETF Bitcoin au comptant ont subi une sortie nette de 251 millions de dollars, marquant le quatrième jour consécutif de retraits.",
+    "source": "PortalCripto",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZVVXTXZjajRBenF6Yk0yOURsVjNyRTRzSy1KU1JBT1JRNHBQRWVqdlpfUV8yRVZnTXVPZWVaWjkyUzdFZ2dTWW1qeHlCYk5PWUM5cldPX2M5cGxmQ0JSOGxYeW9NYmdYdkM5dWo1Z2RodmtMZTFsMG5IV1VScmdkenI5V001TldNS2xUc0RKUkhjcHh5ZnVJR2NIamhCRGRwVmo0ZUpxNjNXaUhldVYxWS05Y2c4YzVfVE80eDBNcnMydUtZZEZqdThvSXdRY19JR3VCSnRybko4OHJ3dkwzZTJuOA?oc=5",
+    "date": "16 déc.",
+    "impact": "baisse"
+   },
+   {
     "titre": "Rapport CertiK : 2026 est la pire année de l’histoire des vols crypto",
-    "resume": "Selon CertiK, l'année 2026 est la pire pour la sécurité crypto, avec 9,6 milliards de dollars dérobés.",
+    "resume": "Selon CertiK, l'année 2026 est la pire en termes de sécurité crypto, avec 9,6 milliards de dollars dérobés.",
     "source": "Cointribune",
     "url": "https://www.cointribune.com/rapport-certik-2026-est-la-pire-annee-de-lhistoire-des-vols-crypto/",
     "date": "16 déc.",
@@ -118,27 +126,19 @@
    },
    {
     "titre": "MicroStrategy transfère 1,18 milliard de dollars en Bitcoin alors que sa perte dépasse la valeur de l’entreprise : vend-elle ses Bitcoins ?",
-    "resume": "MicroStrategy a transféré 1,18 milliard de dollars en Bitcoin, alors que sa moins-value latente dépasse sa capitalisation boursière.",
+    "resume": "MicroStrategy a déplacé 1,18 milliard de dollars en Bitcoin, alors que sa moins-value latente dépasse sa capitalisation boursière.",
     "source": "BeInCrypto FR",
     "url": "https://fr.beincrypto.com/strategy-deplacements-bitcoin-vingt-six-milliards-perte/",
     "date": "16 déc.",
     "impact": "flat"
    },
    {
-    "titre": "Et si le retrait de Binance de l'Union européenne expliquait en partie la chute du Bitcoin ?",
-    "resume": "Le retrait de Binance de quatre pays de l'Union européenne d'ici fin décembre pourrait accentuer la pression vendeuse sur le Bitcoin.",
+    "titre": "Ledger Recover en panne depuis le 11 décembre : qui est concerné ?",
+    "resume": "Le service Ledger Recover, permettant de restaurer un portefeuille sans phrase de récupération, est en panne depuis plusieurs jours.",
     "source": "Cryptoast",
-    "url": "https://cryptoast.fr/et-si-le-retrait-de-binance-de-lunion-europeenne-expliquait-en-partie-la-chute-du-bitcoin/",
+    "url": "https://cryptoast.fr/ledger-recover-panne-majeure-portefeuille-crypto/",
     "date": "16 déc.",
     "impact": "baisse"
-   },
-   {
-    "titre": "Si un ordinateur quantique vole vos Bitcoins, pourrez-vous prouver qu'ils étaient à vous ?",
-    "resume": "Une nouvelle application, Q-Proof, permet de dater la preuve de contrôle de Bitcoins pour contrer la future menace informatique quantique.",
-    "source": "Cryptoast",
-    "url": "https://cryptoast.fr/ordinateur-quantique-vole-bitcoins-pourrez-prouver-etaient-vous/",
-    "date": "16 déc.",
-    "impact": "flat"
    }
   ],
   "par": "ia",
@@ -150,7 +150,7 @@
     "source": "Bitcoin News",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk92dllUMExjWWRuQTd6bEticlJ1UXB3anY4dDZtcFQtY1QxOWItNkJJaFNuNjJHek5YZ2tLR2ZULVFaRGEtdnd6X01qRGhWN2dEbllHRlZqVUF3akYtdlNOMVBuMUM5cTJmUHk0RlRJTzVnYTRxS2loUGtoLVVqdEZfMFpVcWpNaDNIV05JQTNiUDFxSFF4LWxESDRjMGFraEVvYWJBbU5UWHB0VjFJTGVfUQ?oc=5",
     "date": "16 déc.",
-    "pourquoi": "Cela indique une tendance à la conservation à long terme (HODLing), réduisant l'offre disponible immédiatement sur les exchanges.",
+    "pourquoi": "Cela peut indiquer une tendance à l'accumulation à long terme par les investisseurs, réduisant l'offre disponible sur les exchanges.",
     "impact": "hausse"
    },
    {
@@ -159,32 +159,32 @@
     "source": "CoinDesk",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdk95a0pxbW9SOXBPRXRHcmxMQkRUV1UtSGhnT19pLUpuWVB6cWRTVU5HUU5WLVBTT3RVUUpvdXFVa2lLM2wzUzRObTVEYmlDVTZLUndHQ3liSVEwNEZkcDJKajB0b3JVeUtsYjVtQkVlZDJidEZRNS1SMndlWXkxQ3ZsWEt0LVVIelBfN1FnV0lsbEFGSEpBNnBHdkpRaThrNnZxeXF3UDNzdXItb0VWMFFMWEp2Nmtv?oc=5",
     "date": "16 déc.",
-    "pourquoi": "Ce changement souligne la baisse de performance de l'Ether et la préférence actuelle des investisseurs pour la stabilité.",
+    "pourquoi": "Ce changement souligne la baisse de performance de l'Ether par rapport au stablecoin dominant du marché.",
     "impact": "flat"
    },
    {
-    "titre": "Les stakers Ethereum doivent attendre 26 jours pour sortir, et la solution n’arrivera pas à temps",
-    "resume": "La file d'attente pour retirer des fonds stakés sur Ethereum est de 26 jours.",
-    "source": "BeInCrypto",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84MlVHcTRlZjRRR1JxNlZZakhNYTI4MHd4QzFKUXFzTVo3ZlgwcEEyRkQ4Zm9OOUE4UDJrdnhrTElfQkRPRlEwZG5FRmZ4TzJsU0dQenNYbkFNUXIzOTg5czdZcFg0MjhyeEJlUFFreXdiNXlCVHlHZ0NLYmI?oc=5",
+    "titre": "Et si le retrait de Binance de l'Union européenne expliquait en partie la chute du Bitcoin ?",
+    "resume": "Le retrait annoncé de Binance de quatre pays de l'UE pourrait expliquer une partie de la pression vendeuse actuelle sur le Bitcoin.",
+    "source": "Cryptoast",
+    "url": "https://cryptoast.fr/et-si-le-retrait-de-binance-de-lunion-europeenne-expliquait-en-partie-la-chute-du-bitcoin/",
     "date": "16 déc.",
-    "pourquoi": "Cette congestion peut impacter la liquidité des investisseurs en ETH et l'attractivité du staking à court terme.",
+    "pourquoi": "Les investisseurs concernés pourraient liquider leurs positions avant la fermeture des comptes le 31 décembre.",
     "impact": "baisse"
    },
    {
-    "titre": "Metaplanet transfère 379 M$ en bitcoins en 18 h ; 52 % chez Coinbase",
-    "resume": "Metaplanet a transféré 379 millions de dollars en bitcoins, dont la moitié vers Coinbase.",
-    "source": "Bitcoin News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeENjRDNEU0x0d09VOTBfVjBjYkNvWVhkcTZ6Mjd4dmlQVkxZVFg3cEdCREg3Sy1LU21BU3lYdjlMeVZsdW1xNjE5THR5WnQwV3Rsa2REcGJud3JMaC1FdE9KOFJnRFFMbGxqY1dOSW9GSWhHTk5tVllueGpqZkkzYzFKaXF4S2tyQk5wZEl6Zjh1MGVWSFF3QVhiTklHdXBvRllfVTFxUQ?oc=5",
+    "titre": "Aave : Le géant de la DeFi serre la vis sur Chainlink et trois cryptos",
+    "resume": "Aave envisage de restreindre les emprunts pour quatre cryptomonnaies suite à une proposition de gestion des risques.",
+    "source": "Cointribune",
+    "url": "https://www.cointribune.com/aave-le-geant-de-la-defi-serre-la-vis-sur-chainlink-et-trois-cryptos/",
     "date": "16 déc.",
-    "pourquoi": "Surveiller les mouvements des trésoreries d'entreprises peut signaler des intentions d'achat, de vente ou de mise en garde.",
-    "impact": "flat"
+    "pourquoi": "Cela pourrait affecter la liquidité et l'utilisation de ces actifs spécifiques au sein du protocole DeFi.",
+    "impact": "baisse"
    }
   ]
  },
  "actions": {
-  "updatedAt": "2026-12-16T17:06:41+00:00",
-  "resume": "Wall Street a ouvert en ordre dispersé, le secteur technologique tentant un rebond tandis que l'Europe, dont le CAC 40, a terminé dans le rouge. L'attention des investisseurs se porte sur les prochaines décisions de la BCE concernant les taux et sur la résilience du secteur de l'IA. En France, la moitié du capital des sociétés du CAC 40 reste détenue par des investisseurs étrangers.",
+  "updatedAt": "2026-12-16T20:01:44+00:00",
+  "resume": "Wall Street tente un rebond, notamment grâce au secteur technologique et à l'IA, après avoir ouvert en ordre dispersé. À l'inverse, le CAC 40 recule, pénalisé par plusieurs valeurs, malgré la bonne performance de STMicroelectronics. Sur le plan macroéconomique, l'attention se porte sur la BCE et ses décisions à venir sur les taux.",
   "chiffres": [
    {
     "label": "Nvidia (NVDA)",
@@ -214,47 +214,47 @@
   "items": [
    {
     "titre": "La tech tente un rebond à Wall Street, l'Europe dans le rouge",
-    "resume": "Les actions technologiques américaines tentent de rebondir à Wall Street, alors que les marchés européens affichent une tendance baissière.",
+    "resume": "Les actions technologiques américaines tentent de rebondir à Wall Street, tandis que les marchés européens sont en baisse.",
     "source": "agefi.com",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEQ0aWZjbllRaXZxdEx1LW1xSmd4REdhVld4VjJaQlkxX3IyTFRtM2JLUFQwMXNoMlFPOS1mT0JrbjV4dVRJRm9tNC1NQUVfZUFGd29rZV8yNFE5Q2xJNWNIRlRXbnkyeWpFZ21PRE1JaXMyMFRWUUhsZ2NhN3RmWlRZM1prNUhUWDBqMFdMSl9SQl9IcVI3LWV0S0w?oc=5",
     "date": "16 déc.",
     "impact": "flat"
    },
    {
-    "titre": "La BCE devrait encore relever ses taux ce jeudi, mais les arguments poursuivre les resserrement monétaire commencent à manquer",
-    "resume": "La Banque Centrale Européenne devrait annoncer une nouvelle hausse de ses taux ce jeudi, bien que les justifications pour poursuivre le resserrement monétaire s'affaiblissent.",
+    "titre": "Le Cac 40 enchaîne une cinquième baisse malgré l'envol de STMicroelectronics, la tech américaine retente le rebond",
+    "resume": "Le CAC 40 enregistre une cinquième séance de baisse consécutive, malgré la forte hausse de STMicroelectronics.",
     "source": "Les Echos",
-    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNd3ZwVUxrMUNDUXFDWTdHZUJ4czgzLS1XUF9tTkNnWFFWZVZpYV9nbTNCOG8zcWRRaHNJRVY1aURUMS03SzhNQWFPNXc1dF8xaURUUEViX3VSZUJpMlhqY25QWTFFYm9Va0R0V0hJUUtVczRTWGdUS0tub01Fd09iazlkVHlrcUtnbFpQT3A4VnhpWktndHZ4UUs2eTF2Wi01azYwX0dSTVc2cnltQU9oQXRhUVVIZGRWTmEwbkdubkswUWZnT3h3b0hGRE55eF9UZmY0WUs2cmg0bTVWanNWOFVrY0Z6WXNUTC1Lc3BzLTU4WU1kaE1sa0Q0TTdidzRSeVlTX1BuYzR3bW80NDlaVlFpQWJwMDlXNnQxZVFLRTAwdw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNcXFvSEEyTnhVT0dVQzBEMG9IMlJJUlltbTRxZlZNXzNXWTR3ajd3U3M1dDJ0aThYNXBycHphdDcxbEtHeDJVUFRNd3VYd0xUOW55eTE2dF8zcWppaWwtZEFPck9aMVBWY3BKXzlUMkhKN0sxXzNucjJsOTVrQVI5QXU1NTBFd0Vtb2RWZUo2TlF1Y1VLNEhsM2dZUGg4SGZGdC1faFFMSVA2ZWkxbkxOSGZESGo3RUJYaFZQVVhpMkp5enhkNjdjc2FScEY3dktScFFMNThDOGNnb3BOdnJYTF9IZWZ0MjU5bzFPOVNIZmx1cUFNdGE1MDZKWkk0TXExX1JpTi12Z3luZzluZ2hFRw?oc=5",
     "date": "16 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "CAC 40 : Alors qu'Amazon catapulte STMicroelectronics, le CAC 40 recule et ne bénéficie pas du rebond de Wall Street",
-    "resume": "Le CAC 40 a reculé, ne profitant pas du rebond américain, malgré la forte hausse de STMicroelectronics propulsée par Amazon.",
-    "source": "BFM Bourse",
-    "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-qu-amazon-catapulte-stmicroelectronics-le-cac-40-recule-et-ne-beneficie-pas-du-rebond-de-wall-street-1175760.html",
+    "titre": "BCE : une 3e hausse de taux à 2,75 % attendue ce jeudi",
+    "resume": "La Banque Centrale Européenne devrait annoncer une nouvelle hausse de ses taux ce jeudi, les portant à 2,75 %.",
+    "source": "XTB.com",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UV1VBaURDRU9TYkwtMllRVGwwaUJsMXUydXhpa3djZ0VrR24tNjRaR3MxMlV6ZFpnRC1zOWdqbEhCdlBIdTNNUlFBMnU2ejFySHZ4alloUXEtV3huRHJjYWNoUEVtUWE2OVUwdEhWbWtleTl4dkk0UWt1blE?oc=5",
     "date": "16 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "STELLANTIS : Signe de sa déchéance boursière (-71% en 2026), Stellantis pèse désormais moins en Bourse que Renault alors qu'il vend plus du double d'automobiles",
-    "resume": "La capitalisation boursière de Stellantis est désormais inférieure à celle de Renault, suite à une chute de 71% de son titre en 2026.",
-    "source": "BFM Bourse",
-    "url": "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-signe-de-sa-decheance-boursiere-71-en-2026-stellantis-pese-desormais-moins-en-bourse-que-renault-alors-qu-il-vend-plus-du-double-d-automobiles-1175753.html",
-    "date": "16 déc.",
-    "impact": "baisse"
+    "impact": "flat"
    },
    {
     "titre": "Action Forvia : marge 2026 abaissée à 6 %, le titre chute de 8 %",
-    "resume": "L'action Forvia a chuté de 8% après que l'équipementier a abaissé sa prévision de marge pour 2026 à 6%.",
+    "resume": "L'action Forvia chute de 8 % après que l'équipementier a abaissé sa prévision de marge pour 2026.",
     "source": "XTB.com",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wNHB3VXpqUUEtLUJPWG9iRW5CSi0yTkJDdkIzV1ZTV09lUnI0QlNvc0pMcVFuNTJ1U2lsM2lFci1CSTZKX2R3QkZWZFBreXFERmdBZTJveHBZZFVHcnZYSXVmcFEwYjQyLTBPY1kydWVYeEtZRS15OGxB?oc=5",
     "date": "16 déc.",
     "impact": "baisse"
    },
    {
+    "titre": "STELLANTIS : Signe de sa déchéance boursière (-71% en 2026), Stellantis pèse désormais moins en Bourse que Renault alors qu'il vend plus du double d'automobiles",
+    "resume": "La capitalisation boursière de Stellantis est désormais inférieure à celle de Renault, suite à une chute de 71 % du titre en 2026.",
+    "source": "BFM Bourse",
+    "url": "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-signe-de-sa-decheance-boursiere-71-en-2026-stellantis-pese-desormais-moins-en-bourse-que-renault-alors-qu-il-vend-plus-du-double-d-automobiles-1175753.html",
+    "date": "16 déc.",
+    "impact": "baisse"
+   },
+   {
     "titre": "Son fondateur voulait prouver aux Américains que la France n'était \"pas que du fromage et des vins\", la pépite de la pub en ligne Criteo s'aPPR (ex Pinault Printemps)ête à passer sous pavillon américain",
-    "resume": "La société française de publicité en ligne Criteo est sur le point d'être rachetée par des intérêts américains.",
+    "resume": "La société française de publicité en ligne Criteo est sur le point d'être rachetée par des investisseurs américains.",
     "source": "BFM Bourse",
     "url": "https://www.tradingsat.com/actualites/informations-societes/son-fondateur-voulait-prouver-aux-americains-que-la-france-n-etait-pas-que-du-fromage-et-des-vins-la-pepite-de-la-pub-en-ligne-criteo-s-apprete-a-passer-sous-pavillon-americain-1175775.html",
     "date": "16 déc.",
@@ -266,86 +266,77 @@
   "niche": [
    {
     "titre": "L’action SEALSQ chute de 25% après une offre d’actions de 150M$",
-    "resume": "L’action SEALSQ a dégringolé de 25% suite à l'annonce d'une offre d'actions de 150 millions de dollars.",
+    "resume": "L'action SEALSQ plonge de 25 % suite à l'annonce d'une offre d'actions de 150 millions de dollars.",
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/stock-market-news/laction-sealsq-chute-de-25-apres-une-offre-dactions-de-150m-3738950",
     "date": "16 déc.",
-    "pourquoi": "Cela montre l'impact fortement dilutif que peuvent avoir les augmentations de capital sur le cours des petites capitalisations technologiques.",
+    "pourquoi": "Cela signale une dilution importante pour les actionnaires actuels de cette petite capitalisation technologique.",
     "impact": "baisse"
-   },
-   {
-    "titre": "Goldman relève Cleveland-Cliffs à l’achat, le cycle de l’acier se poursuit",
-    "resume": "Goldman Sachs a relevé sa recommandation sur Cleveland-Cliffs à l'achat, anticipant la poursuite du cycle de l'acier.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/stock-market-news/goldman-releve-clevelandcliffs-a-lachat-le-cycle-de-lacier-se-poursuit-3738945",
-    "date": "16 déc.",
-    "pourquoi": "C'est un signal positif pour le secteur des matériaux de base et l'industrie lourde américaine.",
-    "impact": "hausse"
    },
    {
     "titre": "La livre sterling tombe à un plus bas de 20 mois, pénalisée par la faiblesse des données britanniques et le renforcement du dollar américain",
-    "resume": "La livre sterling a atteint son plus bas niveau en 20 mois face à un dollar fort et des données économiques britanniques décevantes.",
+    "resume": "La livre sterling a atteint son plus bas niveau en 20 mois face au dollar.",
     "source": "www.tmgm.com",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOXRsLWZqcmp0b3RFbnBuSmJzbTVSVnh4YjZmRHoyMGZDZzJOMWRYRkhxek1uSThucE9temRJSVYwTDJHaVdGVG9hc2xlbGl4bW0zb09xaXAyRDVmcmJFa0lDdVI1RFBMbHkyT3VVeENPVU5jazdydHd1bFhhS1Vmd1pUY2tXQVpnUWpqMGZneGFUT0xWQ2dEbHZ5QjIweTFIZG95TU9haFljenJqQkRGY2NSZUtfNWYzdlQ3dGdPMHUwUVFLTWlVTmFHUnVQTHd2bVE?oc=5",
     "date": "16 déc.",
-    "pourquoi": "Cette faiblesse de la devise peut impacter les entreprises britanniques exportatrices et les investisseurs exposés au Royaume-Uni.",
+    "pourquoi": "Cette faiblesse est due à des données économiques britanniques décevantes et à la force du billet vert.",
     "impact": "baisse"
    },
    {
-    "titre": "Colruyt chute à la Bourse de Bruxelles, après un nouvel avertissement sur résultats",
-    "resume": "Le distributeur belge Colruyt a chuté à Bruxelles après avoir émis un nouvel avertissement sur ses résultats.",
-    "source": "L'Echo",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZFRqRS1yd2pkNko3R3FBMHRwRFNSb3Q2SXkzdmk4R0ozT2RKdGI3ZTlJQkVBTkVscjJ2TzZjWXBWRG5QNnlDcjdIOW9oQnM5b1NkZlc2cW54YkR4c181MkV2bjhmY2t1cnFrTlhtcXlSUGtYUmtIbGtmbkdjRjlDVW5fd204TTNad0FxNlIxOHlkR0M2a3QtWS1jemtrdHI2N2RiSFM1QjFINURMZUdDZWFUZ2QzNFp6bnA2Rmp5ZEd4enVxTWdFTTdqeEgtcDZyY0MxTmZ0S1dfUQ?oc=5",
+    "titre": "Jabil dépasse les prévisions du T1 2027 et relève ses perspectives",
+    "resume": "Jabil a dépassé les attentes pour son premier trimestre 2027 et relevé ses prévisions.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/transcripts/jabil-depasse-les-previsions-du-t1-2027-et-releve-ses-perspectives-93CH-3738826",
     "date": "16 déc.",
-    "pourquoi": "Cela souligne les difficultés persistantes dans le secteur de la distribution alimentaire européenne face à la concurrence et à l'inflation.",
-    "impact": "baisse"
+    "pourquoi": "Cette performance positive pourrait indiquer une dynamique favorable dans le secteur de la sous-traitance électronique.",
+    "impact": "hausse"
    }
   ]
  },
  "immo": {
-  "updatedAt": "2026-12-16T17:06:41+00:00",
-  "resume": "Le marché immobilier français montre des signes d'essoufflement avec des notaires anticipant une baisse des prix et des ventes début 2027. Le pouvoir d'achat immobilier des Français recule, tandis que les taux de crédit pourraient augmenter suite aux décisions de la BCE. La crise du neuf persiste, entraînant des suppressions de postes chez les promoteurs.",
+  "updatedAt": "2026-12-16T20:01:44+00:00",
+  "resume": "Le marché immobilier français montre des signes d'essoufflement avec des disparités régionales marquées, comme la hausse des prix à Nice et Marseille face à la baisse à Nantes. Le pouvoir d'achat immobilier diminue sous l'effet de taux de crédit élevés, malgré un possible assouplissement des règles d'endettement. La pression monte sur les propriétaires de logements énergivores (DPE F ou G) face aux futures obligations de rénovation.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Immobilier : Les notaires anticipent une baisse des prix et des ventes début 2027",
-    "resume": "Les notaires prévoient une diminution des transactions et des prix immobiliers pour le début de l'année 2027.",
+    "titre": "Ventes immobilières : \"De nouveaux signes d'essoufflement\", le marché du logement plombé par l'incertitude économique et politique",
+    "resume": "Le marché du logement ancien ralentit, pénalisé par l'incertitude économique et politique.",
+    "source": "TF1 Info",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObEcwTWxGZ3IwSXAzX1RQWjI0Rk9rVG53Z2Mta2I3d1RNQ3RqUTBrU1ZsNUlXa0NuSG4wbVlJdEtweXUySDVjRkRHTlF0bXF3ZDdZZGZqNXVsTXJZRmZsMXFsbTBFaDcxTGF5RklIUkFDVl9sd1ZNdDJoNUlXRFpYN0pCNmJkeHRENlJFdnk1R3pLeG5GOEUzaS1mbFdsMFgzY0hHM0Q5eExQY05DcUMtNFY4TXBRblVQMnB1OEd5SVNNMUgzNkZfRGxVSC01RDUtcmM3SG9weUdYeUxiaHpZcmxpazA5QjJOdzJqRzhuRUhPd2F1YXQ0dWpkU0NyYlB6aEE?oc=5",
+    "date": "16 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Crédit immobilier : 6 810 euros de surcoût en un an pour emprunter 200 000 euros",
+    "resume": "La hausse des taux engendre un surcoût de 6 810 euros en un an pour un emprunt de 200 000 euros.",
+    "source": "Crédit News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWNHVWpEaElXeE5SMV92RUxxa2pTdmpOVkowQ2k3QVVleEZzeC1xdGtCeC1uV3VOdkRKeTYxX2dKRUhFUzN1Zll6dDZPSFhVR3ROck5aNk9qa3Q3ZldkQ2J2N0tMMFYwWnV5ZjRjZUdvU3ZYbEVMV3NlWWhnMEQ4cE1aazZkNHRiQ0pXRXV6SklhRXBnOXdhTUdMcC00YTVTR0JqQjVOQV8?oc=5",
+    "date": "16 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Prix immobilier : -15 % à Nantes, +19 % à Nice… Le grand écart depuis 2021",
+    "resume": "Les prix affichent de fortes disparités depuis 2021, chutant de 15 % à Nantes mais grimpant de 19 % à Nice.",
     "source": "MySweetImmo",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRk9NTHdUR0h3d1Z3NzR6dTNmWWRsbURkZU55QWVKZUstM29YVWoxX0hoQnYxWHJaVkg3dVA3ZjhzdjJaSjNfQk1lOGFjY3Q4M2MzakI2UHRNcjNUcUpvZGp2Z1RRa0xRMTdNbHVvbENEdVIwOVhtLUpSanRGcEVCOXAtN2lHWi1tRFE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0hVVldncTBtTFpWdG9JZ08wcE5RUFlPQ0p5NTBIZ0JOVGUxdWlTLTQybE9DZDZNQjRwdGl1YjhCbXNrU3FHMGhVcmU5dWdtSjgyeTByV0ZVOUpmSHRkcE9iMHdhNFo3UHhWYVotcWVPYmRCc041VUdZbXNCSkFFeENjcjhGN04yM1pxXzNR?oc=5",
     "date": "16 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Crédit immobilier : la BCE menace jeudi les nouveaux prêts et les taux variables",
-    "resume": "La Banque Centrale Européenne pourrait menacer les nouveaux prêts et les taux variables, entraînant une possible hausse du coût du crédit.",
-    "source": "Stéphane Larue News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdEx2VnZiQlNjRTlJNWgtVHdqWDRGNWNneWVUM0xWdWU3bVc5NjVmUmZXN1ZWVEhHUWYwLS1NWE1XRTIzRldBRjA5N3pqNjNYZ24yeUpNM2sxVGxSRlV4SVZha1djcEJGLXdndVVqbmFpSUZGeFNCYWVjTXVSeTZQMFp2QVo5Um5Wa3RBZ1MtV2VhZnhDQ3hyR2FGa3Nod0twclpuemh3SHk?oc=5",
-    "date": "16 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Immobilier : les Français ont perdu 4 m² de pouvoir d’achat depuis 2021",
-    "resume": "Depuis 2021, les Français ont perdu en moyenne 4 mètres carrés de pouvoir d'achat immobilier.",
-    "source": "Le Revenu",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQUdLNjdnWWRsbndIcUY0UWhzVEJHOXl1Y0lJZDlERlJ1N09PcGdHOHZHTVNDMzRoYnVMcUd5NzBqNFpEUXBlakhMWW0tQnRaM0taaTdPODQ3Ym5BTXd2RjRRX0F0Um5pQ1hHa1p4dkxLbnA5US1JdTZ4UjhYS2UtQlRqQ3liVzRsR1lLc3h1SFpkeXRWV2hReHlCd1BfMm1yOW54MG9xWHBMa2xwWndiYWVkN2RJdGpZVmFhdm90WUROSlVKZVM4MENhTHp4V0xnTVhnczBtRkpsWmtNSkN0OFNlcW1NRF81Umc?oc=5",
-    "date": "16 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Crise de l’immobilier neuf : Nexity envisage de supprimer 475 postes pour faire face à la chute du marché",
-    "resume": "Face à la chute du marché neuf, le promoteur Nexity envisage de supprimer 475 postes.",
-    "source": "Le Revenu",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcHdUUEJrWll5YkpXUWFLOVItVm9XS3J6T0xfR3UwR05sN1l5MExTN1k0czB5XzZtZ1pRRXZRYnNlX1lTMFlRZTd4NkQ4UVpPdUpQUVVuMTROWWI4SHZnN0tYZXA3OUJocmJ4RWhYV1Q1alBfLURJRk1YSm9pbTZfMXhSU3dRS2Vxd3Bnd0RVOUUxSHRvU25KakU3MjcwT0IzU1YzN2I3U3N1ZTY2V3JUYXBqd3UyNUp4RlhBdmV1aklVdnhpSEZXRDFTZTZuZ0pnS0ZwcVY5T2k4MlAwb2ZRYlZtdGRCcDE4N2RLQVNyTGFpNEZSb2tSMWZDdw?oc=5",
-    "date": "16 déc.",
-    "impact": "baisse"
+    "impact": "flat"
    },
    {
     "titre": "DPE : une décote estimée à 25 % pour les maisons classées G",
-    "resume": "Les maisons classées G au Diagnostic de Performance Énergétique subissent une décote estimée à 25 %.",
+    "resume": "Les maisons classées G subissent une décote estimée à 25 % sur le marché.",
     "source": "L'Energeek",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWktaQjM1eWt4OW53NktfSVM4R0wzZ0NKaHpfSFN0ZjExT0drdXBXb3FWTy1uVlpYeDBpWE5rWm9CbWFjNlRCelhmLW9tY1V6LTRSenU4NnhVOXZ2S1ZmZEJFN3kxTHh5VExYWXZYeDh6X1lES1FoTjNESURhT1VnV1BYV0JvdE1qM0tBZzhVaVY?oc=5",
     "date": "16 déc.",
     "impact": "baisse"
+   },
+   {
+    "titre": "Crédit immobilier : la règle des 35 % d’endettement bientôt assouplie ?",
+    "resume": "Les autorités pourraient prochainement assouplir la règle limitant l'endettement à 35 % pour les crédits immobiliers.",
+    "source": "Crédit News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0ZwR1F4c1VOOXhmc1JKZmRZOU9aMm1XUFJ2Y1RoVmwyNjhLSWVCRXY2Z1ZZZTlpOG5PbTVPMG1EQVBoYkY4OExlalQxaVZ5cE1ZTzFpSHlvSWd0d2NrZEdDLWlJdFRrTEhMcWUtZXN2VkVleTU3eldjdjNzaDJDLWhqSFQ2ZFFDX2IzUTVzcmFqYXBQbGc?oc=5",
+    "date": "16 déc.",
+    "impact": "hausse"
    },
    {
     "titre": "Taxe foncière 2027 : hausse de 3,1 % des bases, Lille et Avignon préparent davantage",
@@ -353,7 +344,7 @@
     "source": "Le Revenu",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQejNoVXJDb2YwWDliTVlnQ2pnaklBbEdnbEhEQlZyb1ctX2FMTWZiUFF0bmVhQ3hRUTBjdUFDWlBxR0FzZjZRODZxbHdnT0tYbXhkTWlHQjlfUG1rc3NacU0yZEMzb2RoOUc0NTB2MDByUUlQXzBkaVRFN0gtZkNqS0lJTVpDNlZRUUdCZWZtX1ZRazU5Z3VpcmdQQUtDR09lWW5IdHI0VmdtbGxoWXdFenk1QkJ2R2VhdVotMnZVeG91VElaQUN3ekZvUjlMaDFoREVhSkxCcFFHeUZDX3c?oc=5",
     "date": "16 déc.",
-    "impact": "flat"
+    "impact": "baisse"
    }
   ],
   "par": "ia",
@@ -361,30 +352,30 @@
   "niche": [
    {
     "titre": "Collège de secteur : SeLoger l'affiche sur ses annonces, et le m² grimpe de 12 % près des plus cotés",
-    "resume": "La proximité des collèges de secteur les plus cotés fait grimper le prix du mètre carré de 12 % sur SeLoger.",
+    "resume": "La proximité des collèges les plus cotés fait grimper le prix du m² de 12 % sur les annonces SeLoger.",
     "source": "Actual Immo",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hbUJzeDNiZXlaQTlYRkJ2Z25YVmp5RUhBcFFLNXhWTTBha0NlT0YyVG5zWlI1Zm16WEVGQ21xYzJlVmFHUnFnSEZZbW8wQ2JUWlI0dF9QRnFsaW5SN1hJ?oc=5",
     "date": "16 déc.",
-    "pourquoi": "Utile pour cibler des biens dans des zones scolaires recherchées, ce qui peut impacter la valorisation locative ou à la revente.",
+    "pourquoi": "Utile pour cibler des investissements locatifs familiaux ; surveiller la sectorisation scolaire.",
     "impact": "hausse"
    },
    {
     "titre": "Épargne salariale, les députés ouvrent la voie à 15 000 euros de déblocage par couple pour financer des travaux de rénovation dans leur logement",
-    "resume": "Les députés ouvrent la voie au déblocage de 15 000 euros d'épargne salariale par couple pour financer des travaux de rénovation.",
+    "resume": "Les députés envisagent de débloquer jusqu'à 15 000 euros d'épargne salariale par couple pour financer des travaux de rénovation.",
     "source": "Infosimmo",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmlCS3RkSUFRWGI1ZjBWVEtlX2lWNXdKMnluNWxKV3l6cEt2VUNMcTVPZzRPSGxRYmoycmVkWHhQeUc3TnYxdTZIYV9QNndHZGo0TkE4THAzZDg2UVBmbWFMVEcxQnRHenlkeDk1dTFkQWJuNTdYZk43dklWejlSRldMZmhHMUNNejNyZ1J4SXZ2MzgyZS04NVp0dzRpWjY3VEdv?oc=5",
     "date": "16 déc.",
-    "pourquoi": "Cela pourrait stimuler le secteur de la rénovation et aider les propriétaires à améliorer la performance énergétique de leurs biens.",
+    "pourquoi": "Pourrait soutenir le secteur de la rénovation et aider les propriétaires de passoires thermiques.",
     "impact": "hausse"
    },
    {
-    "titre": "Fonds immobiliers : des épargnants portent plainte contre Arkéa et",
-    "resume": "Des épargnants portent plainte contre Arkéa concernant des fonds immobiliers.",
-    "source": "Dosya Haber",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkRVVTJIenIwWFNCMm82TVBnNkQyck1hRUhSOGFVSDRYLTUxZEVidTNrRHVydkZ0UXVWRkpZNlY2bWJOTDdHbzF1RDFkdzcxOW1NNnUweVRDNmkzMWNWSjdkWVU2a2RheDVUWTV5T3g1WXNWV0otUzlxb042UzNxdnFjdmMxSEc5Q2ZfVUxWSU80OWdENExBWXUzdThPeTdXYVdrVkdXYmZPZFk?oc=5",
+    "titre": "Immobilier neuf : les terrains à bâtir rebondissent, pas les ventes d’appartements",
+    "resume": "Les ventes de terrains à bâtir rebondissent, contrairement à celles des appartements neufs.",
+    "source": "GBV Dillenburg",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT1NwREFCWVFSVVlUZlJKUEs5aUFVMDlnczJ2VGFJUjFJYUNBQnlWeE5ZZW93Y21UWDFoNVFjY1pyTFp6T25kYU1JV3NWMFpmSWtsNDBlRFVuR0h6TVZleWJ3elpCUndXMzEtbjYwM1hubkotYWJmYjB3N29KOExGNldaQzM3elgtNWNXZ1lFQQ?oc=5",
     "date": "16 déc.",
-    "pourquoi": "Un signal à surveiller pour les investisseurs en SCPI ou fonds similaires, indiquant des risques potentiels de gestion ou de liquidité.",
-    "impact": "baisse"
+    "pourquoi": "Indique un intérêt persistant pour la construction individuelle ; à surveiller pour les investisseurs en foncier.",
+    "impact": "hausse"
    }
   ]
  }
