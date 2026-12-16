@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T11:45:21+00:00",
+ "updatedAt": "2026-12-16T21:06:05+00:00",
  "radios": [
   {
    "label": "franceinfo",
@@ -102,12 +102,12 @@
    "cat": "Marchés US",
    "name": "Bloomberg Radio",
    "url": "https://tunein.cdnstream1.com/3521_96.mp3",
-   "logo": "logos/bloomberg-radio.png",
+   "logo": "logos/bloomberg-radio.jpg",
    "homepage": "https://bloomberg.com/",
    "codec": "MP3",
    "bitrate": 96,
    "uuid": "bed6056a-86b8-4f7f-92b7-e11f3c72d5e7",
-   "logoSource": "https://www.google.com/s2/favicons?domain=bloomberg.com&sz=128"
+   "logoSource": "https://cdn-profiles.tunein.com/s165740/images/logod.jpg"
   },
   {
    "label": "FIP",
@@ -590,6 +590,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "Noam Sinseau, un humoriste martiniquais à l’assaut des préjugés",
+     "date": "2026-12-16T16:36:56+00:00",
+     "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b22bc47e75e47b4edfd2b9b/media.mp3",
+     "duration": "18:32",
+     "desc": "Cela fait plus de trois ans que Noam Sinseau , 28 ans, gravit les marches du stand-up avec son seul-en-scène qu’il a nommé « Makoumè superstar ». En créole, « Makoumé » signifie « pédé ». Son message est universel : on est tous de potentielles superstars si on…"
+    },
+    {
      "title": "Airbus A220 : à bord de l’avion sur lequel mise Air France",
      "date": "2026-12-15T16:13:40+00:00",
      "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b2163c8d0d69147908211f7/media.mp3",
@@ -623,13 +630,6 @@
      "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b1ac98eb7a072b5dacfc1cf/media.mp3",
      "duration": "24:33",
      "desc": "Une idéologie est particulièrement répandue dans la Silicon Valley (Californie). Elon Musk, Sam Altman ou Dario Amodei partagent une même prophétie : il adviendrait, d’ici peu, un ordinateur si évolué qu’il serait capable de penser comme un humain…mais en mieu…"
-    },
-    {
-     "title": "Affaire libyenne : dans l’ombre des procès Sarkozy, les familles du DC10 d’UTA",
-     "date": "2026-12-09T17:46:03+00:00",
-     "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b19916829235a9f564038c5/media.mp3",
-     "duration": "25:02",
-     "desc": "En 1989, Danièle Klein apprend que l’avion dans lequel voyageait son frère, Jean-Pierre, s’est écrasé dans le désert au Niger. L’hypothèse d’un attentat est rapidement confirmée par les autorités françaises et six hauts-fonctionnaires libyens sont incriminés, …"
     }
    ]
   },
@@ -698,6 +698,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "Comment TF1 et M6 préparent leur union pour faire face aux géants du streaming",
+     "date": "2026-12-16T15:50:00+00:00",
+     "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b22a0f7d39d3f9424da4601/media.mp3",
+     "duration": "24:56",
+     "desc": "Quatre ans après un premier échec, TF1 et M6 négocient à nouveau. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay reçoit Fabio Benedetti et Florent Vairet pour décrypter ce projet de fusion, dans un contexte de concurrence accrue. Vous vo…"
+    },
+    {
      "title": "« Le phénomène de cette campagne » : comment David Lisnard s'est imposé dans la course à l'Elysée",
      "date": "2026-12-15T15:50:00+00:00",
      "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b215f03c923f293a169e746/media.mp3",
@@ -730,14 +737,7 @@
      "date": "2026-12-10T15:50:00+00:00",
      "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1ac0a2c291d40ae09aa76d/media.mp3",
      "duration": "30:25",
-     "desc": "PERSONNALITES DE L’ANNE (2/4) - Elle a annoncé cet automne quitter la tête de la BCE et elle prendra celle du forum économique mondial de Davos en mars prochain. Dans « La Story », le podcast d’actualité des « Echos », Margaux Boulte et ses invités dressent le…"
-    },
-    {
-     "title": "« Le plaisir, avec les inconvénients en moins » : la tendance des alternatives au sucre",
-     "date": "2026-12-09T15:50:00+00:00",
-     "audio": "https://sphinx.acast.com/p/acast/s/la-story/e/6b1973e4f376a841f515ac89/media.mp3",
-     "duration": "29:15",
-     "desc": "La tendance du sans sucre ou du moins sucré se fait une place dans l’agroalimentaire. Dans « La Story », le podcast d’actualité des « Echos », Pierrick Fay et ses invités décryptent ce marché et ses produits. Vous vous informez beaucoup… mais retenez-vous vrai…"
+     "desc": "PERSONNALITES DE L’ANNEE (2/4) - Elle a annoncé cet automne quitter la tête de la BCE et elle prendra celle du forum économique mondial de Davos en mars prochain. Dans « La Story », le podcast d’actualité des « Echos », Margaux Boulte et ses invités dressent l…"
     }
    ]
   },
@@ -860,46 +860,46 @@
    "spotify": "",
    "episodes": [
     {
-     "title": "L'intégrale de BFM Bourse du mardi 15 décembre",
-     "date": "2026-12-15T17:03:32+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/fb16d0a0-2072-4af0-ad4d-3fe211c07556/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=fb16d0a0-2072-4af0-ad4d-3fe211c07556&category=Business%2CNews&episode_published_at=2026-12-15T17%3A03%3A32&episode_title=L%27int%C3%A9grale+de+BFM+Bourse+du+mardi+15+d%C3%A9cembre&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "01:46:05",
-     "desc": "Ce mardi 15 décembre, Antoine Larigaudrie, journaliste BFM Business, Adrien Henry, analyste marché chez Kepler Cheuvreux, Raphaël Lucet, analyste-gérant chez Moneta AM, Samy Chaar, chef économiste chez Lombard Odier & Cie, Quentin de Villeneuve, analyste chez …"
+     "title": "On refait la séance : Virbac ne cesse de surperformer le marché – 16/12",
+     "date": "2026-12-16T17:37:11+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/d497a0d6-4283-46a9-bcbc-b96ec3342569/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=d497a0d6-4283-46a9-bcbc-b96ec3342569&category=Business%2CNews&episode_published_at=2026-12-16T17%3A37%3A11&episode_title=On+refait+la+s%C3%A9ance+%3A+Virbac+ne+cesse+de+surperformer+le+march%C3%A9+%E2%80%93+16%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:13:18",
+     "desc": "Ce mercredi 16 décembre, Tommy Douziech, analyste chez Zonebourse, et Romain Daubry, consultant pour Bourse Direct, ont débriefé la séance du jour, dans l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à voir ou écouter du lundi au vendre…"
     },
     {
-     "title": "On refait la séance : Nexity recule, prêt à supprimer 25% de certains effectifs – 15/12",
-     "date": "2026-12-15T17:01:52+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/2996fb70-e075-4059-be1b-b338a9ee36a9/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=2996fb70-e075-4059-be1b-b338a9ee36a9&category=Business%2CNews&episode_published_at=2026-12-15T17%3A01%3A52&episode_title=On+refait+la+s%C3%A9ance+%3A+Nexity+recule%2C+pr%C3%AAt+%C3%A0+supprimer+25%25+de+certains+effectifs+%E2%80%93+15%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:09:17",
-     "desc": "Ce mardi 15 décembre, Adrien Henry, analyste marché chez Kepler Cheuvreux, a débriefé la séance du jour, dans l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à voir ou écouter du lundi au vendredi sur BFM Business."
+     "title": "L'intégrale de BFM Bourse du mercredi 16 décembre",
+     "date": "2026-12-16T17:05:52+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/cb09792d-583d-4b65-a716-68ac587ffaff/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=cb09792d-583d-4b65-a716-68ac587ffaff&category=Business%2CNews&episode_published_at=2026-12-16T17%3A05%3A52&episode_title=L%27int%C3%A9grale+de+BFM+Bourse+du+mercredi+16+d%C3%A9cembre&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "01:48:12",
+     "desc": "Ce mercredi 16 décembre, Alexis Albert, gérant chez DNCA, Denis Scherrer, directeur associé chez IDMidCaps, Patrice Gautry, chef économiste chez Union Bancaire Privée, Anne-Catherine Husson-Traoré, fondatrice d'ACT'ors for Sustainability, Romain Daubry, consul…"
     },
     {
-     "title": "Les seuils techniques incontournables sur les marchés et les valeurs – 15/12",
-     "date": "2026-12-15T17:00:02+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/7f30bba9-ba0e-49b8-af99-0a981cd2b761/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=7f30bba9-ba0e-49b8-af99-0a981cd2b761&category=Business%2CNews&episode_published_at=2026-12-15T17%3A00%3A02&episode_title=Les+seuils+techniques+incontournables+sur+les+march%C3%A9s+et+les+valeurs+%E2%80%93+15%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:01:01",
-     "desc": "Ce mardi 15 décembre, retrouvez Alerte Trader en replay sur BFM Business."
+     "title": "Les seuils techniques incontournables sur les marchés et les valeurs – 16/12",
+     "date": "2026-12-16T16:52:41+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/7e75118d-4b36-4b00-b7a6-46d1a667c3b5/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=7e75118d-4b36-4b00-b7a6-46d1a667c3b5&category=Business%2CNews&episode_published_at=2026-12-16T16%3A52%3A41&episode_title=Les+seuils+techniques+incontournables+sur+les+march%C3%A9s+et+les+valeurs+%E2%80%93+16%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:01:58",
+     "desc": "Ce mercredi 16 décembre, retrouvez Alerte Trader en replay sur BFM Business."
     },
     {
-     "title": "La Data Room : 7 minutes et 13 secondes = le temps nécessaire à la France pour dépenser un million d'euros en intérêts – 15/12",
-     "date": "2026-12-15T16:54:51+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/6e900bcd-a0e3-4c47-8517-095bb898b2a0/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=6e900bcd-a0e3-4c47-8517-095bb898b2a0&category=Business%2CNews&episode_published_at=2026-12-15T16%3A54%3A51&episode_title=La+Data+Room+%3A+7+minutes+et+13+secondes+%3D+le+temps+n%C3%A9cessaire+%C3%A0+la+France+pour+d%C3%A9penser+un+million+d%27euros+en+int%C3%A9r%C3%AAts+%E2%80%93+15%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:02:22",
-     "desc": "Ce mardi 15 décembre, retrouvez la data room en replay sur BFM Business."
+     "title": "La Data Room : + 891 % = progression du volume des marchés de prédiction aux Etats-Unis en un an – 16/12",
+     "date": "2026-12-16T16:44:31+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/75a1491a-224b-433a-9b69-3aa89082c49f/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=75a1491a-224b-433a-9b69-3aa89082c49f&category=Business%2CNews&episode_published_at=2026-12-16T16%3A44%3A31&episode_title=La+Data+Room+%3A+%2B+891+%25+%3D+progression+du+volume+des+march%C3%A9s+de+pr%C3%A9diction+aux+Etats-Unis+en+un+an+%E2%80%93+16%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:34:28",
+     "desc": "Ce mercredi 16 décembre, retrouvez la Data room en replay sur BFM Business."
     },
     {
-     "title": "Le point sur le portefeuille trading – 15/12",
-     "date": "2026-12-15T16:52:30+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/92515c0e-5ad5-4094-afce-51c7627a6714/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=92515c0e-5ad5-4094-afce-51c7627a6714&category=Business%2CNews&episode_published_at=2026-12-15T16%3A52%3A30&episode_title=Le+point+sur+le+portefeuille+trading+%E2%80%93+15%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:01:36",
-     "desc": "Ce mardi 15 décembre, retrouvez le portefeuille trading en replay sur BFM Business."
+     "title": "Le Club : Anthropic inarrêtable, intègre les 7 Magnifiques (en capitalisation) – 16/12",
+     "date": "2026-12-16T16:42:50+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/1e548337-3773-41c9-85dd-925ece2cc9b7/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=1e548337-3773-41c9-85dd-925ece2cc9b7&category=Business%2CNews&episode_published_at=2026-12-16T16%3A42%3A50&episode_title=Le+Club+%3A+Anthropic+inarr%C3%AAtable%2C+int%C3%A8gre+les+7+Magnifiques+%28en+capitalisation%29+%E2%80%93+16%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:28:57",
+     "desc": "Ce mercredi 16 décembre, Rachid Medjaoui, directeur adjoint de la gestion privée de Louvre Banque Privée, et Benoît Peloille, CIO chez Natixis Wealth Management, étaient les invités de l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à vo…"
     },
     {
-     "title": "Le Club : L'effet Lisnard sur les taux n'était-il qu'un fantasme ? – 15/12",
-     "date": "2026-12-15T16:41:52+00:00",
-     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/bbc18273-373c-489b-86ac-e458cba7522e/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=bbc18273-373c-489b-86ac-e458cba7522e&category=Business%2CNews&episode_published_at=2026-12-15T16%3A41%3A52&episode_title=Le+Club+%3A+L%27effet+Lisnard+sur+les+taux+n%27%C3%A9tait-il+qu%27un+fantasme+%3F+%E2%80%93+15%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
-     "duration": "00:31:26",
-     "desc": "Ce mardi 15 décembre, Thibault Prébay, économiste indépendant, auteur, ainsi qu'Étienne Gorgeon, membre du Comité d'Investissement et responsable de la gestion obligataire chez Sanso Longchamp, étaient les invités de l'émission BFM Bourse présentée par Guillau…"
+     "title": "Les seuils techniques incontournables sur les marchés et les valeurs – 16/12",
+     "date": "2026-12-16T16:16:11+00:00",
+     "audio": "https://altice.simplecastaudio.com/0b04dddb-f962-4716-b77e-4d3c588b47f5/episodes/86878b49-440e-466b-88e4-b7ffee132ab1/audio/128/default.mp3?aid=rss_feed&awCollectionId=0b04dddb-f962-4716-b77e-4d3c588b47f5&awEpisodeId=86878b49-440e-466b-88e4-b7ffee132ab1&category=Business%2CNews&episode_published_at=2026-12-16T16%3A16%3A12&episode_title=Les+seuils+techniques+incontournables+sur+les+march%C3%A9s+et+les+valeurs+%E2%80%93+16%2F12&feed=dCzX0hyl&network=291091218710&podcast_title=BFM+Bourse",
+     "duration": "00:05:03",
+     "desc": "Ce mercredi 16 décembre, retrouvez Alerte Trader en replay sur BFM Business."
     }
    ]
   }
