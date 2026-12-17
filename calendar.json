@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-17T11:45:51+00:00",
+"updatedAt": "2026-12-17T17:15:09+00:00",
 "events": [
 {
 "d": "2026-12-17T08:15:00-05:00",
@@ -26,33 +26,6 @@
 "imp": 3
 },
 {
-"d": "2026-12-17T13:00:00+01:00",
-"allday": false,
-"cat": "resultats",
-"title": "Résultats d'Accenture",
-"sub": "ACN · avant l'ouverture de Wall Street · trimestre clos Nov/2026",
-"imp": 2,
-"tick": "ACN"
-},
-{
-"d": "2026-12-17T22:05:00+01:00",
-"allday": false,
-"cat": "resultats",
-"title": "Résultats de Micron Technology",
-"sub": "MU · après la clôture de Wall Street · trimestre clos Nov/2026",
-"imp": 2,
-"tick": "MU"
-},
-{
-"d": "2026-12-17T22:05:00+01:00",
-"allday": false,
-"cat": "resultats",
-"title": "Résultats de Nike",
-"sub": "NKE · après la clôture de Wall Street · trimestre clos Nov/2026",
-"imp": 2,
-"tick": "NKE"
-},
-{
 "d": "2027-02-04T14:15:00+01:00",
 "allday": false,
 "cat": "banques",
@@ -61,5 +34,16 @@
 "imp": 3
 }
 ],
-"errors": []
+"errors": [
+"Nasdaq 2026-12-17 : The read operation timed out",
+"Nasdaq 2026-12-18 : The read operation timed out",
+"Nasdaq 2026-12-21 : The read operation timed out",
+"Nasdaq 2026-12-22 : The read operation timed out",
+"Nasdaq 2026-12-23 : The read operation timed out",
+"Nasdaq 2026-12-24 : The read operation timed out",
+"Nasdaq 2026-12-25 : The read operation timed out",
+"Nasdaq 2026-12-28 : The read operation timed out",
+"Nasdaq 2026-12-29 : The read operation timed out",
+"Nasdaq 2026-12-30 : The read operation timed out"
+]
 }
