@@ -1,28 +1,28 @@
 {
-"updatedAt": "2026-12-18T01:01:42+00:00",
+"updatedAt": "2026-12-20T10:55:15+00:00",
 "events": [
 {
-"d": "2026-12-17T08:15:00-05:00",
+"d": "2026-12-22T10:00:00-05:00",
 "allday": false,
 "cat": "macro",
-"title": "Décision de taux de la BCE",
-"sub": "🇪🇺 Zone euro · prévu 2.90% · précédent 2.65%",
+"title": "Confiance des consommateurs",
+"sub": "🇺🇸 États-Unis · prévu 101.6 · précédent 103.3",
+"imp": 2
+},
+{
+"d": "2026-12-23T08:30:00-05:00",
+"allday": false,
+"cat": "macro",
+"title": "Inflation PCE sous-jacente",
+"sub": "🇺🇸 États-Unis · prévu 0.2% · précédent 0.3%",
 "imp": 3
 },
 {
-"d": "2026-12-17T08:15:00-05:00",
+"d": "2026-12-23T08:30:00-05:00",
 "allday": false,
 "cat": "macro",
-"title": "Communiqué de politique monétaire",
-"sub": "🇪🇺 Zone euro",
-"imp": 3
-},
-{
-"d": "2026-12-17T08:45:00-05:00",
-"allday": false,
-"cat": "macro",
-"title": "Conférence de presse de la BCE",
-"sub": "🇪🇺 Zone euro",
+"title": "PIB (estimation finale)",
+"sub": "🇺🇸 États-Unis · prévu 4.3% · précédent 4.3%",
 "imp": 3
 },
 {
@@ -35,7 +35,6 @@
 }
 ],
 "errors": [
-"Nasdaq 2026-12-18 : The read operation timed out",
 "Nasdaq 2026-12-21 : The read operation timed out",
 "Nasdaq 2026-12-22 : The read operation timed out",
 "Nasdaq 2026-12-23 : The read operation timed out",
@@ -44,6 +43,7 @@
 "Nasdaq 2026-12-28 : The read operation timed out",
 "Nasdaq 2026-12-29 : The read operation timed out",
 "Nasdaq 2026-12-30 : The read operation timed out",
-"Nasdaq 2026-12-31 : The read operation timed out"
+"Nasdaq 2026-12-31 : The read operation timed out",
+"Nasdaq 2027-01-01 : The read operation timed out"
 ]
 }
