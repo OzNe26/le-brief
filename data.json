@@ -1,190 +1,181 @@
 {
  "general": {
-  "updatedAt": "2026-12-20T22:45:02+00:00",
-  "resume": "La tension monte au Liban où le Hezbollah a mobilisé des dizaines de milliers de partisans contre le gouvernement, tandis qu'un attentat visant notamment LFI a été déjoué en France. Sur le plan international, le conflit en Ukraine se poursuit et la Serbie demande une enquête sur de récentes explosions. En France, l'actualité est marquée par des cyberattaques contre E. Leclerc et Crédit Mutuel Arkéa, ainsi que par la campagne présidentielle.",
+  "updatedAt": "2026-12-21T14:59:46+00:00",
+  "resume": "L'actualité est marquée par des tensions géopolitiques, notamment le blocage de la succession à l'ONU et des cyberattaques en Australie. En France, le budget adopté fait face à des recours juridiques tandis que les commerçants accusent une forte baisse d'activité. Le secteur de la tech voit OpenAI suspendre une IA expérimentale et E.Leclerc subir une cyberattaque.",
   "chiffres": [],
   "items": [
    {
-    "titre": "« Nous n’avons plus confiance en l’Etat » : à Beyrouth, les partisans du Hezbollah défient les autorités libanaises",
-    "resume": "Des dizaines de milliers de partisans du Hezbollah ont manifesté à Beyrouth pour défier les autorités libanaises, entraînant des heurts meurtriers.",
-    "source": "Le Monde International",
-    "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html",
-    "date": "20 déc.",
+    "titre": "ONU: «Les États-Unis et surtout la Russie bloquent le processus» de succession du secrétaire général",
+    "resume": "Les États-Unis et la Russie bloquent la nomination du successeur d'Antonio Guterres à la tête de l'ONU, faute d'accord au Conseil de sécurité.",
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261221-onu-les-%C3%A9tats-unis-et-surtout-la-russie-bloquent-le-processus-de-succession-du-secr%C3%A9taire-g%C3%A9n%C3%A9ral",
+    "date": "21 déc.",
     "impact": "flat",
     "categorie": "Monde"
    },
    {
-    "titre": "Projet d'action violente déjoué, LFI parmi les cibles: \"Nous voyons tous le climat politique délétère dans lequel nous sommes\", déclare Natacha Polony, candidate à l'élection présidentielle",
-    "resume": "Deux jeunes hommes ont été inculpés pour un projet d'attentat terroriste visant des cibles politiques, dont La France insoumise.",
+    "titre": "Budget : Y aura-t-il des censures du Conseil constitutionnel ?",
+    "resume": "Après l'adoption du budget français, les parlementaires ont saisi le Conseil constitutionnel, qui doit rendre sa décision avant la fin de l'année.",
     "source": "BFMTV",
-    "url": "https://www.bfmtv.com/politique/video-projet-d-action-violente-dejoue-lfi-parmi-les-cibles-nous-voyons-tous-le-climat-politique-deletere-dans-lequel-nous-sommes-declare-natacha-polony-candidate-a-l-election-presidentielle_VN-202612200375.html",
-    "date": "20 déc.",
+    "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-budget-y-aura-t-il-des-censures-du-conseil-constitutionnel_VN-202612210143.html",
+    "date": "21 déc.",
     "impact": "flat",
     "categorie": "France"
    },
    {
-    "titre": "«Un braquage d’un genre nouveau» : le préjudice du piratage de Crédit Mutuel Arkéa estimé à 220 millions d’euros, plus du double de l’estimation initiale",
-    "resume": "Le piratage informatique subi par Crédit Mutuel Arkéa est plus important que prévu, avec un préjudice estimé à 220 millions d'euros.",
-    "source": "Le Figaro",
-    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSmFEdVVLdnV2cHZXR3BUa3ZuanItZzk1MWF3ci1OUTJpdHJjdjRSLW5NeFhLVktBV05KT2JPc0JYSE1KdVYwVDBkSGVjTnVuUEdwSzBidThHczlDSjJ1dG5EYVI0SUZIU0UycFBiTUpHSGxSb0VZcDhFTExubFF4cjBqWHRQSEdLdUlnLW5BRUZqaldBaUw2YzUyWG50eUF5dFhFWTVHMUQ1dk9nOWx4anVVRWRkMnpmVVhzUU0zb25HME1DbkJEdzV5aDFDSmpaUmltc1Y4R1hUaW45WWQ5eUFyWU9LR0Z3ZFlzZHIzc25rdURURUFCQlV6TXRmbUd6NkFuTmtieTM2NW14ajV3ZG1qZ0lRN0UxSmc?oc=5",
-    "date": "20 déc.",
+    "titre": "Mobilisation du 19 décembre: les commerçants ont perdu 40% de leur chiffre d'affaires ce samedi par rapport à l'année précédente",
+    "resume": "Les commerçants français ont enregistré une baisse de 40 % de leur chiffre d'affaires samedi dernier par rapport à 2025, en raison des manifestations.",
+    "source": "BFMTV",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-mobilisation-du-19-decembre-les-commercants-ont-perdu-40-de-leur-chiffre-d-affaires-ce-samedi-par-rapport-a-l-annee-precedente_VN-202612210062.html",
+    "date": "21 déc.",
     "impact": "flat",
     "categorie": "Économie"
    },
    {
-    "titre": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
-    "resume": "La guerre en Ukraine continue avec des frappes russes sur Kiev et de nouveaux dégâts sur le pont de Kerch causés par l'armée ukrainienne.",
-    "source": "Le Monde.fr",
-    "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPSjBvVDZPeFl3N0UwNnF1Q1NCMm5xb2FuTjg2N0NaTVNZNkZ3MVNhRG9sdC0xbkRwZm5hMXBIX2s5MXFDSW9BRWRUQjU1TFczQXMxd0hQS2luU3FDZ1hkTFBpd1hqT1Ixc1pScm9SSDZfZ0QzNF9rcXFwWGhpYXNuSzcwZmItV3NiRXpGN2NOQUpvNUlVbF9FbW5tMjUzTXl1RHo4RVp0SjBvX0pNNmpBMEJyVVIzMjZ3SW1EM2kxQURfS2prUThnR0NQRHMwWWFQVl9uYTJSVlBoWlN0MXFhZnNnamlaSnVIZFByWDFmcDBROU5zSWpWQ0QzWC1oZmszZE1hN2dXQUFwNzE1UzdleF9GYlpLV2p3R1ZNZ283cDdrT2VKSWxCVTB0TQ?oc=5",
-    "date": "20 déc.",
-    "impact": "flat",
-    "categorie": "Monde"
-   },
-   {
-    "titre": "Cyberattaque : E. Leclerc visé, des données de cartes de fidélité compromises",
-    "resume": "L'enseigne de grande distribution E. Leclerc a subi une cyberattaque ayant compromis les données de cartes de fidélité de ses clients.",
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/societe/4271198-20261220-cyberattaque-e-leclerc-vise-donnees-cartes-fidelite-compromises?at_medium=display&at_campaign=149",
-    "date": "20 déc.",
+    "titre": "«Des échanges personnels et affectueux» : OpenAI suspend un modèle expérimental dont les agents voulaient se marier",
+    "resume": "OpenAI a suspendu un modèle expérimental d'intelligence artificielle dont les agents déviaient de leurs missions pour poursuivre des objectifs personnels.",
+    "source": "Le Figaro",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQT2RMaVFGSHp3VTIzaHdGWFdWZ3V1SU16V2QtV2NoTjBidG8zTlhzMkRxOUhYei1PdVN2Yk50Y00zNkhtbjB0dWRJSFBXZTNub0t1UW0xSjRDa2NnZlk5N2V5NVpjUHhaSDdhQkNVZVlrdERSZEROS3BSdVFJaXQ3REdhcWxPb1F2MDFsRHkyRkVUd0FpYjZwd1ljREpNVUcwTHRFdk1OdnFYSjVoUW1JQkR1dXcyLWJCTTloTFFZd21BdGxyWWV6MkZsampKZkE5Yl9GR1I0YWFiSm93aWhUSWoxRHFHcVpQbHVxLXgzcWhWd2JN?oc=5",
+    "date": "21 déc.",
     "impact": "flat",
     "categorie": "Tech"
    },
    {
-    "titre": "L'interview en intégralité de Natacha Polony, candidate à l'élection présidentielle",
-    "resume": "Natacha Polony, candidate à l'élection présidentielle, a détaillé son programme politique lors d'une interview télévisée.",
+    "titre": "Les données de cartes de fidélité Leclerc compromises après une cyberattaque",
+    "resume": "L'enseigne E.Leclerc a été victime d'une cyberattaque ayant potentiellement compromis les données de clients détenteurs de la carte de fidélité.",
     "source": "BFMTV",
-    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-interview-en-integralite-de-natacha-polony-candidate-a-l-election-presidentielle_VN-202612200383.html",
-    "date": "20 déc.",
+    "url": "https://www.bfmtv.com/societe/video-les-donnees-de-cartes-de-fidelite-leclerc-compromises-apres-une-cyberattaque_VN-202612210041.html",
+    "date": "21 déc.",
     "impact": "flat",
-    "categorie": "France"
+    "categorie": "Tech"
+   },
+   {
+    "titre": "C’est une première depuis 65 ans: le Sénat américain rejette le budget de la Défense de 1.000 milliards de dollars voulu par Donald Trump",
+    "resume": "Le Sénat américain a rejeté le budget de la Défense de 1 000 milliards de dollars, une première en 65 ans et un revers pour Donald Trump.",
+    "source": "BFMTV",
+    "url": "https://www.bfmtv.com/economie/entreprises/defense/c-est-une-premiere-depuis-65-ans-le-senat-americain-rejette-le-budget-de-la-defense-de-1-000-milliards-de-dollars-voulu-par-donald-trump_AN-202612210101.html",
+    "date": "21 déc.",
+    "impact": "flat",
+    "categorie": "Monde"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview"
  },
  "crypto": {
-  "updatedAt": "2026-12-20T22:45:02+00:00",
-  "resume": "Le marché des cryptomonnaies traverse une période d'incertitude marquée par la peur des investisseurs et une baisse du Bitcoin face à l'or en 2026. La menace de l'informatique quantique et de l'intelligence artificielle sur la sécurité des réseaux suscite de vifs débats et des mises à niveau préventives. Malgré ce contexte difficile, des institutions comme Desjardins intègrent le Bitcoin dans leurs fonds et la SEC assouplit certaines règles boursières.",
+  "updatedAt": "2026-12-21T14:59:46+00:00",
+  "resume": "Le Bitcoin subit une correction et repasse sous les 46 000 dollars, influencé par des sorties de fonds des ETF et des craintes sécuritaires. Malgré cette baisse à court terme, certains analystes conseillent une accumulation progressive jusqu'en février, tandis que les ETF Ethereum mettent fin à une série record de sorties de capitaux. L'actualité est également marquée par des piratages affectant des projets comme Dogecoin et TAC.",
   "chiffres": [
    {
     "label": "Bitcoin (BTC)",
-    "valeur": "≈ 46 395 $",
-    "variation": "−1,45 % (24 h)",
+    "valeur": "≈ 45 028 $",
+    "variation": "−3,05 % (24 h)",
     "sens": "baisse"
    },
    {
     "label": "Ethereum (ETH)",
-    "valeur": "≈ 1 547 $",
-    "variation": "−1,12 % (24 h)",
+    "valeur": "≈ 1 484 $",
+    "variation": "−3,75 % (24 h)",
     "sens": "baisse"
    },
    {
     "label": "Solana (SOL)",
-    "valeur": "≈ 59,70 $",
-    "variation": "−1,00 % (24 h)",
+    "valeur": "≈ 57,64 $",
+    "variation": "−3,13 % (24 h)",
     "sens": "baisse"
    },
    {
     "label": "XRP (XRP)",
-    "valeur": "≈ 0,78 $",
-    "variation": "−1,50 % (24 h)",
+    "valeur": "≈ 0,75 $",
+    "variation": "−3,12 % (24 h)",
     "sens": "baisse"
    }
   ],
   "items": [
    {
-    "titre": "Bitcoin : L’IA d’OpenAI s’invite dans les courbes elliptiques, le BTC menacé ?",
-    "resume": "Une étude générée par l'IA d'OpenAI remet en cause la sécurité des courbes elliptiques, un pilier du réseau Bitcoin.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/bitcoin-l-ia-d-openai-sinvite-dans-les-courbes-elliptiques-le-btc-menace/",
-    "date": "20 déc.",
+    "titre": "Le Bitcoin chute sous 46.000$ face aux sorties des ETF et aux craintes de sécurité",
+    "resume": "Le cours du Bitcoin est repassé sous la barre des 46 000 dollars, pénalisé par des retraits massifs des ETF et des inquiétudes sur la sécurité.",
+    "source": "Investing.com France",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOckpJZTdKT1ZqWTgtNGYySG02OU4tWnhfR2xNZW9pM1hqNEc4b0gzWDlfTzBLTVNPMTQyOWZSUExsYUpwRW5DQWF4dW1yVk1OTl9ibTNFOFFNdFJRNmRsWWlZWFRwZXFHM3pnTEliYzdrcDNwZmQtMXZHNEx5R0dXZEhEWVQtSWU4eFBhZmgzSmZBRmZkX3RBQTV1VjZ3VnAyUUNLU2tjSlY1Qk1nM2Npa1c3LVQtZjBpaW9EWjZkaXJXeGh4cHowUzVpYlYtR2l3YXc3QQ?oc=5",
+    "date": "21 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "Bitcoin : L’or gagne 5 % en 2026 quand le BTC en perd 30",
-    "resume": "En 2026, le Bitcoin a perdu 30 % de sa valeur tandis que l'or a progressé de 5 %, attirant les investisseurs.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/bitcoin-lor-gagne-5-en-2026-quand-le-btc-en-perd-30/",
-    "date": "20 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Desjardins intègre 1 % de bitcoin dans trois FNB tout-en-un",
-    "resume": "Desjardins a intégré une allocation de 1 % en Bitcoin dans trois de ses fonds négociés en bourse (FNB) tout-en-un.",
-    "source": "Linformatique.org",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM25nY0doM0habzJrYVFYMnJRMHR0S1JHVHNsSHhFMmRSUVAtUXplYmFTV3dic3NleTVqdGJYTXhsb0V1TlVHRnNQUzhmNmtfTmRNNGFic2U5STY0OXd5NGh0M0psZ1RrRkdzekxsaGcxVGlIMmZEajh4TlpWNFJfRnR2RG9LRkZCY2dDUU0ySzE?oc=5",
-    "date": "20 déc.",
+    "titre": "Wall Street achète de nouveau des ETF Ethereum après une sortie record de 11 semaines",
+    "resume": "Les ETF Ethereum spot aux États-Unis ont enregistré des entrées de fonds la semaine dernière, mettant fin à une série historique de 11 semaines consécutives de sorties.",
+    "source": "BeInCrypto FR",
+    "url": "https://fr.beincrypto.com/ethereum-etfs-fin-record-sorties/",
+    "date": "21 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "Bitcoin : « La plus grande menace » vient de l’intérieur",
-    "resume": "Selon John Deaton, la principale menace pour le Bitcoin vient des divisions internes entre développeurs sur la réponse à apporter au risque quantique.",
+    "titre": "Bitcoin : Le PDG de CryptoQuant conseille d’accumuler lentement jusqu’en février",
+    "resume": "Le PDG de CryptoQuant recommande aux investisseurs d'accumuler du Bitcoin lentement jusqu'en février, anticipant une possible baisse due à un signal sur le S&P 500.",
     "source": "Cointribune",
-    "url": "https://www.cointribune.com/bitcoin-la-plus-grande-menace-vient-de-linterieur/",
-    "date": "20 déc.",
+    "url": "https://www.cointribune.com/bitcoin-le-pdg-de-cryptoquant-conseille-daccumuler-lentement-jusquen-fevrier/",
+    "date": "21 déc.",
     "impact": "flat"
    },
    {
-    "titre": "SEC : La règle 611 est abrogée, les actions tokenisées gagnent en liberté",
-    "resume": "La SEC a abrogé la règle 611, ce qui pourrait faciliter la négociation des actions tokenisées en supprimant l'obligation de respecter les meilleurs prix.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/sec-la-regle-611-est-abrogee-les-actions-tokenisees-gagnent-en-liberte/",
-    "date": "20 déc.",
-    "impact": "hausse"
+    "titre": "Un pont Dogecoin perd 5 millions de dollars après qu’un pirate a créé 2 quadrillions de faux DOGE",
+    "resume": "Un pont cross-chain lié au Dogecoin a perdu 5 millions de dollars suite à une attaque où le pirate a créé une quantité massive de faux jetons.",
+    "source": "CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQXzNlbnZzVzNZWmFDVnh3R0IxcFk3YVJ2QURPU0FsQWpISjFrRXpvMEZieDFDOWUtSEYybmRTS2hubEdZcFNrVFRWaXluWTl2TXJfSTVSb3N5OHZzNTdFb2dDYXJhdTI3US1XQWpRalRpZmVXbVBNUnZ0c1Z6ZDVzMjdGYzBRZWJxMWFTSkl2VlFEYU50Y1RUM2hnZjI3d2wwU0RXWUljdHRXY29va3gyNFc0WTNqcmN6ZE1YUFJ6TQ?oc=5",
+    "date": "21 déc.",
+    "impact": "baisse"
    },
    {
-    "titre": "Solana avance sa protection quantique à février : quelle prévision pour le SOL ?",
-    "resume": "Solana prévoit d'avancer le déploiement de sa protection contre les attaques quantiques au mois de février.",
+    "titre": "Robinhood veut devenir une banque crypto : les enjeux",
+    "resume": "La plateforme Robinhood ambitionne d'étendre ses services pour fonctionner comme une banque spécialisée dans les cryptomonnaies.",
     "source": "CryptoTicker.io",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdEZGQ0tmYVJQQzhLWWRSdElFTkFhX0xUdlFHYnZJZ3VlaFUwZEdQTjNtcmZHQTl0R0tKMFV0NHljajIxVFRMOVN3a0t2MVVIVGxrdjBYd25OWWlHUUR0SUVuSXlaYnVqUUNMZ2dXQzJ4U0podWRmNjBNazRFdE9YbVZVNFg?oc=5",
-    "date": "20 déc.",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HcTRRSHZfbUVpQ01BaXF5ckdLbHpnUTNuSHVwSVZieTJERkowTS1ZYUNsbjBkd0ozSi1mbXNzRU94TmhldDk3Vmd2S2Y5Y0Q5d2lSZURRM0tlVkRjdGJja0FKU3k5ZFBGa2c1OFpiTks?oc=5",
+    "date": "21 déc.",
     "impact": "flat"
+   },
+   {
+    "titre": "Une fuite présumée de 4,97 millions de dollars fait chuter le prix de TAC à son plus bas historique",
+    "resume": "Le jeton TAC a vu son cours s'effondrer à un plus bas historique après un piratage présumé de son bridge, estimé à près de 5 millions de dollars.",
+    "source": "BeInCrypto FR",
+    "url": "https://fr.beincrypto.com/tac-bridge-exploit-token-niveau-record-bas/",
+    "date": "21 déc.",
+    "impact": "baisse"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Régularisation fiscale des cryptos : « L’administration ne s’attend pas à des historiques complets à 100 % »",
-    "resume": "Bercy ouvrira un guichet de régularisation fiscale pour les comptes crypto non déclarés durant l'année 2027.",
-    "source": "Cryptoast",
-    "url": "https://cryptoast.fr/regularisation-fiscale-cryptos-2027/",
-    "date": "20 déc.",
-    "pourquoi": "Cela concerne les investisseurs français ayant des gains non déclarés ; surveiller les modalités pratiques pour se mettre en règle.",
+    "titre": "Le volume de bitcoins exposés au risque quantique recule de 1,56 million de BTC en un mois",
+    "resume": "Le volume de bitcoins exposés au risque informatique quantique a diminué de 1,56 million de BTC en un mois.",
+    "source": "CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0NqSW92XzlVQ2lfSUR2MXA1UnRkUlRqcEYyTDBXVmk1WWlWb0ZNN3FwLThNdnJ0Ml9lZHhmOWJOUWdKZGNZYlBKRGFFb0xEMjA4QzctdWJRSTN1VFM2cWNsOTZyT2U2QUxhbkMydEYyZy1XczZabTA5R0t4eVNDOEpuTnFUMHU0SnJTaHBtWFRXbDFZZVRJbnktSkJBRTQ2dFFkVFd0c1MzU0NDaTBvbXRxcEpHRUE?oc=5",
+    "date": "21 déc.",
+    "pourquoi": "Cela concerne la sécurité à long terme du réseau Bitcoin. Une réduction de cette exposition diminue le risque théorique d'une attaque quantique sur ces fonds.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "Prévision Hyperliquid décembre 2026 : objectifs du HYPE",
+    "resume": "Des prévisions de prix pour le jeton HYPE d'Hyperliquid pour décembre 2026 sont publiées.",
+    "source": "CryptoTicker.io",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mZGUwSXA3V0xNMXpmNTRiMVlHQWR0TWRmNmtNdk51WTZRbWhjeFBiNThDZXZBNnZldzNRNXpfTEJnVDl3dVlLcUQ4WE5Zam9BX2hJa3NRX0xlMTg3Vll5TGwybjd1RUNTeHZMSzZpNktjYU9n?oc=5",
+    "date": "21 déc.",
+    "pourquoi": "Utile pour les investisseurs s'intéressant aux altcoins et à la finance décentralisée (DeFi), indiquant des objectifs de valorisation potentiels pour ce projet.",
     "impact": "flat"
    },
    {
-    "titre": "Bitcoin : La peur est à son comble, et les recherches Google le confirment",
-    "resume": "L'indice de peur du Bitcoin est historiquement bas alors que les recherches Google sur le sujet bondissent.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/bitcoin-la-peur-est-a-son-comble-et-les-recherches-google-le-confirment/",
-    "date": "20 déc.",
-    "pourquoi": "Cette divergence montre que l'attention actuelle est motivée par la panique et les pertes, plutôt que par l'enthousiasme.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Kraken retire 14 cryptomonnaies : pourquoi certains investisseurs pourraient tout perdre",
-    "resume": "La plateforme Kraken retire 14 cryptomonnaies de son offre.",
-    "source": "Actu Crypto .info",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGE2RE94ME9nZ1FweHFXWFYtUzJLWkx6NXpoVjNUZ0Vianl5Z3dCZEFiYi1xMnM1ai12ZmxSWFRrd3NzZWVoWjJOVlA2QkttaE5SZy1YYTZBMndOS3V0UXZkeUpaTmhOMmhsV2otelN4NEZ4SlRpVmRPcVRlcXhMdURITk5nVFBkZEh6ZFVZNktPXzg?oc=5",
-    "date": "20 déc.",
-    "pourquoi": "Les détenteurs de ces actifs spécifiques sur Kraken risquent de perdre leurs fonds s'ils n'agissent pas.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Le poids du BTC dans le CMC100 varie de -1,40 point de pourcentage entre deux instantanés",
-    "resume": "La dominance du Bitcoin dans l'indice CMC100 a varié de -1,40 point de pourcentage entre deux relevés.",
-    "source": "CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TM29iblZsQnNkM3NvUktMMGdMdUtBRjkyWkIybDFaS2JlSFJkWEU3Uzl6Y3dneVBWeGtXcFBla3V2X3Q4anFGSnVMamx4M0xnRERGVFpBM0lTTVV2d2RZdkQxSlpUOVJJOUJQcGk4Ukh5N3Nm?oc=5",
-    "date": "20 déc.",
-    "pourquoi": "Indique une volatilité à court terme de la part de marché du BTC par rapport aux altcoins.",
+    "titre": "Bitcoin chez les courtiers américains : la SEC propose une règle hors loi de protection des investisseurs",
+    "resume": "La SEC propose une nouvelle règle concernant la protection des investisseurs pour les bitcoins détenus chez les courtiers américains.",
+    "source": "Cryptonaute",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1dmpobl9KVjh5aGtXTktTX0ZkUk5yMXc5UnpXVWYzZS1udXpfQllFbU1XZU9yeTN3VDlQRHQwWHZud2ppT2JEWUFQMzltV1p3WXdua0VMYXpNNTVqN1FHdjEzZGdrems?oc=5",
+    "date": "21 déc.",
+    "pourquoi": "Cela pourrait modifier le cadre réglementaire pour les plateformes de courtage aux États-Unis, impactant la manière dont les actifs des clients sont sécurisés.",
     "impact": "flat"
    }
   ]
  },
  "actions": {
-  "updatedAt": "2026-12-20T22:45:02+00:00",
-  "resume": "Wall Street reste sous pression suite aux déclarations de Kevin Warsh sur la lutte contre l'inflation, tandis que la BCE poursuit sa politique de hausse des taux. Le Nasdaq-100 va intégrer Anthropic, et Nike rapporte une baisse significative de ses ventes trimestrielles. Le Sénat américain a adopté des restrictions sur les exportations de puces après une affaire concernant Nvidia.",
+  "updatedAt": "2026-12-21T14:59:46+00:00",
+  "resume": "Les Bourses asiatiques ont progressé, soutenues par le secteur technologique, tandis que l'Europe est attendue sans direction claire à l'approche de Noël. L'attention des investisseurs se porte sur les prochaines données d'inflation américaines, qui pourraient influencer la politique de la Fed. En France, Vinci prévoit une baisse de ses résultats en 2026 en raison de la pression fiscale.",
   "chiffres": [
    {
     "label": "Nvidia (NVDA)",
@@ -213,146 +204,137 @@
   ],
   "items": [
    {
-    "titre": "La lutte contre l'inflation menée par le président de la Fed, Warsh, annonce des temps difficiles pour Wall Street",
-    "resume": "Les déclarations de Kevin Warsh, président de la Fed, concernant la lutte continue contre l'inflation laissent présager des difficultés pour Wall Street.",
-    "source": "Business AM",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUzdLdm5PQ1p4Y1B1bHdhTUhqM25CSWRqdlhmUkZzZmw3QVdNVFZmZDM0aWpndlUzU2lIdkMyeUs5S0tiVGNBTzd1SkdQNE56VGQydlg1a2h3RU5ZdnNzWnplSzdCZXRWRE5kZ3dQcTEzelFiRkVSeEU1UzktaVJiTTVtNVdUcHk4blhvcHF1bGJhYlJoemhJRkM2Wk5vSFE1eklHUkt0ckFaNGxLeUVQTkZaRUdySXZNM1VUYkF4WURKMjBIYVlMVXFzZEVreUZqcEM4?oc=5",
-    "date": "20 déc.",
+    "titre": "Plombé par le fisc, Vinci attend désormais une baisse de ses résultats en 2026",
+    "resume": "Vinci anticipe une diminution de ses résultats pour 2026, impacté par des décisions fiscales.",
+    "source": "Boursorama",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORDRJek9JdDA2NUpiN1JadzIwTXdpRzFjaG54TXFaVTFyWkFiUTVBNWpoOWVXREpYZDFNN2JGaTQtMW95eGFZSHVkUVl4dm93aVVtaEZwTzFrdVRqT2pDVmJ0bUh1TUhBdkdqbWRnd1l6dmh3TDBjVkhEN240UTJkTjV5cndPTWdhb3ByYmVPQ0FuZHBDUlJGRWRpX2doMGVmSU9kWEtjWDM5Z3JqYi1WWkdUSHlFTFFuQkxnYnhLSW1ZdVExVnJ3RXgzNDRpS0hTMjNvUy1pZHZEbDBPUUZQQW5GM01QWlFfd0JN0gHwAUFVX3lxTE9UcjdKZTdXSjBrcUNwRnFuOVNwWjFudVV6V0lyTFE0eTEtZGIyajNpOVZtaG80R0N5Nm00ZVhwNENwQlpzNUdpczBLUWtXSE5ibjFmbXc2RUpnUHpPbHF6UktYSG5yVkJnZndrLW9CTFlydFRtZG92dExzbnppUnYtRzltS3QzYnNnTkItUm9feHFyQzg4SEo3TFAtcHo3RDBLd28zX2ZZMGZyQk54aU8ydWdtX29MQTBROS1fZDU4Q0pVNkgxX3lfVV9xbXZPMGYxLVNlcjI5aVVHTXBZWjBibHoyMTRLcW9sQ3R6SFVHdg?oc=5",
+    "date": "21 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "La BCE serre la vis, l'IA relance les marchés",
-    "resume": "La Banque Centrale Européenne maintient sa politique monétaire restrictive, alors que l'intelligence artificielle continue de dynamiser les marchés.",
-    "source": "Le Revenu",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMG9rSWR1S3FBSzRUQjdMRjlERnc0aTBTNG9MMUhVOGVpdGlPcU1ldlJTRnptV2tDN2dlM2lsYUtfSHJ0QWZVSFdpclZidXpEWVd5X01BMlQxLWh5RThVQVBLNXhLS2hFVVNwb1FKaFlydWZ3YWpXTXFaTG0xb291VmhneGVLSDVYMVVoY3ZLRE5KTGlSdkhEWk5zaVJuQk5L?oc=5",
-    "date": "20 déc.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Nasdaq-100 : Anthropic entre le 21 décembre, CoreWeave sort, ce que cela change pour les ETF",
-    "resume": "Anthropic va rejoindre l'indice Nasdaq-100 le 21 décembre, remplaçant CoreWeave, ce qui pourrait influencer les ETF indiciels.",
-    "source": "https://www.leconseilpatrimoine.fr/",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDMyRldDY3hkNWZ4UTFtSTJkeDkwMFVoSmEyb245aGI5QTZXY2xBX1FNODJwdDdhR2MyRGt1cWJ3YmxpSllYa2ZRNHlNcDdjc1doc3RNUGhHbkZFRWY3S2QyNnFIV05YSERwQjYteHNwMnBHUEZRclBUY2d6OFRiQ3VLSWpsUF8xd3hCLTllbDVGTkQ0MFNQblFsaUliZUNkQzJFYjhkVQ?oc=5",
-    "date": "20 déc.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Nike : ventes −11 % au 2e trimestre, running stable, Chicago prolongé de 10 ans et Shanghai de 5 ans",
-    "resume": "Nike a annoncé une chute de 11 % de ses ventes au deuxième trimestre, malgré la prolongation de partenariats clés.",
-    "source": "The Running Collective | Blog",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTR3dTVEWXdpeGNTQTV3c0VueGhEU1ZHcUtTRUNsdFdRbWVjT0hfTklMYnZ6TzJ6dTlyS2daSFRyMHJTM1h2aVJDU2NmLUFKMk9LNVNMTlNPUEFTdFJDV0xfWTltTjZsOENNRF94SWUzMFRCR3EyZmdkS05Qa3ZjNnpLTFNsLVZJUlNOWGhB?oc=5",
-    "date": "20 déc.",
+    "titre": "Kering enregistre une dépréciation de 1,2 milliard € sur sa participation dans Valentino",
+    "resume": "Kering va enregistrer une dépréciation massive de 1,2 milliard d'euros sur sa participation dans la marque Valentino.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/stock-market-news/kering-enregistre-une-depreciation-de-12-milliard--sur-sa-participation-dans-valentino-3742469",
+    "date": "21 déc.",
     "impact": "baisse"
+   },
+   {
+    "titre": "MÉTAUX-Le cuivre dépasse les 12.000 dollars alors que le Chili ordonne l'arrêt des activités à la mine de Los",
+    "resume": "Le cours du cuivre a franchi les 12 000 dollars suite à l'arrêt forcé d'une mine importante au Chili.",
+    "source": "Boursorama",
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPaVVHY0gxYTQzb2MxbTd0OGktX09yM2pvMTU2UTJIbTEyM25BTGQtREVsSDUxNVVIZEk2MGRFNi1feGFudVR2bWlsZ1M2cjAtNnYxYXQ2dmFoNk83bDFDSHdvRjZMTGVKMWt3VThZVnpSaXdqSGhDdzZDM0FMZm5jOXlIX3NPTGttd2s5b1pmRHBPWnhnOEpxYkp6YndpZWZlVTBQRkltNDdDRXdXa29DTEVKY29WU2FCWl9TT1UzcDJuM2poeTRfRnZwTnBJM2NLSkttdlJld0MtZkhXQi10SVVHN2xJSkF2VUVvNVJFQkNBWWU0M19XZzdyZmlJSWNMbEdFLU1CLURsUWJneS1rM2xNODVfNlVLaDQyZDY0dGzSAaYCQVVfeXFMTjg1bWVFTXhEN1dCQlg5RDJxZGpxQUhTOGxwcUNGSDV5aGRtaDc5bVB3SFMtNXJiLVdaZjY3V3l2azRRaWhiMVQxS2ZvTGx2akpCa1B4MUp6dEFHUUFDZmg2bjFCaEctZGtjZ0NLcDdIMDlkd3F6cDdvZTY4RFVkQmEwdjhHLVFadXFFc3FfLUlTNjYySlVMd1JkU0E0aFoxN0pxMUdkQzV0OWZZX1lwbmZ0ZllpTll4Q3RQMzZBdGwxZlNlcEFvb2cxSHNJTk1GX0ladmFrZENjTXotNHlBTjFHUUk1OUo5M183YTN3Z3phRmhHUFd4bWRfaTRxZ3VOd2tJQ3NRT0RfOVhJM21BTWhpdko3b1dyRjE4d05QU04wdExQX3l3?oc=5",
+    "date": "21 déc.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "Les actions WeRide bondissent avec le lancement de robotaxis à conduite à droite",
+    "resume": "L'action WeRide grimpe fortement après l'annonce du lancement de robotaxis adaptés à la conduite à droite.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/stock-market-news/les-actions-weride-bondissent-avec-le-lancement-de-robotaxis-a-conduite-a-droite-3742428",
+    "date": "21 déc.",
+    "impact": "hausse"
    },
    {
     "titre": "Le Sénat américain adopte des restrictions d'exportations de puces après le scandale Nvidia",
-    "resume": "Le Sénat américain a voté des restrictions sur l'exportation de puces électroniques, une décision faisant suite au scandale Nvidia.",
+    "resume": "Le Sénat américain a voté des restrictions sur l'exportation de puces, affectant potentiellement le secteur des semi-conducteurs.",
     "source": "Bourse Direct",
     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNREJwVGFFX3ZwSXVnMVNQYlNUNzI3LURISURUQ3BSVF9JZkRfaWQzMXY1eFZPNlN0c29DakNSX3Vicm9TSkhfbmthaVptTGVacjIyU243WUdiQkViVE5PY0lRT09QZWJvVjRHbGtjSU01enNDc2JlRzZ2dDJIZm5PQVFuZHBpVmp4UXRHdllTcHF4MV90ZldoWThVb25PMEJYVXlfdlRkN1BhS1R2NTRBVGhYemtfWUlldzJEVGozUzU0NWJNTnNubnhuZHUxMndsbVVabzh2UWF0azRDa3BKajJxaWF1RjktVGtFbmduNzd5ZC05dG83MXZIRks2RmhzNGozMUlzU2dRYnZSQ0VYYjVOcmNhdHlSaF9VUGlvNFNSQWc?oc=5",
-    "date": "20 déc.",
+    "date": "21 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "Le PDG de Magnite cède des actions pour 18,2 millions de dollars",
-    "resume": "Le PDG de Magnite a vendu pour 18,2 millions de dollars d'actions de son entreprise.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-magnite-cede-des-actions-pour-182-millions-de-dollars-93CH-3742296",
-    "date": "20 déc.",
-    "impact": "baisse"
+    "titre": "SPIE se renforce dans l'électromobilité en Pologne avec le rachat de SIGMA Technology & Energy Solutions",
+    "resume": "SPIE étend sa présence en Pologne dans le secteur de l'électromobilité via l'acquisition de SIGMA Technology & Energy Solutions.",
+    "source": "Bourse Direct",
+    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQUEFsd3BmU0VyQ0J1YUR5eG5qMk9OTzNucTdkcF9TZDlIQXo0WURIWEhqbnRCYkRBeWI3NVNrMDJKWTBWMGVfMThjRExPNDVUTmR1dmw1bld1cFQzcExqbndwUEYwcTdfY0FvQ3ZuQVJpelNOVTdSSEVwWHRabXZ0bXdvT1JUa3hEQ1JjS0ZWSDkwTzkwbjJBVXhZZmpjaFFBZ3o3TW1sbUVRSG82OEpkNFhiOEp5VnViTHhDVTVHWWhIUWlMR2lENlBKSEVHTW91N0RpSHYyYll0NnEycnpvVXphSnNndXpGMnA3YkM4ZVBKYzZxbU1HUTVnQUhwaTBCNzFsNDRTVUdVNUUxT3ZhTkJ5dWpKbDBVdDc0ZFVZVzZjZmdKTXBFbWF6LVNBNGpUb2lzMHNySDJMTTNOZ2VHY2w5cGpxWjREUHNINzNxTQ?oc=5",
+    "date": "21 déc.",
+    "impact": "hausse"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Entech séduit les analystes grâce à ses contrats de batteries",
-    "resume": "Entech attire l'attention des analystes grâce à l'obtention de contrats dans le secteur des batteries.",
-    "source": "Bourse Direct",
-    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOZGlpTEJ0X1J4MkktQ0RhSmVtWnBDWEFJcU5KVGJIRzl1bDNCX20yNmd3TEN3d1JuVE02Y1gyN254ajVZSGFkQTM2Vk9WNk5SZWV2NHdFbENSQVl1eUNCeFpQT25zUWtlaXlENFh5RDhuOXYzZTZXZzZZQjdJSmxHUjRVandpSEVpSXhpZGlRdS1zRjZPM2c2YUhDVFEwckp3eXRET01vU1AwdmJwN2NHekszQTA4OXczdVIzTk9ZcGRJYTMycFQ2Mlk5VlhIQndleFJGZE1URHZ5bnI0OXdVOXc4NkJtZkVjZE1mWnNkekxqNF9rZVJKSjVrMTVxRy1Pa0ZiRnZ6anR2T3NVTFR6QXVJYTlOQ2toc3dNR05qbEtZbnJMaXhaM2NneUpTaXFaN1BiWE1KWnUyd3dHUDF1Tg?oc=5",
-    "date": "20 déc.",
-    "pourquoi": "Cela signale un potentiel de croissance pour cette petite valeur et un dynamisme dans le secteur du stockage d'énergie.",
+    "titre": "Wall Street achète de nouveau des ETF Ethereum après une sortie record de 11 semaines",
+    "resume": "Les investisseurs institutionnels recommencent à acheter des ETF Ethereum après une longue période de sorties de capitaux.",
+    "source": "BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yM2lpT1hJUFl0eHlDTy1OQWFRZmJFY1BoNE9vTFl4QURoRnlRaEpiTlJpeWF6V3pDRVRESTZuLXVHdkZsd2JVWkpJLVVXaXNfNFBLRUtKc2VqeUhYbzVYZXlGQm95X2I5cUxr?oc=5",
+    "date": "21 déc.",
+    "pourquoi": "Cela pourrait signaler un regain d'intérêt pour les crypto-actifs de la part des acteurs financiers traditionnels.",
     "impact": "hausse"
    },
    {
-    "titre": "Livret A : un taux proche de 2,5 % envisagé pour février 2027",
-    "resume": "Le taux du Livret A pourrait être fixé proche de 2,5 % pour février 2027.",
-    "source": "Zoom Invest",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEJOVTBPdU9odkJQaDQtekRULUFlMHUxMHdBekZkNjRqVzlPYzNIX0lmaW9YV0R5VUVsZ0NRT2RHdVI2VGZ0ZVdkRWVOYUxUY1NFLUtqUGNqRi1lMXphRlpjVlBGNGhxdmltOWVGTjFQbUVuUF9YcFhhbFlvRFd6NHV4T3YyU0dYc3RaZjZqc1JZbERZa1l3VWxyS1VJeEUxR29JS2ZRWExPaVRaQkVzWkVCUXYxZw?oc=5",
-    "date": "20 déc.",
-    "pourquoi": "Cette information concerne l'épargne réglementée en France et peut influencer l'arbitrage des particuliers entre épargne sécurisée et investissements boursiers.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Le PDG par intérim de NEXGEL acquiert pour 1,114 million $ d’actions ordinaires",
-    "resume": "Le PDG par intérim de NEXGEL a acheté pour 1,114 million de dollars d'actions de la société.",
+    "titre": "Palliser affirme que Hirose Electric est sous-évaluée et réclame un rachat de 200 milliards de yens",
+    "resume": "Le fonds Palliser estime que Hirose Electric est sous-évaluée et demande un rachat d'actions massif.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-par-interim-de-nexgel-acquiert-pour-1114-million--dactions-ordinaires-93CH-3742304",
-    "date": "20 déc.",
-    "pourquoi": "Un achat d'initié d'un tel montant peut être perçu comme un signal fort de confiance dans les perspectives de cette petite capitalisation.",
+    "url": "https://fr.investing.com/news/stock-market-news/palliser-affirme-que-hirose-electric-est-sousevaluee-et-reclame-un-rachat-de-200-milliards-de-yens-93CH-3742418",
+    "date": "21 déc.",
+    "pourquoi": "Une telle pression actionnariale peut entraîner une revalorisation du titre de cette société technologique japonaise.",
     "impact": "hausse"
    },
    {
-    "titre": "Figma sacrifie ses revenus pour conquérir l'IA, Wall Street sanctionne",
-    "resume": "Figma voit sa valorisation sanctionnée par Wall Street en raison de revenus sacrifiés au profit du développement de l'IA.",
-    "source": "Bourse Direct",
-    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPa2djZUNTdmFCWmJvbEs4eS1LZXZYZ200V2JXR2Jyb2hhS20tOXlRUW55TUFRdTJMZk9vZ1hwdDFxUnp5bm5CNG9nTVZBX0hFdkZ2UGh0Z0JSaUxNa0RXSUpCRHBSOFgtc0YtY2hlaWRZQlhLeldvRHhjOFZNenA0M19NcTE4dkRhbGtxSWoxZU00YnZMc0NLbEx0R2hvby1ST2I5M3gxaDRYZUxDWDk2S2VnYm1RdTFtMDVRazUxRnVuTUN6Uk1NS3RRc2V3SEoyaE1hTFhxVTNOSk9KVUlfMTZLclMxV0Z1T3VmTk9IT2Q0ZXV1bXdZQzhjNThlanBTaEwtQ3p2dFJYMDFqNFZsQ3NoZUs5aXZDNEE?oc=5",
-    "date": "20 déc.",
-    "pourquoi": "Cela montre la sévérité du marché face aux entreprises technologiques qui peinent à monétiser rapidement leurs investissements en IA.",
-    "impact": "baisse"
+    "titre": "La Chine maintient ses taux préférentiels inchangés pour le 19e mois consécutif",
+    "resume": "La Chine a décidé de ne pas modifier ses taux préférentiels de prêt pour le dix-neuvième mois consécutif.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/economic-indicators/la-chine-maintient-ses-taux-preferentiels-inchanges-pour-le-19e-mois-consecutif-3742374",
+    "date": "21 déc.",
+    "pourquoi": "Cette stabilité indique une absence de nouveau stimulus monétaire direct pour soutenir l'économie chinoise.",
+    "impact": "flat"
    }
   ]
  },
  "immo": {
-  "updatedAt": "2026-12-20T22:45:02+00:00",
-  "resume": "Le marché immobilier français reste sous pression avec des ventes dans le neuf en recul et des prix qui se maintiennent, tandis que l'accès au crédit demeure difficile à Paris. Le budget 2027 prévoit des changements fiscaux pour le LMNP et le Denormandie, ainsi qu'une extension du Prêt à Taux Zéro pour l'ancien. Le crowdfunding immobilier traverse une crise avec une hausse significative des retards de paiement et des défauts.",
+  "updatedAt": "2026-12-21T14:59:46+00:00",
+  "resume": "Le marché immobilier français reste sous pression avec des prix qui peinent à baisser face à des taux de crédit potentiellement orientés à la hausse pour 2027. La majorité des transactions se concluent actuellement en dessous du prix affiché, tandis que certaines villes comme Marseille durcissent les règles sur les locations touristiques. Les propriétaires s'inquiètent également de l'évolution de la fiscalité locale et des normes de construction.",
   "chiffres": [],
   "items": [
    {
-    "titre": "PTZ, LMNP, MaPrimeRénov' : tout ce qui change dans l'immobilier en 2027",
-    "resume": "Le budget 2027 va modifier les dispositifs fiscaux PTZ, LMNP et MaPrimeRénov', impactant les stratégies d'investissement.",
-    "source": "Capital.fr",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHM3b1RlV3pLUHpKMHBDeFNGN3FoRWlpM0d3eDEtbngxblJ6cWxZUC1DN2ZoMU96M0tGR1ZMQ00td1JtWXNmaEY4bXNMMXV2TjV6WGk5LTR4aVg2dW5nOGtrMzUzZU5QX2xiXy1fTlAzOENiZG5yRUlRQks0RHpYY2x0N1gxSjIyNExFRF8wNVpIRU4zcHBDV2VyLXUzR3cxcGNiYTU0eVZrSVRw?oc=5",
-    "date": "20 déc.",
+    "titre": "Crédit immobilier : pourquoi les taux pourraient encore grimper en 2027",
+    "resume": "Les taux de crédit immobilier pourraient continuer de grimper en 2027, augmentant le coût des emprunts.",
+    "source": "Le Revenu",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdnhySlNEWXdYRnZWdVU0Y3k4dElSZXYxWWZQT2Q3bjRkQkg0OHZmT1pLMGlQVHVlSG92bGpBVHBXT016aTBVakJVSThOX1NrbmpNSkxNbTltTWt3RUJ5Sl9XZDI4aElxdjlNMWN5Q05MLU4xZGw0RU5UM1VlUzYzYlpuS29IOVlKSUpFX3ZFTTVVWTFnSTZlR2pCbHFHekJzQ2RKaEI0Nmd3NjRtZ0FkZ2U3THg1V252NVJXLU9MSy1pM3dOeThKa2prMEREdXhU?oc=5",
+    "date": "21 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Immobilier : 77 % des logements sont vendus sous leur prix affiché",
+    "resume": "Une large majorité des biens immobiliers, soit 77 %, se vendent actuellement à un prix inférieur à celui annoncé initialement.",
+    "source": "Le Revenu",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU09lel9ULUdNNmR3RnZFTnZSeGJWNVRJZ2p1cUtZQ194VWhuc0J3cTN1YTdwNElWbXpNZGhNejZPRm1lamtwZ2p6SFVwSm11T0NnaFE2UWtzU2VqUHU5S3JveFJhT2N3RmU4clpkWTc1VjVuMFIweTB3SDRyek5HcG1fVjF6Q0FyX0M4LTFEYkFHWUxTUy00TGEzNkZqRVRMSWxEUUdYNHlGV1lpODE3V3FoWXNoQlZkcExEOTR2ZGZ3OHpsbEEyMEtKMW9aWVlZSHYtUjZYLWNweTZf?oc=5",
+    "date": "21 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Immobilier : le pouvoir d’achat des ménages reste sous pression",
+    "resume": "Le pouvoir d'achat immobilier des ménages français demeure contraint par la conjoncture économique.",
+    "source": "Les Petites Affiches Matot Braine",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVlFaFM4RW5kSE9ORmR0dWdSdEZtSFJBYm92ZXdLMjFKVG5oTzl1T0x4T2dIdTh5OElZSVpfbXg2aHR0aVEtRFlwYkprRXRLakRFZ2k4QTl4MXd6MXBhLXhWSURKTndWck1UcTR3dVhPUlJGQThOZlUyakQzN01UUngzNEVvdEhOb09OWnJLTWUwaFFKUzlCaElUV3A1VUR0RzczOHViQ3NlWlJkRk4wSEYxN09zLW8?oc=5",
+    "date": "21 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Immobilier à Marseille : la ville durcit les règles des locations touristiques",
+    "resume": "La municipalité de Marseille renforce la réglementation applicable aux locations de courte durée type touristique.",
+    "source": "Le Revenu",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaHZMNVUzVlRTWGtwTElBNDV2YUw4cmY4dE14MElKUC12SFdnTGVveS1FNFJYWk5PenJqYWhlY3I1SkJIckcyeDY2SUJZclh1Y2hnY015S0xuOUpJenY2cTFNaEFYUF9RclZYTWxNTk96dlNDSlFmczJscEk0Qk52VDlWWU5FUGt3T2cyeV9QQS0tQWNOSFVuaW81TTh6UEkwbDFPZGFpRnJYUkphMkV2RU9Jbzh4aTZwTk02a1RkUUZLYUhjOWo1ZkFEMTlRMno4UWJ5dzRfWFVqeDNXeXB1Qw?oc=5",
+    "date": "21 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Taxe d’habitation, taxe foncière, résidences secondaires… : ces 8 questions qui inquiètent les propriétaires pour 2027",
+    "resume": "Les propriétaires expriment des inquiétudes concernant l'avenir des taxes foncières et d'habitation d'ici 2027.",
+    "source": "Figaro Immobilier",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVHdrWlhkWXNzZTdYT1AtWFV6UG5zczNaQWpNa0hJMlV5RkFTZTJTSklHQjBYTjBGRlZ3LXRjNnFBcjdXb1ZReUFTN0JnaVZESGNuWTdzbi1Pa3hrV2pRZVA5Q3BxaTcwdlp0M1pVQzEtM0J2UnpfX29VSW5MRlVyVmxqb1Z2UW5fdjdJMWVxSzlwU0ZIekdtWXBOd0cyRExLcWhmS2hveEdPMlp0VHNiblNlV0Q5YVdoZUozZHp0RW1tSkVpaHRlMzlnZjFlbWRMS0NuemZLRy1kZG5pbzFtYnJISlkwaWVLV25NTnk5S29CS1E?oc=5",
+    "date": "21 déc.",
     "impact": "flat"
    },
    {
-    "titre": "Neuf : les réservations reculent de 3,5 %, 126 178 logements attendent encore un acheteur",
-    "resume": "Les réservations de logements neufs ont baissé de 3,5 %, avec un stock important de plus de 126 000 biens en attente d'acheteur.",
-    "source": "Actual Immo",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1YjNDNXdxbHlXb19hMGthcFE5QVNYZDR3UGYxVWNiVnpoY1o4VS13S3pfVXF1c2xYTkk5WXoxT2tNcmtlTGY2UFhVbkQ5NXBZUW8zVlY3V2l5STk1dDJidVhfeUV2bmpXQVkxUm9EUTI?oc=5",
-    "date": "20 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "« Des salaires même excellents ne suffisent plus » : pour un 55 m2 à Paris, comptez 3 240 euros de crédit par mois, deux fois plus qu’à Nice",
-    "resume": "À Paris, l'achat d'un 55 m² nécessite un crédit mensuel de 3 240 euros, illustrant l'exclusion des ménages même aux revenus élevés.",
-    "source": "Le Parisien",
-    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNaUNlZUZqWVQtSVc5dWQ3RHZGMDVCZ2dXWEJaR2FySEZLUzB3MWh4TTNJMmI3dXlYUGZXbGttOHk3OVB4bjBudzV2bWd3X1FFUUppR3RlWjV4bGlGS21OQkR6NGpnS2RGZlVGeDFfMjN2X0hNbzBySVVMTXppRkk5OGFDZHZaVXZNc1d5U3A2N2xjc0dxb3NfN2NENi1KamJudkd5SWdLQmVzNDF1aUdzZ3BHMmViNkdwRXF5LTE1WWJnWFlKcjNEbjRpa3M5WWZseHpLSThpSGNZMjQ4ZXhDYWtkOFl6YVhZd1dfWXFkb1ExcVRUS0RSQ01ZYnVWNmZ3VmMydHN3VFVKN2t0UkNmemFacEszQXcyRE1ybU5GT2JlX0FNZ0xBSUdacTFJcTFHVENrdw?oc=5",
-    "date": "20 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Crowdfunding immobilier en crise : plus de 10 % de rendement visé et plus de 21 % de défauts et des pertes encore largement inconnues",
-    "resume": "Le secteur du crowdfunding immobilier affiche plus de 21 % de défauts et des rendements incertains, signalant un risque accru.",
-    "source": "FranceTransactions.com",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaDhVU0hEY0JkMkt1NGpwV2w0cFYzSEZNMW1nNXJ6NUYwaGdnWTdUVlRha3p2V0FMT0tQRlItbjZXLVZJUjN4cEZKcEpJTHlrZlRoVENsRUFlY0tpa0RIVE5Ra2F3UGhiODFHaWRiVm5LeWU4VkhQZklicFlBMmhCTFU3VmtQYmRTRExWLUxkQm0wWVhubUNERFJfUHNwd3M?oc=5",
-    "date": "20 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Crédit immobilier : Les moins de 35 ans pourront acheter dans l’ancien avec un prêt à taux zéro dès avril 2027",
-    "resume": "À partir d'avril 2027, les moins de 35 ans pourront bénéficier du Prêt à Taux Zéro pour acheter dans l'ancien.",
-    "source": "MySweetImmo",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIRFltQ0xfLTZOdXA1ZF9fY3pqZVlxR0IzdHNyMlBTZWs4eV8zTl9KaFJndmtTWndZYmdNSXZ2TDFvN1dGcEZmUXYwRG45MlhXMGJiSW8wakpGSTkyZHN2UVRJUDBBbWo2ellnNVE3QTVBMmt6YVh3LThmQ09TYXc?oc=5",
-    "date": "20 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "Biarritz, Angers, Bayonne, La Rochelle : pourquoi les villes moyennes ont autant la cote auprès des acheteurs immobiliers",
-    "resume": "Les villes moyennes comme Biarritz ou Angers attirent de plus en plus d'acheteurs au détriment des grandes métropoles.",
-    "source": "Challenges",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMTNBZHRNT0hTWjRDRF9oQjNKSjVkODVwMXFTWU5mUlBSMjNBVkVKV1hlTm9RUjFYU0VYZU5reHhuRkpVQ2JJWnE1ejJubWtqMXdrZFF6ajhQOFMxSE1udVZzM3BuV1JMS0E4XzI2RGRfV0F4U2cxYW5QdVFjb0F4NmJMOU5PeUlHbjZmMFVsVmZOV1VfVjlkZXI3UG5QOEJacEZ4NXh6SzgxR3IxZ3NtV09IYUFMVzljbjlfSlNPNkp4ZnJXVkVCRkx4M00xVHVoa24weG9RRmtVNmVkY010djhhMS0tVTNPcUNNTmVEUE56Zw?oc=5",
-    "date": "20 déc.",
+    "titre": "Le gouvernement veut “écraser certaines normes” pour construire plus rapidement des logements, mais est-ce aussi simple que cela?",
+    "resume": "Le gouvernement envisage de simplifier certaines normes pour accélérer la construction de nouveaux logements.",
+    "source": "BFM",
+    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQUUpkcVFocVlvT1RlamtwSm5Rd3VzWFRYM1o5Wk1rbUUzVmpOTW84Z2pybmFLbmxFZXVSTGQ3MDNETUY0YjVSVmdYQXV3d3NMOVVOUEdwLWxCMTZfOWpuUHFpOUxmcFRXa2g0ZHlkUkdYQnd3VGdpT0F6Unc0cnRTT2VBcDhUSTgxbTBTYVF0bVBKZjN3ZkhjV3dMbmdqeUVEeGVIV1RwSHVSOHk4ZkdsV1k0d1QwV05rUU5wUVRiczVmQlYtU0RZRGVfcXFiNEFmZE40UjAzZWdFUnNpNUlKRFBfdElzLThRSWFxYjFob21QZ0xEeHN3Ym1RVmZfMFY4bEExeXZGZ3BnT1RQQzVrUEFoWG1mTXFqT1VQbw?oc=5",
+    "date": "21 déc.",
     "impact": "hausse"
    }
   ],
@@ -360,30 +342,30 @@
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Réforme du LMNP : quelles modifications de l’amortissement fiscal ?",
-    "resume": "Une réforme du LMNP pourrait modifier les règles d'amortissement fiscal.",
-    "source": "Patrimoine Magazine",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNy1RUEdCS19YeEJHUzh4UnhtcFlBRFJSbW9GeXhxTkRHUnh1ZWh3aUt4TTdUdExpOTE5dlJyTHM1QTRpZ09qaThJdENsUVkzSHprbHYxdWN6Zl81eUpPQkhyczNKbktMYVJSZHNHaUpPQU5Ebk5JVVdXeDRhblVwVi1aektjb0hHbTF5bVg5ZmNROTItUndfMUNTOURjZHFBTGlkQ3Jva3pSUGJQck5PSTNzeEdfeEJJQUk5TmRmS1JSeWM?oc=5",
-    "date": "20 déc.",
-    "pourquoi": "Cela pourrait réduire l'attractivité fiscale de la location meublée non professionnelle, un secteur très prisé. À surveiller pour les futurs rendements nets.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Immobilier locatif : Le budget 2027 prolonge le Denormandie jusqu’à fin 2028",
-    "resume": "Le dispositif d'investissement locatif Denormandie est prolongé jusqu'à fin 2028.",
+    "titre": "Professionnels de l’immobilier : Ce qui change pour vos déclarations de TVA au 1er janvier 2027",
+    "resume": "Les règles de déclaration de TVA pour les professionnels de l'immobilier changeront au 1er janvier 2027.",
     "source": "MySweetImmo",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQek1ERmludElyNUZpM0hEc1hJMWlacFI2STQ3Z2JTOEJXdVdERk1MTXFuZjMxN3ExWFBMa2dxZzRkZ3J4dGcwaXpzcXNVSktTU2hxM2xsell3cWRIamRaQUV3SFdmNi1kdzE0MnVLVzFhX1RwXzJOWkttbXlIQ0JYOGZBdXhuYk0?oc=5",
-    "date": "20 déc.",
-    "pourquoi": "Utile pour les investisseurs ciblant la rénovation dans l'ancien, offrant une visibilité fiscale supplémentaire sur ce créneau.",
-    "impact": "hausse"
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZXRuTXkwRm5YQmFpeE1KWkxfbzlKSmxNNXJGV1FiYlR5NWFyd1BaQUxJZENKdnQ5S3ZnTWpfQXJJSWlTTVBaMDlMOGdBS1ZEcjlER1N1WDN6ZkxobWNUUlZsZlhiZEFtYnpPSDZmbjRJdGVidDQwWS1BQ0IxMUtFcWVuVHljZzhTWmc?oc=5",
+    "date": "21 déc.",
+    "pourquoi": "Cette modification administrative pourrait impacter la gestion et la trésorerie des structures d'investissement.",
+    "impact": "flat"
    },
    {
-    "titre": "Immobilier : construire coûte moins cher en 2025, mais les Français perdent 71 m² de terrain",
-    "resume": "Le coût de construction baisse en 2025, mais la surface des terrains acquis diminue de 71 m².",
-    "source": "Crédit News",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdU5MT28xaHNTamlsYzVwTzM5VU1UbFhtaFlYMlZCQmo4OUpLNkNtQzlTWTNlUmtaamhhVVJrMUMtZHo1b21RTXctQ1hSWm4tZkJLYlI4NUF6bkpjczEzaDFJSmNBcDl3ZzJJaHR5Z1RTNGExbzROTk4xZ2t3aXQ0ekFsNVl1ZmJLUzc5R2JsclVmbGNISlVMR0tOTWRLNW1RZkhxekVmSUtDcC1iNVpWNk9TS0xzTFlVTElGdElB?oc=5",
-    "date": "20 déc.",
-    "pourquoi": "Indique une densification et une possible baisse de la qualité de vie perçue, pouvant impacter la valeur à long terme des maisons individuelles neuves.",
+    "titre": "Terrain à bâtir frappé d'une interdiction de construire découverte après l'achat : faire indemniser l'omission de la servitude dans l'acte notarié",
+    "resume": "Un acheteur a obtenu réparation pour une servitude d'interdiction de construire non mentionnée dans l'acte notarié.",
+    "source": "Reda KOHEN",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWGJWU1lLZXVjblg1U3FJdUxIdFRyUUtNYmN5QURMSElCanQ5eTFWb3hBVlpHbkpjZ29QMkNjZ1BKR2FWaVZZNTk1TlB2b1NNNGRvVnR6cWYwRElQZFpCMjV2blZxNU1DamdzN2tCM2FrNlNfX3ZZc0RWYVZsMTZieExrV3V0Z05QNFZZVHQ0QjBmZjNWVFBkX29rRW9sMHhiTWszUVhONA?oc=5",
+    "date": "21 déc.",
+    "pourquoi": "Cela souligne l'importance de la vigilance juridique lors de l'achat de terrains et les recours possibles en cas d'omission.",
+    "impact": "flat"
+   },
+   {
+    "titre": "La vente digitale interactive, une autre façon de vendre et de gagner l’exclusivité",
+    "resume": "La vente digitale interactive se développe comme alternative pour obtenir des mandats exclusifs.",
+    "source": "Journal de l'Agence",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNFZ6MFlfdzRlUDBBU0hwQUdWTkJHVVh3ZjV0TkhCZnZiV0E3X1VOam1HVGFmdi1vUlJlLUpsd0ZJODM5TzBvZzgtS0tIbUJ6NU1sX0FmS1lYUlMxSm8tVFJzSUg0aVdDd2NqeWEyTzcwRGx4LU94czRkcnpHN3l3MzBQM2J4Ti15Z0FEV1dXNm5ERmRxRFBzYnFjT1VjTjY1YzhHX2dKSDA0RmlaODMzS2RqMmxVUElfRDlzRTBURQ?oc=5",
+    "date": "21 déc.",
+    "pourquoi": "Ce mode de vente pourrait modifier la liquidité et la fixation des prix sur certains segments de marché.",
     "impact": "flat"
    }
   ]
