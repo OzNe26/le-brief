@@ -1,21 +1,12 @@
 {
  "general": {
-  "updatedAt": "2026-12-23T17:34:13+00:00",
-  "resume": "L'actualité est marquée par le décès de l'acteur et réalisateur Clint Eastwood à l'âge de 96 ans. En France, les dates de l'élection présidentielle de 2027 ont été officiellement avancées aux 11 et 25 avril. Sur le plan technologique, la start-up française Mistral lance une nouvelle équipe de recherche scientifique en IA.",
+  "updatedAt": "2026-12-23T20:38:00+00:00",
+  "resume": "L'élection présidentielle française de 2027 est avancée d'une semaine pour éviter un télescopage avec les vacances scolaires. Le monde du cinéma pleure la disparition de l'acteur et réalisateur légendaire Clint Eastwood à l'âge de 96 ans. La start-up française Mistral AI lance une nouvelle équipe de recherche scientifique en misant sur l'ouverture.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Mort de Clint Eastwood : il était \"l'un des rares à Hollywood à avoir eu le courage d'afficher des idées conservatrices\", salue Donald Trump",
-    "resume": "Clint Eastwood, légende du cinéma américain connue pour ses rôles de cow-boy et ses films comme réalisateur, est décédé à 96 ans.",
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-[lestitres]",
-    "date": "23 déc.",
-    "impact": "flat",
-    "categorie": "Culture"
-   },
-   {
     "titre": "Présidentielle en 2027 : les dates avancées par l'Élysée",
-    "resume": "L'Élysée a annoncé que les deux tours de l'élection présidentielle de 2027 se tiendront finalement les 11 et 25 avril, une semaine plus tôt que prévu.",
+    "resume": "Les dates de l'élection présidentielle française de 2027 ont été officiellement avancées aux 11 et 25 avril prochains.",
     "source": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
     "date": "23 déc.",
@@ -23,17 +14,17 @@
     "categorie": "France"
    },
    {
-    "titre": "\"La science permet à l’humanité de rendre l’Univers intelligible \": face aux percées d'OpenAI et d'Anthropic en mathématiques, Mistral lance l'équipe Discovery, pour mettre ses IA de pointe entre les mains des chercheurs",
-    "resume": "La start-up française Mistral crée 'Mistral Discovery', une équipe de recherche scientifique sur l'intelligence artificielle qui se veut ouverte.",
-    "source": "BFMTV",
-    "url": "https://www.bfmtv.com/tech/intelligence-artificielle/la-science-permet-a-l-humanite-de-rendre-l-univers-intelligible-face-aux-percees-d-open-ai-et-d-anthropic-en-mathematiques-mistral-lance-l-equipe-discovery-pour-mettre-ses-ia-de-pointe-entre-les-mains-des-chercheurs_AV-202612230528.html",
+    "titre": "5 chefs-d’œuvre incontournables de Clint Eastwood à revoir en streaming",
+    "resume": "Le monument du cinéma américain Clint Eastwood est décédé à l'âge de 96 ans en Californie.",
+    "source": "Numerama",
+    "url": "https://www.numerama.com/pop-culture/2407459-5-chefs-doeuvre-incontournables-de-clint-eastwood-a-revoir-en-streaming.html",
     "date": "23 déc.",
     "impact": "flat",
-    "categorie": "Tech"
+    "categorie": "Culture"
    },
    {
     "titre": "Guerre en Ukraine: la Russie frappe Kiev à quelques heures de la trêve de Noël",
-    "resume": "La Russie a mené des frappes de missiles sur Kiev, provoquant des morts et des coupures de courant peu avant une trêve de Noël.",
+    "resume": "La Russie a mené de nouvelles frappes de missiles sur Kiev, provoquant des morts et des coupures de courant juste avant une trêve de Noël.",
     "source": "BFMTV",
     "url": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-la-russie-frappe-kiev-a-quelques-heures-de-la-treve-de-noel_VN-202612230518.html",
     "date": "23 déc.",
@@ -41,8 +32,17 @@
     "categorie": "Monde"
    },
    {
+    "titre": "\"La science permet à l’humanité de rendre l’Univers intelligible \": face aux percées d'OpenAI et d'Anthropic en mathématiques, Mistral lance l'équipe Discovery, pour mettre ses IA de pointe entre les mains des chercheurs",
+    "resume": "La start-up française Mistral AI crée l'équipe 'Discovery' pour ouvrir ses modèles d'intelligence artificielle aux chercheurs.",
+    "source": "BFMTV",
+    "url": "https://www.bfmtv.com/tech/intelligence-artificielle/la-science-permet-a-l-humanite-de-rendre-l-univers-intelligible-face-aux-percees-d-open-ai-et-d-anthropic-en-mathematiques-mistral-lance-l-equipe-discovery-pour-mettre-ses-ia-de-pointe-entre-les-mains-des-chercheurs_AV-202612230528.html",
+    "date": "23 déc.",
+    "impact": "flat",
+    "categorie": "Tech"
+   },
+   {
     "titre": "SpaceX se rapproche des fusées entièrement réutilisables",
-    "resume": "SpaceX a réussi à récupérer le deuxième étage de sa fusée Starship, marquant une étape importante vers des lanceurs entièrement réutilisables.",
+    "resume": "SpaceX a réussi pour la première fois à récupérer les deux étages de sa mégafusée Starship, progressant vers la réutilisabilité totale.",
     "source": "France 24",
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-spacex-se-rapproche-des-fus%C3%A9es-enti%C3%A8rement-r%C3%A9utilisables",
     "date": "23 déc.",
@@ -51,7 +51,7 @@
    },
    {
     "titre": "Les virements entre les banques seront bloqués entre le 25 et le 28 décembre puis entre le 1er et le 4 janvier",
-    "resume": "Les virements bancaires dans la zone euro seront interrompus pendant plusieurs jours autour de Noël et du Nouvel An en raison de la fermeture du système Target 2.",
+    "resume": "Les virements bancaires dans la zone euro seront interrompus pendant les fêtes de fin d'année en raison de la fermeture du système Target 2.",
     "source": "franceinfo",
     "url": "https://www.franceinfo.fr/economie/les-virements-entre-les-banques-seront-bloques-entre-le-25-et-le-28-decembre-puis-entre-le-1er-et-le-4-janvier_8341646.html#xtor=RSS-3-[lestitres]",
     "date": "23 déc.",
@@ -63,8 +63,8 @@
   "modele": "gemini-3.1-flash-live-preview"
  },
  "crypto": {
-  "updatedAt": "2026-12-23T17:34:13+00:00",
-  "resume": "Le Bitcoin a connu une forte volatilité, bondissant puis refluant suite à des publications d'Anthropic sur la sécurité face aux ordinateurs quantiques. Parallèlement, la Chine intensifie sa pression sur le minage en ciblant les fabricants d'équipements. En France, le secteur bancaire traditionnel s'ouvre aux cryptomonnaies avec l'arrivée de BoursoBank et Fortuneo.",
+  "updatedAt": "2026-12-23T20:38:00+00:00",
+  "resume": "Le Bitcoin a connu une forte volatilité, bondissant suite à des recherches d'Anthropic sur la menace quantique avant de se stabiliser sous les 50 000 dollars. En France, BoursoBank et Fortuneo sont désormais autorisées à proposer des services crypto, tandis que le fisc annonce l'ouverture d'un guichet de régularisation pour 2027. Par ailleurs, la Chine intensifie sa pression sur le minage en ciblant la production d'équipements.",
   "chiffres": [
    {
     "label": "Bitcoin (BTC)",
@@ -94,31 +94,31 @@
   "items": [
    {
     "titre": "Anthropic se penche sur la protection de Bitcoin face au quantique, le BTC bondit de plus de 8 %",
-    "resume": "Le cours du Bitcoin a bondi de plus de 8 % pour dépasser les 49 000 dollars après la publication de recherches d'Anthropic sur la menace quantique, avant de retomber vers 47 000 dollars.",
+    "resume": "Le cours du Bitcoin a grimpé de plus de 8 % après la publication de recherches d'Anthropic sur la résistance à l'informatique quantique, avant de reperdre une partie de ses gains.",
     "source": "Cryptoast",
     "url": "https://cryptoast.fr/anthropic-protection-bitcoin-quantique-btc-bondit/",
+    "date": "23 déc.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "BoursoBank et Arkéa Direct Bank (Fortuneo) peuvent désormais proposer des services crypto - Presse-citron",
+    "resume": "Les banques en ligne BoursoBank et Fortuneo ont obtenu l'autorisation de proposer des services liés aux cryptomonnaies à leurs clients.",
+    "source": "Presse-citron",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONkt3bTlIOUI1VUtXNU5odGEzREEwWTFTdkZOSnpOeHhsOE85RTM3TnR1b2xpN1VHQzNWRE5mWjRvNURlZS01d2NBUldjS2pEUzJIc1BVdk1BSzhjWE5XZmxnemxBdFZrdDNzalFrOC1ueVl5SDJsQ0tWUGZRbXJrTnd5eklKbTVmaHIzcnpHdU1waGI3N2JKMDZwcjBrd3hzbFVXVTZGNEhhUU0wNzdwV05sUnNyV1NvMlE?oc=5",
     "date": "23 déc.",
     "impact": "flat"
    },
    {
     "titre": "Minage de Bitcoin : La Chine passe à la vitesse supérieure et vise toute la chaîne d’approvisionnement",
-    "resume": "La Chine renforce sa politique anti-crypto en envisageant d'interdire la fabrication et le stockage d'équipements de minage de Bitcoin.",
+    "resume": "La Chine envisage d'interdire la fabrication et le stockage d'équipements de minage, ciblant ainsi la chaîne d'approvisionnement du secteur.",
     "source": "Cointribune",
     "url": "https://www.cointribune.com/minage-de-bitcoin-la-chine-passe-a-la-vitesse-superieure-et-vise-toute-la-chaine-dapprovisionnement/",
     "date": "23 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "BoursoBank et Arkéa Direct Bank (Fortuneo) peuvent désormais proposer des services crypto - Presse-citron",
-    "resume": "BoursoBank et Fortuneo sont désormais autorisées à proposer des services liés aux crypto-actifs en France.",
-    "source": "Presse-citron",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONkt3bTlIOUI1VUtXNU5odGEzREEwWTFTdkZOSnpOeHhsOE85RTM3TnR1b2xpN1VHQzNWRE5mWjRvNURlZS01d2NBUldjS2pEUzJIc1BVdk1BSzhjWE5XZmxnemxBdFZrdDNzalFrOC1ueVl5SDJsQ0tWUGZRbXJrTnd5eklKbTVmaHIzcnpHdU1waGI3N2JKMDZwcjBrd3hzbFVXVTZGNEhhUU0wNzdwV05sUnNyV1NvMlE?oc=5",
-    "date": "23 déc.",
-    "impact": "hausse"
-   },
-   {
     "titre": "Les cryptos qui montent le plus aujourd'hui : Zcash, Monad et Starknet en tête",
-    "resume": "Zcash, Monad et Starknet se distinguent aujourd'hui en affichant les plus fortes hausses du marché.",
+    "resume": "Zcash, Monad et Starknet se distinguent aujourd'hui en affichant les plus fortes hausses du marché des altcoins.",
     "source": "investx.fr",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xLUl3cG5OTll0ZzFIQk94Q0NaWXhyYVQwN1FMU3JCdEg1UTU4LWN2VUxCbHFjdXZ2UjYycjBaSE1JVmRkNi1jMi1oNkt6NW9pazFoVjkxMkx0czBSNnNBNUNqcFNUZ2IwR29YQQ?oc=5",
     "date": "23 déc.",
@@ -126,65 +126,56 @@
    },
    {
     "titre": "Paribu piraté: 13,6 M$ volés du « hot wallet » de la crypto-bourse turque",
-    "resume": "La plateforme turque Paribu a subi un piratage entraînant le vol de 13,6 millions de dollars en crypto-actifs.",
+    "resume": "La plateforme d'échange turque Paribu a subi un piratage entraînant le vol de 13,6 millions de dollars depuis son portefeuille chaud.",
     "source": "Bitcoin News",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2lVRERZSDNkUHNxN2d3Z0J3MU9FQ2pjYWxHTElZcTBRNk9iUGtKVUJuZFItZ0JtZkl2MGlJWE5na0Rpd0VrUTR2cHhpWno3NFkweGNhczNIOGswOXIxVGZxQ19LQmE1X2FPdi1kdFBOMkNzU0JZeXRlU0Z4MVNWdmlTdUlaQ01ReFVGZVFZLXM4NTJpa3cxVjR0Z2N1MFRXbjhwbU0zd2w?oc=5",
     "date": "23 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "Comptes à l'étranger, crypto-actifs : le fisc ouvre un guichet de régularisation dès le 1er janvier 2027",
-    "resume": "Le fisc français ouvrira un guichet de régularisation pour les avoirs à l'étranger et les crypto-actifs à partir de janvier 2027.",
-    "source": "MoneyVox",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUHBaWTFSelZNTTNzek1ndl9nbHRNTnVaNmhLLU1HRnlRUjBqdDF6QTVObVcyRERyRDU3UURjQmt5VWxOemQ3QjVRQjlLYWNITkRXZzl1bzRvTFh2SmpwX2t6aUN6bmxkQnUyUGRtem5uM0s4ZEJuXzJlTHExTURZQ3hnajNFNW4xc2Z3aUVxbUFnVlA2WWJyZHhtZGlxWDVWOER3T1J3cVFFdG9pQWk4SFRweF9aemk5RmRMOGRhQXh1T2FnSWc5NVhaWEZhNXNPM2p6RDcwTUhZLXR6b01jSw?oc=5",
+    "titre": "Cours Ethereum aujourd'hui, 23 décembre 2026 : l'ETH a bondi à 1 579 $, mais pourquoi 32,5 M$ de sorties des ETF ?",
+    "resume": "Malgré une hausse de son cours à 1 579 dollars, l'Ethereum enregistre d'importantes sorties de capitaux de ses ETF, totalisant 32,5 millions de dollars.",
+    "source": "Admirals",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnFhVVpEajZ1RnZvZ1p5V0VOT3FXcmw3dG4zd1lEZllQR214VENPZUwyeTh0dEdnYVBzazdqd0l0QlBDVGxwQm43N1NFdGx1RFVQSUg1VGNqb2NXMXZqalRtdUV3LWxTcTZtVmxVcFNNdmV6WWFCQXJQZVdHTGtjR0t1ZlItSXhaalJYWTFZbkoybjhWX2VTUGJVNmNINGZW?oc=5",
     "date": "23 déc.",
-    "impact": "flat"
+    "impact": "baisse"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Cours Ethereum aujourd'hui, 23 décembre 2026 : l'ETH a bondi à 1 579 $, mais pourquoi 32,5 M$ de sorties des ETF ?",
-    "resume": "Malgré une hausse du cours de l'Ethereum à 1 579 dollars, les ETF ETH ont enregistré 32,5 millions de dollars de sorties.",
-    "source": "Admirals",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnFhVVpEajZ1RnZvZ1p5V0VOT3FXcmw3dG4zd1lEZllQR214VENPZUwyeTh0dEdnYVBzazdqd0l0QlBDVGxwQm43N1NFdGx1RFVQSUg1VGNqb2NXMXZqalRtdUV3LWxTcTZtVmxVcFNNdmV6WWFCQXJQZVdHTGtjR0t1ZlItSXhaalJYWTFZbkoybjhWX2VTUGJVNmNINGZW?oc=5",
+    "titre": "Comptes à l'étranger, crypto-actifs : le fisc ouvre un guichet de régularisation dès le 1er janvier 2027",
+    "resume": "Le fisc français ouvrira un guichet de régularisation pour les crypto-actifs détenus à l'étranger à partir du 1er janvier 2027.",
+    "source": "MoneyVox",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUHBaWTFSelZNTTNzek1ndl9nbHRNTnVaNmhLLU1HRnlRUjBqdDF6QTVObVcyRERyRDU3UURjQmt5VWxOemQ3QjVRQjlLYWNITkRXZzl1bzRvTFh2SmpwX2t6aUN6bmxkQnUyUGRtem5uM0s4ZEJuXzJlTHExTURZQ3hnajNFNW4xc2Z3aUVxbUFnVlA2WWJyZHhtZGlxWDVWOER3T1J3cVFFdG9pQWk4SFRweF9aemk5RmRMOGRhQXh1T2FnSWc5NVhaWEZhNXNPM2p6RDcwTUhZLXR6b01jSw?oc=5",
     "date": "23 déc.",
-    "pourquoi": "Cela indique une possible divergence entre le prix spot et le sentiment des investisseurs institutionnels sur Ethereum.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Strategy en faillite ? « Il est probable que les créanciers demandent le remboursement en cash »",
-    "resume": "Les créanciers de Strategy pourraient demander un remboursement en numéraire dès septembre 2027 en raison de la baisse de l'action.",
-    "source": "Cryptoast",
-    "url": "https://cryptoast.fr/bitcoin-strategy-peut-faire-faillite/",
-    "date": "23 déc.",
-    "pourquoi": "Cette situation pourrait forcer l'entreprise à vendre massivement ses Bitcoins, impactant potentiellement le marché.",
-    "impact": "baisse"
+    "pourquoi": "Cette mesure pourrait inciter de nombreux investisseurs français à déclarer leurs avoirs, influençant la transparence fiscale du secteur.",
+    "impact": "flat"
    },
    {
     "titre": "L'ETF XRP plonge de 82 % et prévoit un regroupement d'actions 1:10",
-    "resume": "L'ETF XRP a chuté de 82 % et prévoit un regroupement d'actions pour remonter son cours.",
+    "resume": "L'ETF XRP a chuté de 82 % et prévoit un regroupement d'actions à un ratio de 1 pour 10.",
     "source": "Bitcoin News",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNDhiVFdYcmFockJCVlpVRFB2YWNfNHN2ZHRRWUF2Z1JCclNfXzd4b05ST043RFptMXl3MGtvX21DZDFTTkE1UGlYS0M5VWhUeU1qT1JhcnVuV1NFYncxdktfaGx4MXV2WEFqOFp1OVI2VzVSTWZUTHFNUlA1bzA1S0lQR1loQXVtcDJVNlRjLURqaWxDajhxNTA5YUZJV2M?oc=5",
     "date": "23 déc.",
-    "pourquoi": "Ce signal montre un désintérêt massif ou une perte de confiance spécifique dans ce produit indiciel lié au XRP.",
+    "pourquoi": "Ce mouvement indique une désaffection massive des investisseurs institutionnels pour ce produit spécifique lié au XRP.",
     "impact": "baisse"
    },
    {
     "titre": "Les ETF Hyperliquid n’avaient pas connu une telle série d’achats depuis leur lancement",
-    "resume": "Les ETF Hyperliquid (HYPE) ont attiré des capitaux pour la septième séance consécutive, à contre-courant des ETF Bitcoin.",
+    "resume": "Les ETF Hyperliquid (HYPE) enregistrent leur plus longue série d'entrées de capitaux depuis juin, contrairement aux ETF Bitcoin.",
     "source": "BeInCrypto FR",
     "url": "https://fr.beincrypto.com/hyperliquid-etfs-plus-longue-entree-juin/",
     "date": "23 déc.",
-    "pourquoi": "Cela dénote un intérêt croissant pour cet altcoin spécifique au détriment des leaders du marché.",
+    "pourquoi": "Cela montre un intérêt croissant pour des produits d'investissement alternatifs au détriment des leaders du marché.",
     "impact": "hausse"
    }
   ]
  },
  "actions": {
-  "updatedAt": "2026-12-23T17:34:13+00:00",
-  "resume": "La Bourse de Paris a poursuivi sa hausse, franchissant le cap des 8 300 points juste avant Noël. À Wall Street, la tendance est plus mitigée après la publication de l'indice d'inflation PCE, qui reste élevé et conforte l'idée de futures hausses de taux par la Fed. Les investisseurs américains hésitent entre le recul des grandes valeurs technologiques et la progression des secteurs défensifs.",
+  "updatedAt": "2026-12-23T20:38:00+00:00",
+  "resume": "Le CAC 40 poursuit sa progression et enchaîne une cinquième séance de hausse consécutive, se rapprochant des 8 400 points avant Noël. À Wall Street, la tendance est plus hésitante, les investisseurs réagissant à des données d'inflation PCE conformes aux attentes mais alimentant les perspectives de hausse de taux. L'inflation américaine privilégiée par la Fed s'est maintenue à 3,8 % en novembre.",
   "chiffres": [
    {
     "label": "Nvidia (NVDA)",
@@ -213,32 +204,40 @@
   ],
   "items": [
    {
-    "titre": "Le Cac 40 s'offre les 8.300 points juste avant Noël",
-    "resume": "Le CAC 40 continue sur sa lancée et dépasse les 8 300 points à l'approche des fêtes.",
-    "source": "Investir Les Echos",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdUxBRy1LUlhSanNFU1RSdV9YbzNWQW1pRUh3XzFsRHlVdmxGOFhNM0xQUldnWlRjYnRSTmNyN1daNVRyRl9faXJ4dS1qQlVZc0lCdTBxWTFMSUxjaDhCbDI3c0dHSUFhMVN6VjdOd2N1UEJoUEV2Tl90UERTeUl3azUzQUpVTk5CZTNxN3VHMW9XZ2RQeGE3cmRyZllfWlBLbGFuYzVuZ3N0dktqTUxSejlORmkwYV96alZ3SA?oc=5",
+    "titre": "CAC 40 : Alors que les prix du pétrole chutent, le CAC 40 poursuit son ascension vers les 8.400 points",
+    "resume": "La Bourse de Paris continue de grimper, portée par la baisse des prix du pétrole, et vise désormais le seuil des 8 400 points.",
+    "source": "BFM Bourse",
+    "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-les-prix-du-petrole-chutent-le-cac-40-poursuit-son-ascension-vers-les-8400-points-1176228.html",
     "date": "23 déc.",
     "impact": "hausse"
    },
    {
     "titre": "États-Unis : L’indicateur d’inflation privilégié par la Fed reste à 3,8 % en novembre, au-dessus des prévisions",
-    "resume": "L'indice d'inflation PCE, très suivi par la Fed, s'est établi à 3,8 % en novembre, dépassant les attentes.",
+    "resume": "L'indice des prix PCE, mesure d'inflation favorite de la Fed, s'est établi à 3,8 % en novembre, un niveau légèrement supérieur aux prévisions.",
     "source": "Anadolu Ajansı",
     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEpmR2I5S2Y0MkNZZlpTNWJIbloxVVZqaDBTS292a1QtRDBnNHVON0xsNlZtRDY4STlfb3kzdFJzZmhaNndWT2xkVFNadWFHeWx6VWYyTlp2Rlc1TXBmYVBFOURuMVphTTZUakxFZzYxVjU3NENwUmxOdTNwSlQxUkw4VjM5NzB6alZnQV9sWGNCelI2NmZZN1U5RVJzcGVIUTRvRjZHWHdPQjN2ZFlUeDRpWXV6a3hVZU9DcDFZLXZCdnNMSUFVc1dqVXMzYjN2VFNpRm5Rdk9LZEFFZnVkZVNvU29lZEJCR2ZzZC1pTGxTNDNvekFMbFVvWU9WN28?oc=5",
-    "date": "23 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Wall Street en dents de scie, pénalisée par le recul des méga-capitalisations mais soutenue par les valeurs défensives ; les anticipations de hausses de taux restent intactes",
-    "resume": "Wall Street évolue sans direction claire, pénalisée par les méga-capitalisations mais soutenue par les valeurs défensives.",
-    "source": "Zonebourse Suisse",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObHB2OFFTdWR5dzczTUxvVGVFM2d6aEdxX0s2cno4OFUyLVhwcDVYM1JKdVRHcFljUzlrSmEzazlmRnZ0ZkxoUjcyRVFmVV92dkVQTVhYUGxKMXVHLXU5Ri1fRDVsYk51MkZYVGgtSVJNS3FvNXlLUVZqZkJrWnBDTG5LeVVYV1l3SHFKcTQyVHRZOVRjb0tndWNSbHRyeGdKTkhGMmlSTEh5TkEyWEJ4QThQc0dadDFZUjB3SGtnSVNuSW5Mb1laUEFmRHBxWDg1QWlabS0tdm1fQU5FNmRZQnA5TW5JcTVjQ0xxWkJHaw?oc=5",
     "date": "23 déc.",
     "impact": "flat"
    },
    {
+    "titre": "L'inflation américaine conforte les anticipations de hausses des taux de la Fed, le Cac 40 n'en a cure",
+    "resume": "Malgré la confirmation de la pression inflationniste aux États-Unis qui pourrait pousser la Fed à agir, le marché parisien ignore ces craintes.",
+    "source": "Investir Les Echos",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcTNHNmJCRlFsUVY0WHdJVElFRFpYaWpEMjRqOGF1YTQtemZPMXZpdHhOa2lCZzZSTjA0RDJTWktWbmpFVERSUzBOdWZtYm5WaGk1RnFFdE1OM2xrTEZQTWNxY2VYcl9yY3F6aElfT01la2stZHpBZXZ3bVZhTS1rY3RfS2FRTlhfTW5uQk9zZTlUMm4tcEx1SE5tOExRVGJ1VHV2bF90cTM4a3F3LW9PZ3dFdVdQOWVhdDVIb1BDclJyS3Z4M1gtTzhTc1B1NFFzenM1S0MwejhyN1RTRjlDbjlaZw?oc=5",
+    "date": "23 déc.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "Wall Street en dents de scie, pénalisée par le recul des méga-capitalisations mais soutenue par les valeurs défensives ; les anticipations de hausses de taux restent intactes",
+    "resume": "Les grandes capitalisations technologiques américaines pèsent sur Wall Street, tandis que les secteurs défensifs limitent le repli.",
+    "source": "Zonebourse Suisse",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObHB2OFFTdWR5dzczTUxvVGVFM2d6aEdxX0s2cno4OFUyLVhwcDVYM1JKdVRHcFljUzlrSmEzazlmRnZ0ZkxoUjcyRVFmVV92dkVQTVhYUGxKMXVHLXU5Ri1fRDVsYk51MkZYVGgtSVJNS3FvNXlLUVZqZkJrWnBDTG5LeVVYV1l3SHFKcTQyVHRZOVRjb0tndWNSbHRyeGdKTkhGMmlSTEh5TkEyWEJ4QThQc0dadDFZUjB3SGtnSVNuSW5Mb1laUEFmRHBxWDg1QWlabS0tdm1fQU5FNmRZQnA5TW5JcTVjQ0xxWkJHaw?oc=5",
+    "date": "23 déc.",
+    "impact": "baisse"
+   },
+   {
     "titre": "STELLANTIS : Un analyste de plus conseille de vendre l'action Stellantis (-68% en 2026), Alphavalue voit le titre chuter de plus de 30%",
-    "resume": "L'action Stellantis est sous pression après qu'un analyste a recommandé de vendre le titre, anticipant une chute importante.",
+    "resume": "L'action Stellantis est sous pression après qu'un analyste a recommandé de vendre le titre, anticipant une chute de plus de 30 %.",
     "source": "BFM Bourse",
     "url": "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-un-analyste-de-plus-conseille-de-vendre-l-action-stellantis-68-en-2026-alphavalue-voit-le-titre-chuter-de-plus-de-30-1176229.html",
     "date": "23 déc.",
@@ -246,19 +245,11 @@
    },
    {
     "titre": "L'action KB Home chute alors que le constructeur de maisons prévoit des revenus inférieurs aux attentes de Wall Street.",
-    "resume": "Le titre KB Home baisse suite à des prévisions de revenus décevantes pour le constructeur de maisons.",
+    "resume": "Le constructeur de maisons KB Home voit son action chuter suite à des prévisions de revenus décevantes pour le premier trimestre.",
     "source": "Quartz en Français",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qZnVyck9nNUg5cm83NFpuZDA0dWR2SXZ0aF9XTXlva1ZXdl9RUWNzRjlwLW44NGNOQ0JjdjlTTW5oRFhsaEdILWlZVXNEMlRpQm5YODFUNjFpUG50UnZheDIwTUVRWDRiYUctejR6ZVN0NmlhOXFaTw?oc=5",
     "date": "23 déc.",
     "impact": "baisse"
-   },
-   {
-    "titre": "SMCP : Malgré la morosité de la consommation en France, TP ICAP Midcap juge le redressement du propriétaire de Sandro et Maje toujours en bonne voie, l'action grimpe",
-    "resume": "L'action SMCP grimpe, portée par l'optimisme d'un analyste sur le redressement de l'entreprise malgré un contexte de consommation difficile.",
-    "source": "BFM Bourse",
-    "url": "https://www.tradingsat.com/smcp-FR0013214145/actualites/smcp-malgre-la-morosite-de-la-consommation-en-france-tp-icap-midcap-juge-le-redressement-du-proprietaire-de-sandro-et-maje-toujours-en-bonne-voie-l-action-grimpe-1176220.html",
-    "date": "23 déc.",
-    "impact": "hausse"
    }
   ],
   "par": "ia",
@@ -270,8 +261,8 @@
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/stock-market-news/santa-lucia-en-discussions-pour-racheter-medvida-partners-a-elliott-3745506",
     "date": "23 déc.",
-    "pourquoi": "Cette opération pourrait signaler du mouvement dans le secteur européen de l'assurance et de la gestion d'actifs.",
-    "impact": "flat"
+    "pourquoi": "Cette opération pourrait dynamiser le secteur européen de l'assurance et des fusions-acquisitions.",
+    "impact": "hausse"
    },
    {
     "titre": "La fabrication du Ruconest de Pharming reste suspendue, mise à jour attendue mi-janvier",
@@ -279,45 +270,37 @@
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/company-news/la-fabrication-du-ruconest-de-pharming-reste-suspendue-mise-a-jour-attendue-mijanvier-93CH-3745501",
     "date": "23 déc.",
-    "pourquoi": "Le secteur biotechnologique est sensible à ces interruptions ; l'action Pharming est à surveiller à l'approche de la mise à jour.",
+    "pourquoi": "Le titre de la biotech Pharming est à surveiller, car l'arrêt prolongé de la production pourrait impacter ses revenus.",
     "impact": "baisse"
    },
    {
     "titre": "Churchill Downs cède deux casinos pour 940 millions $ afin de réduire sa dette",
-    "resume": "Churchill Downs vend deux casinos pour 940 millions de dollars afin de réduire sa dette.",
+    "resume": "Churchill Downs vend deux casinos pour 940 millions de dollars afin de se désendetter.",
     "source": "Investing.com FR",
     "url": "https://fr.investing.com/news/company-news/churchill-downs-cede-deux-casinos-pour-940-millions--afin-de-reduire-sa-dette-93CH-3745477",
     "date": "23 déc.",
-    "pourquoi": "Une stratégie de désendettement peut améliorer la santé financière de l'entreprise de jeux et loisirs à long terme.",
+    "pourquoi": "Cette stratégie de réduction de la dette pourrait améliorer la santé financière de l'entreprise de jeux et divertissements.",
     "impact": "hausse"
    },
    {
-    "titre": "Élu meilleur DG de 2025, il a perdu cette année plus de 4 millions d'euros en misant sur sa propre entreprise… Le patron de Rheinmetall a pris de plein fouet le plongeon de 48% en Bourse du groupe de défense",
-    "resume": "Le patron de Rheinmetall a perdu plus de 4 millions d'euros en investissant dans sa propre entreprise, dont le titre a chuté de 48%.",
+    "titre": "SMCP : Malgré la morosité de la consommation en France, TP ICAP Midcap juge le redressement du propriétaire de Sandro et Maje toujours en bonne voie, l'action grimpe",
+    "resume": "L'action SMCP monte, un analyste jugeant son redressement en bonne voie malgré la faible consommation.",
     "source": "BFM Bourse",
-    "url": "https://www.tradingsat.com/actualites/informations-societes/elu-meilleur-dg-de-2025-il-a-perdu-cette-annee-plus-de-4-millions-d-euros-en-misant-sur-sa-propre-entreprise-le-patron-de-rheinmetall-a-pris-de-plein-fouet-le-plongeon-de-48-en-bourse-du-groupe-de-defense-1176208.html",
+    "url": "https://www.tradingsat.com/smcp-FR0013214145/actualites/smcp-malgre-la-morosite-de-la-consommation-en-france-tp-icap-midcap-juge-le-redressement-du-proprietaire-de-sandro-et-maje-toujours-en-bonne-voie-l-action-grimpe-1176220.html",
     "date": "23 déc.",
-    "pourquoi": "Cela illustre les risques sectoriels de la défense et montre que même les dirigeants peuvent subir de lourdes pertes.",
-    "impact": "baisse"
+    "pourquoi": "Cela signale un potentiel rebond pour le secteur du luxe accessible si la restructuration porte ses fruits.",
+    "impact": "hausse"
    }
   ]
  },
  "immo": {
-  "updatedAt": "2026-12-23T17:34:13+00:00",
-  "resume": "Le budget 2027 acte des changements fiscaux pour les loueurs en meublé non professionnels et les propriétaires, tandis que le marché immobilier français montre des signes de ralentissement avec des prix en baisse dans plusieurs localités. Les taux d'intérêt pourraient continuer de grimper suite aux décisions de la BCE, impactant le budget des acheteurs. Le secteur des SCPI est contrasté, marqué par des baisses de prix de parts pour certaines et une hausse pour d'autres.",
+  "updatedAt": "2026-12-23T20:38:00+00:00",
+  "resume": "Le budget 2027 acte des changements fiscaux pour les loueurs en meublé non professionnels et les propriétaires, tandis que la BCE augmente ses taux, impactant le pouvoir d'achat immobilier. Le marché du neuf montre des signes de ralentissement avec des prix de construction en baisse et des projets locaux. Le secteur des SCPI et du crowdfunding connaît des difficultés avec des baisses de prix de parts et des retards de paiement.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Budget 2027 adopté : ce qui attend propriétaires, acheteurs et locataires",
-    "resume": "Le budget 2027 a été adopté, introduisant des modifications fiscales pour les propriétaires, acheteurs et locataires.",
-    "source": "SeLoger",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT0RBYTRnbGVTWHBXdlQtblY1Q3lHUHhrN0FjcE90SzF1Z2IwaTgxNjBWd2x3ZG13aDZEVDN3QjNPekpnWWluTmlyWXZaU0x6TEdZZVdnNEZTLXNpWnN3LTh2S3FDSFNPSmpYQkFHYmNURFB5cmVLQXk3LWZkUHNpeVBoT3RxWThZSjJlSVpRZVNaWFAyS2NCRVUyenhuNXF2WDJMd3NWal80clZ3bGZsVUM0TTBTQ0xZMENGLVpGTno?oc=5",
-    "date": "23 déc.",
-    "impact": "flat"
-   },
-   {
     "titre": "Immobilier 2027 : taux vers 4,30 %, prix en baisse... les vendeurs sous pression",
-    "resume": "Les prévisions pour 2027 annoncent des taux de crédit autour de 4,30 % et une poursuite de la baisse des prix immobiliers.",
+    "resume": "Les prévisions pour 2027 annoncent des taux de crédit autour de 4,30 % et une baisse continue des prix, mettant la pression sur les vendeurs.",
     "source": "PAP",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYXV1WXlqMVdhSnJmV0tGSS1IOE11WkJXZUU1RWNCSVVWbEpMZ0tsWTdOcFZMTXhaZHpGOEdySzJ5SlB5OGN0Z2Q2czN3OE01S0Itb3Q5S2toTU5pZFBuelY5cWhFVkszajExN2hkTFhxZmpnaVNtT1lidXdGQjM3RGQxQVA4bVhuWDRMMFJfUDFQSEpWRWdoMzhmY1IxY2ZvME96cFR4OGZfb3N0?oc=5",
     "date": "23 déc.",
@@ -325,23 +308,23 @@
    },
    {
     "titre": "Immobilier : le budget 2027 ne fait pas de cadeaux aux loueurs de meublés non professionnels",
-    "resume": "La nouvelle loi de finances durcit la fiscalité applicable aux loueurs de meublés non professionnels (LMNP).",
+    "resume": "Le budget 2027 durcit la fiscalité pour les loueurs de meublés non professionnels (LMNP).",
     "source": "Batiactu",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTHJ6TWpWcEpUM2NEZm9IV0duellFY0ZRd1lYQkNOR3RramhRXzBDZVNoOVcyaTF6cXlROHdpdEFSMzlJUG04T3JwNEJZNENNaUlocTR5VHo5a0cyZWZlSjhETXpTUFJtLV9ET2ZrNXNzV3pZTE1WNjJmZmVDM3kyM1IyZ1ZocV9fN2Y1dWItd3Y3dGZSeEpQOW1kRQ?oc=5",
     "date": "23 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "SCPI : nouvelle vague de baisse du prix des parts chez Sofidy, Immorente, Sofiboutique, Sofipierre et Efimmo 1 concernées",
-    "resume": "Plusieurs SCPI gérées par Sofidy, dont Immorente et Efimmo 1, subissent une nouvelle baisse du prix de leurs parts.",
-    "source": "FranceTransactions.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHo2dFprWlhqU1JfeDVXMTYzUlZuV0Y3SUxCWld3MGY4cWdZcjVqNkxuRGZ3dUtyZHdKS3JpMkxaQjNUdzFNanpnVmRnRkRzcHpxelE2N2ZBbW43U3VtWGNOTVVrcUFnODJXa2Y5S1NkYVlvLVVlRTB1MmUzTlBNemlEY2pBbG5wakEwdlJkLWp6T09CV05vdDQtTEdiUlRXZC1VbEx5SUg?oc=5",
+    "titre": "SCPI Eurovalys : le prix de la part chute de 14,6 %, les demandes de retrait s'accumulent",
+    "resume": "La SCPI Eurovalys voit le prix de sa part chuter de 14,6 % face à l'accumulation des demandes de retrait.",
+    "source": "Idéal Investisseur",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM2tfY29JMW1LdlRjVXVDcU1YWUZNcFJSM2dsLUExcTBlMjJaZFRia3BuRGw5NUVWRXFGZHdlb25hMEttTF91YzVDUHRaVkZ4cVlOeXdJUDBVLS1vSV95SlFNZnd6Y0RGZFZzTEJrVFE5TWp5NDRXQV9aRVJhbWxXZUx0SUV4eUd2eF8zSzlCbHplRk14UDZxWnpxUWxwUXprRG5UNTBfeFBKY1BNdVdXelRxQlo3VG1BcGRrbUNQZ1BOWE84WExLaVM2OUJ5LXBxUTh3dg?oc=5",
     "date": "23 déc.",
     "impact": "baisse"
    },
    {
     "titre": "Plus de 40 % de l'argent prêté en 2024 en crowdfunding immobilier est en retard, reporté ou en procédure",
-    "resume": "Le crowdfunding immobilier affiche des difficultés importantes, avec plus de 40 % des fonds prêtés en 2024 subissant des retards ou procédures.",
+    "resume": "Plus de 40 % des fonds prêtés en crowdfunding immobilier en 2024 subissent des retards ou des procédures.",
     "source": "JeChange",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkxFcTVIZjBUVENNUWNaZ0NXcEhLakJVckw2bzZWeGZ0bjcxNlB0ZWhyM2poZGViRkRqX2tyb2ZwenluQVd4aEQ5UDhlZDlqRUZkUDhKZXRTam50LXUwMk0yeTNDOWZaOVNBb1NHbjdZcWVrc1pacFM4YkU0b2pHckw2NURLUEI1T0VScjkwQzgyQk9ieTZXa19RdmpTXzdVSXNYSExLeUtFRmhQdWpNUmEwODBlOUVoZF9KNg?oc=5",
     "date": "23 déc.",
@@ -349,41 +332,49 @@
    },
    {
     "titre": "DPE : 300 000 logements sortiront du statut de passoire thermique au 1er janvier 2027, sans aucuns travaux",
-    "resume": "Une modification technique du DPE permettra à 300 000 logements de ne plus être considérés comme des passoires thermiques au 1er janvier 2027 sans travaux.",
+    "resume": "Au 1er janvier 2027, 300 000 logements perdront leur statut de passoire thermique grâce à une modification du DPE, sans travaux.",
     "source": "FranceTransactions.com",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTnZDTThobktqcV9wRUFzR1hLQ2ktRWVOWDNKNHk1SV9LMWZMckhpRXVyV3JyaWxfblJhcFd1VXVEbTVfYU9FaDJXRnRIOU1ZbnRaZFFBZWVTMHU0N2czQTZ0cUdGODJDRnB5U0dTR1ZhY1RHTTVtWEpiaTRVRWplaHdkcw?oc=5",
     "date": "23 déc.",
     "impact": "hausse"
+   },
+   {
+    "titre": "Construction : le coût moyen d'une maison neuve recule légèrement en 2025",
+    "resume": "Le coût moyen de construction d'une maison neuve devrait légèrement reculer en 2025.",
+    "source": "Empruntis",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZF8zTy1ncU9YODVBWGdlTEZHMnA2Y1k1b1lLaWY3d0tOVWZjVXd6Q2xJV0QzRFlQclFSbVZtMnVKcS0zeU5HMjJaRVVCeDVMSjdWTlFVNUM0WFBxaXNnbmk5Skduc0VEd2JLY0poRDNyOFVKU2cwYXR0S3A2WmdncFA4VzNLaEpKYlNrcTV2cFRqeGExREVadTdpU043NEFFWTFBUVNVMFJwYW9MZ3Q3dEpfSzM0LTVYRjJ3Z095c2hkUQ?oc=5",
+    "date": "23 déc.",
+    "impact": "baisse"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "SCPI Eurovalys : le prix de la part chute de 14,6 %, les demandes de retrait s'accumulent",
-    "resume": "La SCPI Eurovalys voit le prix de sa part chuter de 14,6 % face à l'accumulation des demandes de retrait.",
-    "source": "Idéal Investisseur",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM2tfY29JMW1LdlRjVXVDcU1YWUZNcFJSM2dsLUExcTBlMjJaZFRia3BuRGw5NUVWRXFGZHdlb25hMEttTF91YzVDUHRaVkZ4cVlOeXdJUDBVLS1vSV95SlFNZnd6Y0RGZFZzTEJrVFE5TWp5NDRXQV9aRVJhbWxXZUx0SUV4eUd2eF8zSzlCbHplRk14UDZxWnpxUWxwUXprRG5UNTBfeFBKY1BNdVdXelRxQlo3VG1BcGRrbUNQZ1BOWE84WExLaVM2OUJ5LXBxUTh3dg?oc=5",
+    "titre": "Sociétés à prépondérance immobilière : une réforme passée inaperçue aux conséquences majeures",
+    "resume": "Une réforme discrète touche les sociétés à prépondérance immobilière.",
+    "source": "Investir Les Echos",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcWZndklHbk5hY3Z4Sko2Qkp4RTZYMEt3UWhHTGRtTTY1WlNKcHRMVXM4RDBSUkxwbWpnUHFaMDM2QW51RDB0a25lRS1rUjhieVEyUWlLN3FybDRyQ19ocm9NZy1zNnFoX2NhX01KMVk0T0NVR2dqZWRGaU5rNkt2RWNMUnlIbkJneHpkLVBkVGhXRkQ4Z280QnVKRFUyYnZLWlBQSGdOTmg5SEdiMkNFX0ZqcG9KS1F5UzF4bHVjamhzOVhwbDlGV3FlZE9waEFvU1Q2MFRQeVQzelV6R0JySEVXSDU?oc=5",
     "date": "23 déc.",
-    "pourquoi": "Signe de tensions sur la liquidité et la valorisation des actifs de bureaux allemands détenus par cette SCPI. À surveiller pour les investisseurs diversifiés.",
+    "pourquoi": "Cela pourrait impacter la structuration et la fiscalité des investissements via ces sociétés. À surveiller pour les gros patrimoines.",
+    "impact": "flat"
+   },
+   {
+    "titre": "Jusqu'à 25 % de décote pour les logements classés G au DPE",
+    "resume": "Les logements classés G au DPE subissent une décote pouvant atteindre 25 %.",
+    "source": "Club Patrimoine",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fQTJqTENpTjNwY0VLVnFNWmNzR1dBaW5zemNOaW92ZWRQQnNxOU5RT0RaaVQxMzUxQTNwSmNLZkxDTnh6NnRJWXBrWm5CWlB2Mml5WVFOVm4yX0Y0S2YyTzNfVFpjblRHUEJ2LXZxcHAyYS1BMUtJ?oc=5",
+    "date": "23 déc.",
+    "pourquoi": "Cette donnée précise permet d'évaluer le potentiel de négociation pour des opérations de rénovation.",
     "impact": "baisse"
    },
    {
     "titre": "Immobilier à Lodève : un rendement locatif brut de 10,4 % en décembre 2026",
-    "resume": "À Lodève, le rendement locatif brut atteint 10,4 % en décembre 2026.",
+    "resume": "Un rendement locatif brut de 10,4 % est observé à Lodève en décembre 2026.",
     "source": "Le Revenu",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdjZQZVZBZ1JWSEd1dGwxZ1ZINHI0MUhiTFVsYUtVdGZUVGF2T1pZbi1HdUdIUkJmTGRrNGx1RGV2N01CV1hWQjAzZWt1UmtjWlM1eU1JVmotRHVGUElfTEVUeGpaSXVNRXZ2TTBZQ05rLXV6b05PN3R6ZTAyNjNwMldDUTVlT1JIOTlITUpzUDhhMnNhN0dvdWtTYmVyUWx1NWZWNk83cXhYd0IzS2xLdG9xNl9IT0RxWUNabHN4Q3hYV3FxZC1lczF1LUVxOVU?oc=5",
     "date": "23 déc.",
-    "pourquoi": "Indique des opportunités de rendement élevé dans des villes secondaires, à mettre en balance avec le risque locatif et le potentiel de plus-value.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "SCPI CORUM USA : première hausse du prix de la part de 1 % à 202 euros",
-    "resume": "La SCPI CORUM USA augmente le prix de sa part de 1 % à 202 euros.",
-    "source": "FranceTransactions.com",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0o0cUtST3puVHNnYVdma3QyVmI5dEJackpzQ04tOHZ0Y1VvSTd6bmpYWFo4WUdGblhaYnNPcFA2cVQzb2JkTWdaWWtKRVFuV2Y2UmY3akpfNGtxeHRKN0k5enFnSEZFNm1fREFXY0JuY3pNT25QY0xVckRCbXQzRnZfdUxGVlRpVExILUttUnhEd3hwdjFuUkE3ZjRaRjZVMS1FQmp4WmlMZXdKSnc?oc=5",
-    "date": "23 déc.",
-    "pourquoi": "Montre une dynamique positive sur des marchés de niche ou étrangers, contrastant avec la tendance baissière de nombreuses SCPI françaises.",
+    "pourquoi": "Indique des opportunités de rendement élevé dans des villes secondaires, à contre-courant des marchés tendus.",
     "impact": "hausse"
    }
   ]
