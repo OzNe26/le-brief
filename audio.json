@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T01:25:41+00:00",
+ "updatedAt": "2026-12-23T10:06:25+00:00",
  "radios": [
   {
    "label": "franceinfo",
@@ -136,13 +136,13 @@
   {
    "label": "NRJ",
    "cat": "Musique",
-   "name": "Nrj Hits",
-   "url": "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits",
+   "name": "NRJ",
+   "url": "https://scdn.nrjaudio.fm/adwz2/fr/30001/mp3_128.mp3",
    "logo": "logos/nrj.png",
-   "homepage": "https://www.nrj.fr/webradios/mur-des-radios/nrj-hits",
-   "codec": "AAC+",
+   "homepage": "",
+   "codec": "MP3",
    "bitrate": 128,
-   "uuid": "36eba167-5c51-4421-98f0-d2cda24be928",
+   "uuid": "5b277ab5-f696-4b46-ad43-cf7780431605",
    "logoSource": "https://thumb.wikimedia.org/wikipedia/fr/thumb/c/ca/Nrj2014.png/330px-Nrj2014.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
  ],
@@ -157,6 +157,13 @@
    "query": "Matthias Baccino",
    "spotify": "https://open.spotify.com/show/033mghG4DXr2l8o2wOgeZ2",
    "episodes": [
+    {
+     "title": "Mon bilan de 2026 ! Replay live 22/12/26",
+     "date": "2026-12-23T06:00:00+00:00",
+     "audio": "https://sphinx.acast.com/p/open/s/6a12eb57294da705c31d3351/e/6b2ad97d5b3ff3bf92345842/media.mp3",
+     "duration": "1:08:18",
+     "desc": "2026 touche à sa fin, et pour ce dernier live de cette année, nous avons fait le récap de ce qu'il s'est passé au niveau économique ! 🔴 Rendez-vous en live chaque dimanche à 18 h sur YouTube : je réponds à toutes vos questions économiques, politiques et financ…"
+    },
     {
      "title": "38 000 € par enfant : comment payer leurs études ?",
      "date": "2026-12-17T09:36:37+00:00",
@@ -191,13 +198,6 @@
      "audio": "https://sphinx.acast.com/p/open/s/6a12eb57294da705c31d3351/e/6b15ef628bb2c8f3b0f5d0a3/media.mp3",
      "duration": "2:05:18",
      "desc": "Présidentielle 2027 : dans les prochains mois, chaque candidat va vous promettre de changer votre quotidien. Mais comment savoir si une promesse est financée, réaliste, et ce qu'elle changerait vraiment pour vous ? Dans ce live, je vous ai donné une méthode si…"
-    },
-    {
-     "title": "Le Récap de la semaine - 04/12/2026",
-     "date": "2026-12-04T17:00:00+00:00",
-     "audio": "https://sphinx.acast.com/p/open/s/6a12eb57294da705c31d3351/e/6b12e6128bb2c8f3b0d34e32/media.mp3",
-     "duration": "2:51",
-     "desc": "ChatGPT qui fait dérailler la semaine boursière, le Bitcoin en PLS et ma méthode pour décrypter les programmes des candidats : c'est votre récap ! Rendez-vous dimanche à 20 h 30 sur ma chaîne YouTube pour un live complet sur la situation économique et boursièr…"
     }
    ]
   },
@@ -320,6 +320,20 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "#587 - Julien Durant - Picture Organic Clothing - Bâtir une marque culte entre potes",
+     "date": "2026-12-23T03:00:00+00:00",
+     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/763b384a-4969-4f11-9fed-418b4e71903d.mp3?_=1797943129",
+     "duration": "02:44:00",
+     "desc": "Moins de 2 % de la population mondiale skie ou fait du snowboard. Sur un marché aussi petit, où des centaines de marques se disputent les mêmes riders, on ne vend pas juste une veste. On vend un signe d'appartenance. Julien Durant l'a compris dès la cour de ré…"
+    },
+    {
+     "title": "[EXTRAIT] Julien Durant - L'erreur qui a failli tuer Pictures juste après avoir survécu au Covid",
+     "date": "2026-12-23T02:55:00+00:00",
+     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/90bd073c-52c1-4185-818b-570ebb1766ce.mp3?_=1797845629",
+     "duration": "11:54",
+     "desc": "Pour écouter l'épisode en entier, tapez \"#587 - Julien Durant - Picture Organic Clothing - Bâtir une marque culte entre potes Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations."
+    },
+    {
      "title": "#586 - VO - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?",
      "date": "2026-12-20T03:00:00+00:00",
      "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/6c44fb47-50a3-4174-b6fd-3235c6e5fa10.mp3?_=1797588369",
@@ -346,20 +360,6 @@
      "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/67dc0e0d-84a3-4f26-acce-52a736ce8364.mp3?_=1797591412",
      "duration": "06:01",
      "desc": "Pour écouter l'épisode en entier, tapez \"#586 - Jack Clark - Cofondateur Anthropic - Faut-il vraiment avoir peur de l'IA ?\" sur votre plateforme d'écoute. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations."
-    },
-    {
-     "title": "[SNIPPET] Jack Clark - Cofounder Anthropic - Can we really slow AI down ?",
-     "date": "2026-12-19T03:00:00+00:00",
-     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/ace9b3bf-6c52-46ad-bb6c-6aa4f2d279c3.mp3?_=1797587670",
-     "duration": "13:22",
-     "desc": "The full episode comes out tomorrow. To listen to it in full, type \"#586 - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?\" on your listening platform. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'inform…"
-    },
-    {
-     "title": "[EXTRAIT] Jack Clark - Cofondateur Anthropic - Peut-on vraiment freiner l'IA ?",
-     "date": "2026-12-19T02:55:00+00:00",
-     "audio": "https://audio.audiomeans.fr/file/PogdqQkjlg/cb82b977-c09b-416b-8906-da0d144f50a5.mp3?_=1797588265",
-     "duration": "13:18",
-     "desc": "L'épisode complet sort demain. Pour l'écouter en entier, tapez \"#586 - Jack Clark - Cofondateur d'Anthropic - Faut-il vraiment avoir peur de l'IA ?\" sur votre plateforme d'écoute. Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour …"
     }
    ]
   },
@@ -374,46 +374,46 @@
    "spotify": "",
    "episodes": [
     {
-     "title": "L'intégrale de Good Morning Business du mardi 22 décembre",
-     "date": "2026-12-22T08:06:29+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/eb1960d5-a94e-45ed-a90e-cf217038ee88/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=eb1960d5-a94e-45ed-a90e-cf217038ee88&category=Business%2CNews&episode_published_at=2026-12-22T08%3A06%3A29&episode_title=L%27int%C3%A9grale+de+Good+Morning+Business+du+mardi+22+d%C3%A9cembre+&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "01:39:52",
-     "desc": "Retrouvez l'intégrale de l'émission Good Morning Business du mardi 22 décembre présentée par Brigitte Boucher sur BFM Business"
+     "title": "L'intégrale de Good Morning Business du mercredi 23 décembre",
+     "date": "2026-12-23T08:13:45+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/9b71fb03-75bc-40c7-af0e-5f3854fc2b8b/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=9b71fb03-75bc-40c7-af0e-5f3854fc2b8b&category=Business%2CNews&episode_published_at=2026-12-23T08%3A13%3A45&episode_title=L%27int%C3%A9grale+de+Good+Morning+Business+du+mercredi+23+d%C3%A9cembre&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "01:40:32",
+     "desc": "Retrouvez l'intégrale de l'émission Good Morning Business du mercredi 23 décembre présentée par Brigitte Boucher sur BFM Business"
     },
     {
-     "title": "Anthony Morel face à Frédéric Simottel : IA, sommes-nous trop pessimistes ? - 22/12",
-     "date": "2026-12-22T08:04:40+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/87ef24ac-f535-44c2-bc9f-ccb6b65f464f/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=87ef24ac-f535-44c2-bc9f-ccb6b65f464f&category=Business%2CNews&episode_published_at=2026-12-22T08%3A04%3A40&episode_title=Anthony+Morel+face+%C3%A0+Fr%C3%A9d%C3%A9ric+Simottel+%3A+IA%2C+sommes-nous+trop+pessimistes+%3F+-+22%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:09:43",
+     "title": "Frédéric Simottel face à Étienne Bracq : Faut-il à tout prix retenir les licornes françaises ? - 23/12",
+     "date": "2026-12-23T08:03:56+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/e821bb5c-aecc-4802-a146-5efd7e2f0505/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=e821bb5c-aecc-4802-a146-5efd7e2f0505&category=Business%2CNews&episode_published_at=2026-12-23T08%3A03%3A56&episode_title=Fr%C3%A9d%C3%A9ric+Simottel+face+%C3%A0+%C3%89tienne+Bracq+%3A+Faut-il+%C3%A0+tout+prix+retenir+les+licornes+fran%C3%A7aises+%3F+-+23%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:08:36",
      "desc": ""
     },
     {
-     "title": "French Tech : IA, des agents pour automatiser le travail - 22/12",
-     "date": "2026-12-22T07:34:31+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/c4662230-9b1d-46c9-8d9c-ec3399a50112/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=c4662230-9b1d-46c9-8d9c-ec3399a50112&category=Business%2CNews&episode_published_at=2026-12-22T07%3A34%3A31&episode_title=French+Tech+%3A+IA%2C+des+agents+pour+automatiser+le+travail+-+22%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:05:18",
+     "title": "French Tech : Twin, un agent personnel gratuit sur WhatsApp - 23/12",
+     "date": "2026-12-23T07:43:45+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/a9d5160d-b56b-4f1f-8540-1514fa07a3a9/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=a9d5160d-b56b-4f1f-8540-1514fa07a3a9&category=Business%2CNews&episode_published_at=2026-12-23T07%3A43%3A45&episode_title=French+Tech+%3A+Twin%2C+un+agent+personnel+gratuit+sur+WhatsApp+-+23%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:06:13",
      "desc": ""
     },
     {
-     "title": "Marc-Antoine Jamet (Cosmetic Valley) : Les Champs-Élysées renouent avec leur marché de Noël - 22/12",
-     "date": "2026-12-22T07:13:52+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/68ced92d-a1b5-46ab-a81c-95c262c04889/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=68ced92d-a1b5-46ab-a81c-95c262c04889&category=Business%2CNews&episode_published_at=2026-12-22T07%3A13%3A52&episode_title=Marc-Antoine+Jamet+%28Cosmetic+Valley%29+%3A+Les+Champs-%C3%89lys%C3%A9es+renouent+avec+leur+march%C3%A9+de+No%C3%ABl+-+22%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:11:19",
-     "desc": "Marc-Antoine Jamet, président de la Cosmetic Valley et du Comité Champs-Élysées, était l'invité de Brigitte Boucher dans Good Morning Business, ce mardi 22 décembre. Ils sont revenus sur le grand retour du marché de Noël des Champs-Élysées, les interrogations …"
+     "title": "David Lewkowitz (Mondial Relay) : Noël, Mondial Relay face au rush des colis - 23/12",
+     "date": "2026-12-23T07:01:56+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/1fdb3f55-e538-4d80-bd0a-569c61191b5d/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=1fdb3f55-e538-4d80-bd0a-569c61191b5d&category=Business%2CNews&episode_published_at=2026-12-23T07%3A01%3A56&episode_title=David+Lewkowitz+%28Mondial+Relay%29+%3A+No%C3%ABl%2C+Mondial+Relay+face+au+rush+des+colis+-+23%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:08:44",
+     "desc": "David Lewkowitz, directeur général de Mondial Relay, était l'invité de Brigitte Boucher dans Good Morning Business, ce mercredi 23 décembre. Ils sont revenus sur rush dans livraison de colis durant les fêtes de fin d'année : jusqu'à 8 millions par semaine en F…"
     },
     {
-     "title": "Culture IA : OpenAI débranche une IA hors de contrôle - 22/12",
-     "date": "2026-12-22T06:47:51+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/44107d87-4c9d-483e-aacb-a07793f6fffd/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=44107d87-4c9d-483e-aacb-a07793f6fffd&category=Business%2CNews&episode_published_at=2026-12-22T06%3A47%3A51&episode_title=Culture+IA+%3A+OpenAI+d%C3%A9branche+une+IA+hors+de+contr%C3%B4le+-+22%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:03:40",
+     "title": "Culture IA : Le Noël de la French Tech - 23/12",
+     "date": "2026-12-23T06:53:16+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/0cc97156-120f-4db0-b757-4d6415008fa1/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=0cc97156-120f-4db0-b757-4d6415008fa1&category=Business%2CNews&episode_published_at=2026-12-23T06%3A53%3A16&episode_title=Culture+IA+%3A+Le+No%C3%ABl+de+la+French+Tech+-+23%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:04:35",
      "desc": ""
     },
     {
-     "title": "Le Monde qui bouge : le parti pris : Asie centrale, Vladimir Poutine perd du terrain sur Donald Trump - 22/12",
-     "date": "2026-12-22T06:29:31+00:00",
-     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/c5634065-1f42-49b4-ac3a-935727801a54/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=c5634065-1f42-49b4-ac3a-935727801a54&category=Business%2CNews&episode_published_at=2026-12-22T06%3A29%3A31&episode_title=Le+Monde+qui+bouge+%3A+le+parti+pris+%3A+Asie+centrale%2C+Vladimir+Poutine+perd+du+terrain+sur+Donald+Trump+-+22%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
-     "duration": "00:03:32",
-     "desc": "Ce mardi 22 décembre, réécoutez en podcast le replay du Monde qui bouge : le parti pris présentée par Annalisa Cappellini."
+     "title": "Le Monde qui bouge : le parti pris : Quand les attaques de pétroliers profitent... à l'Inde - 23/12",
+     "date": "2026-12-23T06:22:36+00:00",
+     "audio": "https://altice.simplecastaudio.com/509f71a2-0993-4658-9ef0-c38814e60e9e/episodes/ecc847e5-16ed-49c5-b82c-9522edcf2580/audio/128/default.mp3?aid=rss_feed&awCollectionId=509f71a2-0993-4658-9ef0-c38814e60e9e&awEpisodeId=ecc847e5-16ed-49c5-b82c-9522edcf2580&category=Business%2CNews&episode_published_at=2026-12-23T06%3A22%3A36&episode_title=Le+Monde+qui+bouge+%3A+le+parti+pris+%3A+Quand+les+attaques+de+p%C3%A9troliers+profitent...+%C3%A0+l%27Inde+-+23%2F12&feed=GwKPZCN1&network=291091218710&podcast_title=Good+Morning+Business",
+     "duration": "00:03:50",
+     "desc": "Ce mercredi 23 décembre, réécoutez en podcast le replay du Monde qui bouge : le parti pris présentée par Annalisa Cappellini."
     }
    ]
   },
@@ -536,6 +536,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "« Trump, le début de la fin » (3/7) : les Etats-Unis, nouvel émirat du pétrole ?",
+     "date": "2026-12-23T03:00:00+00:00",
+     "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b253f470651d777dbd849ea/media.mp3",
+     "duration": "17:53",
+     "desc": "Après les élections de mi-mandat du 3 novembre, qui ont permis au Parti démocrate d’enregistrer des succès historiques, les Etats-Unis se préparent à tourner la page du trumpisme. L’occasion de faire un bilan de la présidence de Donald Trump, encore en poste p…"
+    },
+    {
      "title": "« Trump, le début de la fin » (2/7) : le grotesque au pouvoir",
      "date": "2026-12-22T03:00:00+00:00",
      "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b2262a991450651df4362c3/media.mp3",
@@ -569,13 +576,6 @@
      "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b2149324c6a68c8d74a5cbe/media.mp3",
      "duration": "13:37",
      "desc": "Le pouvoir d’achat est au cœur des préoccupations des Français. Quels leviers les entreprises peuvent-elles mobiliser pour soutenir leurs salariés ? Avec Ilan Ouanounou, Directeur Général d’Edenred France, découvrez comment les avantages salariés, et notamment…"
-    },
-    {
-     "title": "Présidentielle : comment la droite et le centre se sont enlisés",
-     "date": "2026-12-17T03:00:00+00:00",
-     "audio": "https://sphinx.acast.com/p/open/s/68db9d2509b1c365e44318ca/e/6b22991cccaa85c547eb737f/media.mp3",
-     "duration": "21:37",
-     "desc": "A quatre mois du premier tour de l’élection présidentielle, les candidats du centre et de la droite continuent de s’observer en chiens de faïence. Entre Edouard Philippe, Bruno Retailleau et Gabriel Attal, les candidats des partis Horizons, Les Républicains et…"
     }
    ]
   },
