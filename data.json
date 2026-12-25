@@ -1,345 +1,373 @@
 {
  "general": {
-  "updatedAt": "2026-12-24T23:44:37+00:00",
-  "resume": "L'actualité est marquée par la fermeture définitive du BHV Marais et de Parly 2 prévue pour le 27 décembre. Le ministère de l'Intérieur a suspendu le paiement en ligne des amendes suite à une cyberattaque. À l'international, les tensions persistent entre les États-Unis et Cuba, tandis qu'une tempête hivernale perturbe les fêtes aux États-Unis.",
+  "updatedAt": "2026-12-25T13:37:12+00:00",
+  "resume": "L'actualité est marquée par les tensions persistantes entre les États-Unis et Cuba, Donald Trump envisageant une intervention militaire. En Europe, la trêve de Noël en Ukraine est globalement respectée malgré quelques violations signalées. En France, la journée de Noël se déroule sous une météo printanière, tandis que la nouvelle série Harry Potter divise les fans.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Paris : La direction annonce la fermeture définitive du BHV le 27 décembre au soir",
-    "resume": "Le grand magasin parisien BHV Marais et son antenne de Parly 2 fermeront définitivement leurs portes le 27 décembre au soir, faute de repreneur.",
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/economie/4272058-20261224-paris-direction-annonce-fermeture-definitive-bhv-27-decembre-soir?at_medium=display&at_campaign=149",
-    "date": "24 déc.",
+    "titre": "Donald Trump affirme qu'il décidera \"dans les prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+    "resume": "Le président américain Donald Trump a annoncé qu'il déciderait prochainement d'une possible intervention militaire à Cuba, accentuant la pression sur l'île.",
+    "source": "BFMTV",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_VN-202612250087.html",
+    "date": "25 déc.",
+    "impact": "flat",
+    "categorie": "Monde"
+   },
+   {
+    "titre": "La trêve entre l'Ukraine et la Russie est respectée mais reste fragile",
+    "resume": "Le cessez-le-feu temporaire pour Noël entre la Russie et l'Ukraine est maintenu dans l'ensemble, bien que les deux camps rapportent des violations.",
+    "source": "BFMTV",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-la-fragile-treve-entre-l-ukraine-et-la-russie-est-respectee-mais-reste-fragile_VN-202612250048.html",
+    "date": "25 déc.",
+    "impact": "flat",
+    "categorie": "Monde"
+   },
+   {
+    "titre": "Emmanuel Macron annonce enfin un accord pour un \"accès accéléré\" au nouveau traitement Rasonque contre le cancer du pancréas",
+    "resume": "Un accord a été annoncé par Emmanuel Macron pour permettre un accès plus rapide à un nouveau traitement contre le cancer du pancréas.",
+    "source": "BFMTV",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-emmanuel-macron-annonce-enfin-un-accord-pour-un-acces-accelere-au-nouveau-traitement-rasonque-contre-le-cancer-du-pancreas_VN-202612250089.html",
+    "date": "25 déc.",
+    "impact": "flat",
+    "categorie": "France"
+   },
+   {
+    "titre": "Données piratées: voici ce que vous risquez vraiment",
+    "resume": "De nombreux Français sont concernés par des fuites de données après plusieurs piratages d'enseignes comme Ikea ou Leclerc.",
+    "source": "BFMTV",
+    "url": "https://www.bfmtv.com/societe/video-donnees-piratees-voici-ce-que-vous-risquez-vraiment_VN-202612250084.html",
+    "date": "25 déc.",
+    "impact": "flat",
+    "categorie": "Tech"
+   },
+   {
+    "titre": "L'ÉDITO ÉCO - Bientôt du camembert français \"made in USA\" dans nos assiettes? Donald Trump veut banaliser 53 appellations protégées et inquiète l'Europe",
+    "resume": "Une nouvelle loi agricole américaine signée par Donald Trump pourrait permettre aux producteurs des États-Unis d'utiliser des appellations protégées européennes.",
+    "source": "BFMTV",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-l-edito-eco-bientot-du-camembert-francais-made-in-usa-dans-nos-assiettes-donald-trump-veut-banaliser-53-appellations-protegees-et-inquiete-l-europe_VN-202612250043.html",
+    "date": "25 déc.",
     "impact": "flat",
     "categorie": "Économie"
    },
    {
-    "titre": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur",
-    "resume": "Le ministère de l'Intérieur a suspendu le paiement en ligne des contraventions par mesure de précaution après la détection d'une possible cyberattaque.",
-    "source": "franceinfo",
-    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]",
-    "date": "24 déc.",
+    "titre": "«Harry Potter»: regarder la série ou boycotter, le casse-tête des fans",
+    "resume": "Le lancement de la série Harry Potter crée un dilemme chez les fans en raison des positions controversées de l'autrice J.K. Rowling.",
+    "source": "RFI",
+    "url": "https://www.rfi.fr/fr/culture/20261225-harry-potter-regarder-la-s%C3%A9rie-ou-boycotter-le-casse-t%C3%AAte-des-fans",
+    "date": "25 déc.",
     "impact": "flat",
-    "categorie": "France"
-   },
-   {
-    "titre": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
-    "resume": "Donald Trump a annoncé qu'il se prononcerait prochainement sur une éventuelle intervention militaire américaine contre Cuba.",
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
-    "date": "24 déc.",
-    "impact": "flat",
-    "categorie": "Monde"
-   },
-   {
-    "titre": "États d'urgence, vols annulés, routes fermées… Une tempête hivernale s'abat sur les États-Unis et perturbe les fêtes de fin d'année",
-    "resume": "Une violente tempête hivernale frappe le nord des États-Unis, provoquant des annulations de vols, des coupures d'électricité et perturbant les déplacements pour les fêtes.",
-    "source": "BFMTV",
-    "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-etats-d-urgence-vols-annules-routes-fermees-une-tempete-hivernale-s-abat-sur-les-etats-unis-et-perturbe-les-fetes-de-fin-d-annee_VN-202612240524.html",
-    "date": "24 déc.",
-    "impact": "flat",
-    "categorie": "Monde"
-   },
-   {
-    "titre": "Dates de l'élection présidentielle modifiées: \"Pour les commerçants, d'avoir une tension comme ça, ça va être difficile\", explique Thierry Marx, ancien président de l'UMIH",
-    "resume": "Le gouvernement a officiellement modifié les dates de l'élection présidentielle française, avançant les deux tours en avril.",
-    "source": "BFMTV",
-    "url": "https://www.bfmtv.com/societe/video-dates-de-l-election-presidentielle-modifiees-pour-les-commercants-d-avoir-une-tension-comme-ca-ca-va-etre-difficile-explique-thierry-marx-ancien-president-de-l-umih_VN-202612240517.html",
-    "date": "24 déc.",
-    "impact": "flat",
-    "categorie": "France"
-   },
-   {
-    "titre": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
-    "resume": "De nouvelles inquiétudes émergent concernant la difficulté de surveiller les modèles d'intelligence artificielle face à la rapidité des évolutions technologiques.",
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
-    "date": "24 déc.",
-    "impact": "flat",
-    "categorie": "Tech"
+    "categorie": "Culture"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview"
  },
  "crypto": {
-  "updatedAt": "2026-12-24T23:44:37+00:00",
-  "resume": "Le Bitcoin rebondit et approche les 50 000 dollars, entraînant dans sa hausse les actions des entreprises liées aux cryptomonnaies. Pendant ce temps, de grandes banques françaises et russes obtiennent des autorisations ou lancent des services de trading crypto. En revanche, le secteur des ETF crypto américains connaît des difficultés avec l'annonce de plusieurs fermetures de produits.",
+  "updatedAt": "2026-12-25T13:37:12+00:00",
+  "resume": "Le Bitcoin connaît un rebond pour Noël, se rapprochant des 50 000 dollars avant une importante échéance d'options. Parallèlement, JPMorgan augmente significativement sa participation dans MicroStrategy, tandis que l'année 2026 s'annonce difficile pour les actions du secteur crypto. Début 2027, plusieurs ETF crypto américains seront fermés par 21Shares et ProShares.",
   "chiffres": [
    {
     "label": "Bitcoin (BTC)",
-    "valeur": "≈ 48 435 $",
-    "variation": "+2,91 % (24 h)",
+    "valeur": "≈ 50 364 $",
+    "variation": "+2,34 % (24 h)",
     "sens": "hausse"
    },
    {
     "label": "Ethereum (ETH)",
-    "valeur": "≈ 1 566 $",
-    "variation": "+2,61 % (24 h)",
+    "valeur": "≈ 1 610 $",
+    "variation": "+3,14 % (24 h)",
     "sens": "hausse"
    },
    {
     "label": "Solana (SOL)",
-    "valeur": "≈ 60,56 $",
-    "variation": "+2,23 % (24 h)",
+    "valeur": "≈ 62,36 $",
+    "variation": "+1,86 % (24 h)",
     "sens": "hausse"
    },
    {
     "label": "XRP (XRP)",
-    "valeur": "≈ 0,79 $",
-    "variation": "+1,57 % (24 h)",
+    "valeur": "≈ 0,83 $",
+    "variation": "+2,56 % (24 h)",
     "sens": "hausse"
    }
   ],
   "items": [
    {
-    "titre": "Les principales cryptomonnaies progressent ; le bitcoin dépasse les 49 000 dollars",
-    "resume": "Le marché des cryptomonnaies progresse, le Bitcoin dépassant le seuil des 49 000 dollars.",
-    "source": "Zonebourse Suisse",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNUZ1ZlBEMXhSN2lDZWNVRHhLUVMtVG1zRDZXNXZITjNjYXo1VkZIMmRJUlNOMVJJOXpmd0hpS2tERGZ1dXRtSjE2T3BGWUxxemFWOXhRYXctd2pkQnA4Q2pQTUppUVp3U1NERHlFalZwWWtheV9CZ0daOGVLSzRYRWl1SnZpRlB1S1I3ZVJZb1FLOWtaWnB4SUVrb0dYXzNOV1dTcTh1TmJjZWd3QXlmZVpyYUxJTHNrcXNQOXQyNGFwY0dqbmF6bGxMOFNreFM1cEQ1OWNHQQ?oc=5",
-    "date": "24 déc.",
+    "titre": "Le Bitcoin approche les 50.000$ alors que la crypto prolonge son rebond de Noël",
+    "resume": "Le cours du Bitcoin poursuit sa hausse entamée à Noël et frôle le seuil symbolique des 50 000 dollars.",
+    "source": "Investing.com France",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0E5Wlo0YmpYUHp3MENFSXpjeHoxSHpiV2RadlhDU3FlV0JlbzU3ZElGR3VCZl82dTFMR0hSWUVIMlY0WDZCUG9mZUhRc1pJRnNsZ0NtRTY1ZEc3NVZFd19FX3hqdllEc1M5UWNpT2s1NlozNG11V1dMaEhoTHNTZVAyWTM4UXJkaENmYktydDFQRE5kSE5nOVk3N3pHOW9weFpwOWlzbGNqVXJZejJScU9ZVG9qZFoxeXdxS290Y0FvZGlaYXkxd0g0QkZvcHVL?oc=5",
+    "date": "25 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "BoursoBank et Fortuneo obtiennent le feu vert pour entrer sur le marché crypto",
-    "resume": "En France, BoursoBank et Fortuneo ont reçu l'approbation réglementaire pour se lancer sur le marché des crypto-actifs.",
-    "source": "Cryptoast",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWHozRGc3QXNaeGpxaWV1RVNLM01lbVI4UVQxMldTUndSYmJ1anhpM0MzcEhrWDAzbjI2aGRzNUROYS1CODhzYkZ4bDhETEFEbDhYbVNYQldlS05UVFQ2bUxlSnFPYi1rWHpfWGJzVkVKdjRNdTJUd2VoQ25ySVRyQ3ZURXFfb0R2RS0tU1dKbDd2TkpsOTRkLVd2ZFpKMmtpSWc?oc=5",
-    "date": "24 déc.",
+    "titre": "JPMorgan renforce de 70 % sa position dans Strategy en neuf mois",
+    "resume": "JPMorgan a considérablement renforcé sa position dans Strategy Inc, détenant près de 850 000 actions fin septembre 2026.",
+    "source": "Cointribune",
+    "url": "https://www.cointribune.com/jpmorgan-renforce-de-70-sa-position-dans-strategy-en-neuf-mois/",
+    "date": "25 déc.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "Bitcoin à Noël : le cours rebondit vers 49 000 $ avant l’échéance de 10 milliards d’options",
+    "resume": "Le marché anticipe l'expiration imminente de 10 milliards de dollars d'options sur le Bitcoin, alors que le cours oscille autour de 49 000 dollars.",
+    "source": "EduBourse",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TZGVWUlI4bnVfYkJjMWhnenFTZVRMRG45N2xzTnFlNktaSzJGVzk3Ul9pcFdablJzc2RJcWVtSmVlbG9iQVhVWENMM2ZSU1NZVGR4ZTFWUzB5UW9o?oc=5",
+    "date": "25 déc.",
     "impact": "flat"
    },
    {
-    "titre": "21shares et ProShares vont fermer 8 ETF crypto américains en janvier",
-    "resume": "Les émetteurs 21shares et ProShares vont fermer huit ETF crypto aux États-Unis dès le mois de janvier.",
-    "source": "CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOGVXYzR3eGFkMjkwTkZmdEk0b016em1UR3p3TU9naEw5cEw5WU90bElWbTd4ckxwTEdwTzNyRkVlWW02d01hd2NCamtScXpfcGpIVlJTSEVOdFB5cHZ1LVB0UkdPX2Fqc3JzNjVIdktoYW5ObXlhS285R3RDTjlYakxTemoxOG9KNWJ6eF93X0wwSjhabUE?oc=5",
-    "date": "24 déc.",
+    "titre": "Actions crypto 2026 : l'année où l'action type a perdu 59 %",
+    "resume": "L'année 2026 a été marquée par une chute sévère des actions liées à la crypto, avec une perte moyenne de 59 %.",
+    "source": "Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWEdIdlF3bzMyMTZGZFJrSk1yYUU3TFJHV0FwWVA3eTF5UFVxT0F2VzRBcVFOZklkM29DVnJoN0s1eHlGeHNleUE0V3VjWEdsbnAwWTZyVXBjMEJlMVlNWkNBUGRIdjBfZG8xWjZDVFk5NkJMcnBZUENwLUk5MkVZSEVXUVRaOEdQbFRWdmZUd3ZUM0lNMURDdnlaMElwV3NZc2xn?oc=5",
+    "date": "25 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "L'achat et la vente de Bitcoin et d'Ethereum arrivent dans l'application Sberbank",
-    "resume": "La banque russe Sberbank intègre l'achat et la vente de Bitcoin et d'Ethereum directement dans son application.",
-    "source": "CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVTQ1RENINWZ6SDZtU2p1WUhmR1FWLUpWLTFZeFk0cWhCdkdOUGJ0c2Y1Z2UzYnBTWjBncDI0R1pJbThpbDdpYUNxRVZRdm5OaWZsWUdOVFhOVVYyb28xOXQwMURhMWI0Vm8yeFg0SVptTzBsdVJldjZZQ0RuZGR2V0ZBWUFyZ0h3bVVQaVRVUVo2aVZzS2Rv?oc=5",
-    "date": "24 déc.",
+    "titre": "21Shares et ProShares ferment huit ETF crypto américains début janvier 2027",
+    "resume": "Les émetteurs 21Shares et ProShares prévoient de clôturer huit ETF crypto aux États-Unis au début du mois de janvier 2027.",
+    "source": "Cryptonaute",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PcjVkRlI0MnlyNVdUNUVkNFRHakczMEVLc2d3YVBFcndfaFJSRHgtUzhWalotejN0eElSRVVmZUMxaHgxTnFScDctZ3BMRjVkamtGMnRCVGpicnZuVEd6VTZndTZpTjNqenloOWdSQUY4Ml90cTFVQUl1MA?oc=5",
+    "date": "25 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Les gros détenteurs de Bitcoin achètent à nouveau, Wall Street va-t-elle suivre ?",
+    "resume": "Les données indiquent une reprise des achats de Bitcoin par les grands détenteurs, un signal potentiellement suivi par Wall Street.",
+    "source": "BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GMi1QVU9NXzREeHRXeWxxUWkxNTQ1Q1FlWnRvTXhyNVhCQ21NTHQ4dk5kWDExTWtCdGpDMWZaLUVKVngzQ2ZKdk1uV0l3bDVEVE1kMHhDRVluamVMWC1ESGhKQlp6NlBMRHd2LUxYc3Z4S0xROXc?oc=5",
+    "date": "25 déc.",
     "impact": "hausse"
-   },
-   {
-    "titre": "BitMine réunit Coinbase, Kraken et BNY pour sécuriser Ethereum",
-    "resume": "Coinbase, Kraken et BNY s'associent à BitMine pour renforcer la sécurité d'Ethereum face aux futures menaces quantiques.",
-    "source": "Linformatique.org",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNamV1UllkV1RLa1IteFkzQzF6dGlHeTFXeUFYUnZaX2tLZGJkUEtJc2FmU0JyeEFkSzE5R1ZYc1VicWFvSnk0WGIzT2YzN0o1bTlRNFJ1TVo1TmZua05wcmladzl0NjBkVElEa09aaXRQOHdBWldlaFlSX0pEd0owa1lQcnRwTkFMbUltZg?oc=5",
-    "date": "24 déc.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Crypto : Le compte à rebours est lancé pour la grande mise à jour de Cardano en 2027",
-    "resume": "Cardano prépare une mise à jour majeure nommée Dijkstra pour le premier trimestre 2027, avec un vote communautaire en cours.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/crypto-le-compte-a-rebours-est-lance-pour-la-grande-mise-a-jour-de-cardano-en-2027/",
-    "date": "24 déc.",
-    "impact": "flat"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Le cours du Bitcoin rebondit tandis que la prime de 5 % en Corée se réduit à 1 %",
-    "resume": "La prime sur le cours du Bitcoin en Corée du Sud est passée de 5 % à 1 %.",
+    "titre": "XRP : une semaine à +5,15 % contraste avec un mois à -11,64 % dans les données CMC",
+    "resume": "Le XRP affiche une hausse de plus de 5 % sur une semaine, contrastant avec une baisse de plus de 11 % sur le mois.",
     "source": "CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHZYTXotWnhJdmt2UEZaV3kyMTlSWU5DOWM1UTlIYmpIbm5oTHpZNVo0cGpQN3huWUkyNnNhbXJWeXRRdG1WNERZenNwSWM1OFdqeF9GTlp1ajAzR0t5c2V4cTlNY1hIS1ZtVFRWTXBZQlRKRzV4WkxfMDU4Wjg2ZWRwZmJrUDBtUEVWVU1zaHBYeFU?oc=5",
-    "date": "24 déc.",
-    "pourquoi": "Cela indique une diminution de la pression acheteuse locale ou une meilleure efficacité du marché, réduisant l'écart de prix avec l'international.",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZYU92QmRKN21wcFoyQTlSSVowdE0xQ19nc2FGMGNzR29ieFFXY3dzWndRSUx2X1Y3cHFfZHRUTHRfOFdEZURpTlNkZVN1Vkw1SlRHSklOc0prdGpOSTJsaTVhNVJ5LW9nTTdfSmtYWExpNGht?oc=5",
+    "date": "25 déc.",
+    "pourquoi": "Cela montre une volatilité à court terme intéressante pour le XRP, à surveiller par rapport à la tendance générale du marché.",
     "impact": "flat"
    },
    {
-    "titre": "Ondo et Asset Management One vont explorer la tokenisation des ETF japonais",
-    "resume": "Ondo et Asset Management One explorent la tokenisation d'ETF japonais.",
-    "source": "CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWG5BZTcxQUxyendLSV81a29wMGRXTV9UQnk5engxdXRORVZhcllkZVNkc3FaQ1poRFR2LUM1V25lRVdkbkdkVWZHNDhuMUFhRzlwSGlCUXlUTkM1dUgzZmNETjBjdDRDNFRiS0trNWg5RG9DNTE3MDdLNko4cGFLVXM1WHVCREk0cHd2U21IVTdwTFR3Y3JfbXRR?oc=5",
-    "date": "24 déc.",
-    "pourquoi": "Cette initiative pourrait ouvrir le marché des actifs traditionnels japonais à la blockchain, stimulant le secteur de la tokenisation (RWA).",
+    "titre": "Briefing crypto du matin : les marchés financiers mondiaux ferment pour Noël, Sberbank, première banque russe, ouvre le…",
+    "resume": "Sberbank, la principale banque russe, ouvre un service lié à la crypto alors que les marchés mondiaux sont fermés.",
+    "source": "深潮TechFlow",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU1I2LVpWZXpqNVJWNWc5RGZmOU85NUhaUTQ1dHpHblU3elBtUjNId2o5VDRwMUY2czFaZmgyb0pkWGJIMW9BSTA4bUZwZzJQWmVwMzhYVldTZWo5VmhvQ0IwbWFac1BKbXV3a3FReWRDOUY5bDE5Q1RvQWFMRmlheG1UakxxY01tbTZvbUpXY21WWFo5dGZRWHNpVmVLNGxuREE1UmE5SllBZ2J5UUhF?oc=5",
+    "date": "25 déc.",
+    "pourquoi": "Indique une adoption institutionnelle continue dans certaines régions, pouvant influencer le secteur bancaire et crypto local.",
     "impact": "hausse"
    },
    {
-    "titre": "Loi crypto Ukraine : 23 % d'impôt, licences dès juillet 2027",
-    "resume": "L'Ukraine prévoit une loi crypto avec un impôt de 23 % et des licences obligatoires pour juillet 2027.",
-    "source": "FinanceFeeds",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbTVWN1U2cjZGOEdFMDBCVTl4d0JFYjR0aENsRFZYcjJOMVVldXExR1FXS3NXbEVTaEhfQmhOZFptZDY5OHlwMGstTndHdTFqYVNfMmEzUFBDVkRMRnJaU2tYM3lwaDFUTi02bUliZVVtYnU5N1JBaWVQRTIwSGxjZXdybVc?oc=5",
-    "date": "24 déc.",
-    "pourquoi": "Les investisseurs intéressés par cette région doivent anticiper ce cadre fiscal et réglementaire strict.",
+    "titre": "La chute du bitcoin en fin d'année offre aux détenteurs des pertes encore exploitables",
+    "resume": "La baisse du Bitcoin en fin d'année permet aux investisseurs de concrétiser des pertes fiscalement exploitables.",
+    "source": "Cryptopolitan",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4dG9PSTRvV0x4aGg1R1R2UldQZWg5OVFncFFzYU8wd0FtVy1Mdml3RGpacnpLd29qdVFvQlJxZDR4Sm1PWFpnS1h4YUFIOFdwVjNyQjMwLWtOb0xaMHVYSkUzZnMwajNfUF9qRll2enlsTE4zZ0JVeElGMA?oc=5",
+    "date": "25 déc.",
+    "pourquoi": "Utile pour la gestion fiscale des portefeuilles d'investisseurs particuliers détenant du Bitcoin.",
     "impact": "flat"
    }
   ]
  },
  "actions": {
-  "updatedAt": "2026-12-24T23:44:37+00:00",
-  "resume": "Les marchés boursiers mondiaux, incluant le CAC 40 et Wall Street, ont terminé en hausse lors d'une séance écourtée la veille de Noël, portés par l'optimisme commercial. Aux États-Unis, l'indice des prix PCE a renforcé la perspective d'une prochaine hausse des taux par la Fed. De nombreuses actions individuelles ont atteint des records historiques ou des plus hauts annuels.",
+  "updatedAt": "2026-12-25T13:37:12+00:00",
+  "resume": "Les marchés boursiers américains connaissent un rebond à l'approche de Noël, tandis que le Bitcoin se rapproche des 50 000 dollars. En Asie, la tendance est plus mitigée avec un recul des marchés chinois et du Nikkei, pénalisé par les semi-conducteurs. Par ailleurs, des prévisions macroéconomiques concernant l'inflation à Tokyo et les futures dépenses budgétaires chinoises ont été publiées.",
   "chiffres": [
    {
     "label": "Nvidia (NVDA)",
-    "valeur": "≈ 141 $",
-    "variation": "+4,36 % (séance)",
+    "valeur": "≈ 142 $",
+    "variation": "+0,72 % (séance)",
     "sens": "hausse"
    },
    {
     "label": "Apple (AAPL)",
-    "valeur": "≈ 342 $",
-    "variation": "+0,26 % (séance)",
+    "valeur": "≈ 346 $",
+    "variation": "+0,95 % (séance)",
     "sens": "hausse"
    },
    {
     "label": "Microsoft (MSFT)",
-    "valeur": "≈ 460 $",
-    "variation": "+0,28 % (séance)",
+    "valeur": "≈ 467 $",
+    "variation": "+1,40 % (séance)",
     "sens": "hausse"
    },
    {
     "label": "Tesla (TSLA)",
     "valeur": "≈ 394 $",
-    "variation": "+0,47 % (séance)",
-    "sens": "hausse"
+    "variation": "−0,13 % (séance)",
+    "sens": "flat"
    }
   ],
   "items": [
    {
-    "titre": "Wall Street termine en hausse la veille de Noël, portée par l’optimisme commercial et les mégacapitalisations",
-    "resume": "Wall Street a clôturé en progression avant Noël, soutenue par l'optimisme sur le front commercial et la performance des grandes capitalisations technologiques.",
-    "source": "Zonebourse Suisse",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRklJdXJhaUl4NUhGTlFjYkkwZFRTS3RZb1BPZDczSW5sRndfbFVCTVhKZ0d6cFB5bHB2NnZvTVAyNVVTTFVpc054Q1lmcm1JMlBxV1VqY1BtTHBtemVpVEdqcGhwS21OTUNkTjVXTGE3S3lReWsyY2x3cTBUMlZDWnpKRGVGU2x2bHluWVpJUUpvcDZUNG1LRjFkNllUNDItWTFXemFiRVpKWVZ0U3NWUVl5R0M5MFdLeEtTZUxkZUxMLUlRM2RVT3pEMl9adHZNWUkyLVh5ZnFGM1locmVPMHFNV1RpTWU0OUlCc19KSQ?oc=5",
-    "date": "24 déc.",
+    "titre": "Début du rallye de Noël à la Bourse américaine : le S&P 500 progresse de 1,8 % en quatre jours",
+    "resume": "La Bourse américaine entame un rallye de Noël, le S&P 500 affichant une progression de 1,8 % sur quatre jours.",
+    "source": "재경일보",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40MW5aZ1FwSEZCWk9KTWljVG9PYng4aFk5ZHpUeDM0ZEk1N2tyVjJGUGhYalRFUDBWaVZvYW1IbWdiU2tValRRVnVpX3JGOGx3bVVhLVhnXy1rcnpkUVhlVQ?oc=5",
+    "date": "25 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "Les marchés européens fêtent Noël avec une sixième séance consécutive dans le vert",
-    "resume": "Les bourses européennes ont enregistré une sixième séance consécutive de hausse, terminant dans le vert pour les fêtes.",
-    "source": "Le Revenu",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZTdXcjJqU3JvbmRQdjlXUVZpUE1uMC1lSUh0WUxWTTlfTFpMZDVDbmtueEdwbl9CamQxQXc5ck1hS0llam4xc1NISERyd3JPRjh1RVdkWWRPZHZBZi1icExFeXNVS0pWUXNHOF9qREQxUno3N0VOTVVKeWxZaFlGcDBoMFpZTGpTY3VnSnUtZkl1YnJ2UkhCNGZuRUlfNTM2ZVNJeWVCNDJITGZkZHN1SlVOamE4SHl0Y3otc3hOT2M2a0VmX0dtUWltM1QxamZJWFN6TQ?oc=5",
-    "date": "24 déc.",
+    "titre": "Le Bitcoin approche les 50.000$ alors que la crypto prolonge son rebond de Noël",
+    "resume": "Le Bitcoin poursuit sa remontée et s'approche du seuil des 50 000 dollars.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-approche-les-50000-alors-que-la-crypto-prolonge-son-rebond-de-noel-3746204",
+    "date": "25 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "L'indice des prix PCE conforte la perspective d'une hausse de taux",
-    "resume": "La publication de l'indice des prix PCE aux États-Unis conforte l'hypothèse d'une future augmentation des taux d'intérêt par la Réserve fédérale.",
-    "source": "Bourse Direct",
-    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRmlpOGdtOVdUR3MyaEs4YkRBX0tFckkwcGtfNDJYWVE5MGdsX2c4QW9XbHNXUXF1MEQwbmdqa3NCYkhOOGZkR1ZjQUFjLWRFYk9vTjFLTVhkZnpma3FZS2RKaDM5VDJiZGhibGE3Sk51cjdOclgyWkVQS2JCOHBKd05mM3c4ZGVKaDR2T1NWbElLQktKNkxPelZVeW9pX1FkVF9Nd1hKTEc3dU5RZTZmbFd1alE5TV8wb0VhbDh0MG4ySTljY3VuMmxmNGVnSXFfNXk2YWhNeklSTENObklsZFQtVko0LU9LOWkzay16TDh6SjEzZFYtM004R01ZT0VtWnFnOTloeUVTSW1jTEI5aHlqR2d6TlB3S0ZTZGkzMXIxRGpmbXc?oc=5",
-    "date": "24 déc.",
+    "titre": "Le Nikkei chute avec les semi-conducteurs ; les marchés chinois reculent",
+    "resume": "L'indice Nikkei et les marchés chinois reculent, affectés notamment par le secteur des semi-conducteurs.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/stock-market-news/le-nikkei-chute-avec-les-semiconducteurs--les-marches-chinois-reculent-3746189",
+    "date": "25 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "La Chine prévoit d’augmenter ses dépenses budgétaires en 2027",
+    "resume": "La Chine annonce son intention d'augmenter ses dépenses budgétaires à l'horizon 2027.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/stock-market-news/la-chine-prevoit-daugmenter-ses-depenses-budgetaires-en-2027-93CH-3746201",
+    "date": "25 déc.",
     "impact": "flat"
    },
    {
-    "titre": "Pourquoi l’action NVIDIA progresse-t-elle aujourd’hui ?",
-    "resume": "L'action NVIDIA a progressé, contribuant à la bonne tenue du secteur technologique à Wall Street.",
+    "titre": "L’inflation IPC de Tokyo atteint un sommet de 18 mois en décembre",
+    "resume": "L'inflation à Tokyo a atteint son niveau le plus élevé depuis 18 mois en décembre.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-nvidia-progressetelle-aujourdhui--93CH-3746090",
-    "date": "24 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "L’action Mastercard atteint un record historique à 682,16 $",
-    "resume": "Le titre Mastercard a atteint un nouveau record historique à 682,16 dollars.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/company-news/laction-mastercard-atteint-un-record-historique-a-68216--93CH-3746093",
-    "date": "24 déc.",
-    "impact": "hausse"
-   },
-   {
-    "titre": "Orange et Morrison signent les accords définitifs pour leur coentreprise de centres de données en France",
-    "resume": "Orange et Morrison ont finalisé leur accord pour créer une coentreprise dédiée aux centres de données en France.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/stock-market-news/orange-et-morrison-signent-les-accords-definitifs-pour-leur-coentreprise-de-centres-de-donnees-en-france-3746157",
-    "date": "24 déc.",
+    "url": "https://fr.investing.com/news/economic-indicators/linflation-ipc-de-tokyo-atteint-un-sommet-de-18-mois-en-decembre-3746184",
+    "date": "25 déc.",
     "impact": "flat"
+   },
+   {
+    "titre": "SoftBank suspend ses plans d’introduction en bourse de son centre de données IA",
+    "resume": "SoftBank a décidé de suspendre l'introduction en bourse de son centre de données dédié à l'intelligence artificielle.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/stock-market-news/softbank-suspend-ses-plans-dintroduction-en-bourse-de-son-centre-de-donnees-ia-3746192",
+    "date": "25 déc.",
+    "impact": "baisse"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Fusion de Centerspace avec IRT prévue le 04/01, dividende déclaré",
-    "resume": "Centerspace prévoit de fusionner avec IRT le 4 janvier et a déclaré un dividende.",
+    "titre": "Les actions chinoises des terres rares s’envolent après les restrictions américaines sur les puces",
+    "resume": "Les actions chinoises liées aux terres rares grimpent suite aux restrictions américaines sur les puces.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/company-news/fusion-de-centerspace-avec-irt-prevue-le-0401-dividende-declare-93CH-3746164",
-    "date": "24 déc.",
-    "pourquoi": "Cette opération concerne le secteur immobilier (REITs). Il faut surveiller la finalisation de la fusion et l'impact sur le rendement pour les actionnaires.",
-    "impact": "flat"
-   },
-   {
-    "titre": "FullBeauty réaffirme son offre de 20M$ sur DXLG avant le vote du 29 décembre",
-    "resume": "FullBeauty réaffirme son offre d'achat de 20 millions de dollars sur DXLG avant un vote crucial.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/company-news/fullbeauty-reaffirme-son-offre-de-20m-sur-dxlg-avant-le-vote-du-29-decembre-93CH-3746129",
-    "date": "24 déc.",
-    "pourquoi": "Cela signale une possible acquisition dans le secteur du commerce de détail. L'issue du vote déterminera l'avenir de l'action DXLG.",
+    "url": "https://fr.investing.com/news/stock-market-news/les-actions-chinoises-des-terres-rares-senvolent-apres-les-restrictions-americaines-sur-les-puces-3746195",
+    "date": "25 déc.",
+    "pourquoi": "Cela pourrait influencer le secteur technologique et les chaînes d'approvisionnement mondiales dépendantes de ces matériaux.",
     "impact": "hausse"
    },
    {
-    "titre": "L’action Five Below atteint un plus bas de 52 semaines à 173,01$",
-    "resume": "L'action Five Below a touché un plus bas sur 52 semaines à 173,01 dollars.",
+    "titre": "Les actions de Japan Tobacco progressent après le soutien d’Imperial Brands",
+    "resume": "Le titre Japan Tobacco progresse après avoir reçu le soutien d'Imperial Brands.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/company-news/laction-five-below-atteint-un-plus-bas-de-52-semaines-a-17301-93CH-3746081",
-    "date": "24 déc.",
-    "pourquoi": "Ce signal faible dans le secteur de la distribution à bas prix pourrait indiquer des difficultés opérationnelles ou une désaffection des investisseurs à surveiller.",
+    "url": "https://fr.investing.com/news/stock-market-news/les-actions-de-japan-tobacco-progressent-apres-le-soutien-dimperial-brands-3746199",
+    "date": "25 déc.",
+    "pourquoi": "Un mouvement stratégique entre acteurs majeurs peut dynamiser le secteur du tabac.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "L'action Shein en baisse de 27 % depuis son introduction en Bourse en septembre",
+    "resume": "L'action Shein a chuté de 27 % depuis son introduction en Bourse en septembre.",
+    "source": "FashionUnited",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3YzbVNmaVhwUG9hZVVvTGV3TldhRmUybTdKNFYwSmdzYktHbFR2YVktRlQzcktrMUdZSVVRb0x6UVpYYV9saXVyTFRuaGhlR1JVWEc4TTlwRVZOd1lnRDNsaXhOVDJocWVlZTRUUDNPdERPY085NHBILW1sNm4xWExBdFpSVDBocjY2V1lGbWdOalVIVDZWbUdsaUp1QmgzSEF2MzFjZmNHSUQ0Q3VxY1dJTTF4ODlZdlViMUxmVElCVnZEVl9ZWi1wejg0dFU?oc=5",
+    "date": "25 déc.",
+    "pourquoi": "Cette performance décevante est à surveiller pour le secteur du e-commerce et de la fast fashion.",
     "impact": "baisse"
    }
   ]
  },
  "immo": {
-  "updatedAt": "2026-12-24T23:44:37+00:00",
-  "resume": "Les taux d'intérêt restent élevés, impactant le pouvoir d'achat immobilier, tandis que le taux du Plan épargne logement va augmenter en 2027. Le marché montre des signes de ralentissement dans certaines régions comme l'Alsace, et les passoires thermiques sont particulièrement touchées. Les investisseurs attendent les bilans de l'année 2026 et les perspectives pour 2027 pour ajuster leurs stratégies.",
+  "updatedAt": "2026-12-25T13:37:12+00:00",
+  "resume": "Le dispositif fiscal Denormandie est prolongé jusqu'à la fin de l'année 2028. Le marché immobilier montre des signes de ralentissement, notamment à Strasbourg, tandis que les taux de crédit restent élevés. La Fnaim présentera son bilan annuel et ses perspectives pour 2027 à la mi-janvier.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Paris exige 10 079 € de revenus pour acheter un T3, Mulhouse 1 546 € : le classement de 31 villes - www.actual-immo.fr",
-    "resume": "L'accès à la propriété varie fortement selon les villes, exigeant par exemple plus de 10 000 € de revenus mensuels à Paris contre environ 1 500 € à Mulhouse pour un T3.",
+    "titre": "Denormandie prolongé jusqu'à fin 2028 : faut-il vraiment attendre pour acheter dans l'ancien ? - www.actual-immo.fr",
+    "resume": "Le dispositif Denormandie, destiné à encourager la rénovation dans l'ancien, est prolongé pour quatre années supplémentaires.",
     "source": "www.actual-immo.fr",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xV1p5bUJrSW5vdFktZDlraGhpbDlWaEs3bVN3aGdkcTdXQ1BFRHVBb0xqdUtMOXdTZEZ1cjU2N1IxWHFCaldDZF9xUzZMd2R3WERMQkRmTTVqU1FG?oc=5",
-    "date": "24 déc.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Plan d'épargne logement : ce qui change avec le nouveau taux officiel à 2,50% à partir de janvier 2027",
-    "resume": "Le taux officiel du Plan d'épargne logement (PEL) passera à 2,50 % pour les nouveaux contrats ouverts à partir de janvier 2027.",
-    "source": "MoneyVox",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWWVTODZUSGVzaHNKOTdBcURnNDBxNVhENENLWW9SZlYzS3lrdGU0OGt4dEdRLUNkVTBnakJ6dl9FMnJxSk5tN3NLS2dVNTFkX0NhM2E3dlpLaDU0YmxEeHpONl9md2M1Q0wtZDZ1dkNFZ1QydUtIbExvUERJaWR1SmwydkdKX2txazBYeUh3WXB0b2lOaVhJejFOOTNQbDBubE5zQTVBa3ZkWTVIYm8xSmhvbXE1bkNRbm9nODktUEM3U2RUQTFyd1FGSUEzeWFITjJYZDZVNG5rX0xhUU1pckY4MA?oc=5",
-    "date": "24 déc.",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BdW9xUm5NMEdOSjFWcXBtcm1ab1hFTy01aUxuQ09jUEMwVUN1ZDFhRVdraHc0aFVYREhScmYzcVM4T2JwQ0RoaEhhMFBibnVPS2RVaVo3SQ?oc=5",
+    "date": "25 déc.",
     "impact": "flat"
    },
    {
     "titre": "Ventes figées, Strasbourg à -4,4 % : pourquoi le marché alsacien et mosellan cale avant 2027",
-    "resume": "Le marché immobilier alsacien et mosellan se fige, avec une baisse des prix de 4,4 % enregistrée à Strasbourg.",
+    "resume": "Le marché immobilier en Alsace et Moselle connaît un coup d'arrêt, avec une baisse des prix de 4,4 % enregistrée à Strasbourg.",
     "source": "Actual Immo",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zOG1rc0JiTTJFQTVON2FCenRDWEVWcmtKbmZKMnI3MzNxd2FTRHo5TnNMZXVzaVRuZmtnSkZucmdXUzBYdDNFT3BodG1Oa2NYaW5IUjR6T3o?oc=5",
     "date": "24 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "Passoires thermiques : les maisons plus touchées que les appartements",
-    "resume": "Les maisons individuelles sont plus fréquemment classées comme passoires thermiques que les appartements.",
-    "source": "SeLoger",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUswcng4NzVydDlUN2RteW9aSUJfY3hLR2FnblRIaVNPUVIybDhWM1JjbUlYQkRBNTlnNWdlWUp4T1NhR3hHWUw0blg5bVlSd3EwbWpPY1lCU2IyUlZwYTIyVUR3S0t2NkF2dGJwNHppWm5lWERXRTdUMVRYNF9fZHNOcjlXMWo5WjY3eHZLLTdIa1U1WHVPQTEwbHZwMzFzZXgzNXZkd204NVpHODVUTnMxcDlBU1psZENjZDJFVzg?oc=5",
+    "titre": "Les données de Freddie Mac montrent que les taux hypothécaires sont restés au-dessus de 7 % pendant 13 semaines.",
+    "resume": "Aux États-Unis, les taux hypothécaires se maintiennent au-dessus du seuil de 7 % depuis plus de trois mois.",
+    "source": "fr.qz.com",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRlBLRlhJRnJJMUFjZ09NYUlEMGIwWXFiX01OOEZTdk5QYUE0UXB6OVl4TlQzMElxQjM0TF92THlsajNhc1NYVklocjNiT0p6VU1NMFJNVy1ESjlVeGlyd1d4WjJjdmg1bWRZdmZUbU9RTS03VU1KcFFoNzIydVNvekVjQXp1R0p0cVVz?oc=5",
     "date": "24 déc.",
-    "impact": "baisse"
+    "impact": "flat"
    },
    {
-    "titre": "Taux d’usure au 1er janvier 2027 : pourquoi cette hausse pourrait faciliter certains crédits immobiliers et rachats de crédits",
-    "resume": "La hausse du taux d'usure prévue pour le 1er janvier 2027 pourrait débloquer l'accès à certains crédits immobiliers.",
-    "source": "Crédit News",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdldtWkZvenctdk92VXROVmVkTWhpSEkzRC1LU0hwMTJMcEYwcGpsZmFYSkh0QWFFcWZxWE1QU1lfNmZqZ2FtSEhDYjZ2MWZWTkJMdml0QVdUbU9KUFpzaVNuYTlRaDcwSUtabmEyZnBRekpmZjFtUnphcm5hTVV0VXJaZEtnbW1YQVQyZS1fZC0wMm5pdEZHTXRIbU80SlFDWlU4eF81NUFMTkYyeDF6dENCS21jUzdWRXh3S0U0dHM2QTZ5TGtrbldDc3FJVENqQ2l1WXg5cXFuTmNfYld0cVA2aHM?oc=5",
+    "titre": "Immobilier : la Fnaim présentera son bilan 2026 et ses scénarios pour 2027 le 14 janvier",
+    "resume": "La Fnaim dévoilera le 14 janvier son analyse de l'année 2026 et ses prévisions pour le marché immobilier en 2027.",
+    "source": "Revue économique de France",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VdWhGRGY1Q1hJT285QWZBd0VONkEzNm1BZXBRV0owdzlTYnBjczd5MjhwekxJSl85ek9lalhWRUlwWE9tQzVkb1FvUnNVSXlJVi1taE14WFNkM1JOUWtSYUJmYllDMHQ3Qks2ODZ0MHNiczNhT0hmc1F6cw?oc=5",
     "date": "24 déc.",
-    "impact": "hausse"
+    "impact": "flat"
    },
    {
     "titre": "Kaliti piraté : les données des acheteurs de logements exposées",
-    "resume": "L'entreprise Kaliti a subi un piratage, exposant les données personnelles d'acheteurs de logements.",
+    "resume": "La société Kaliti a subi un piratage, exposant les données personnelles d'acheteurs de logements.",
     "source": "FrenchBreaches",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1FxRENqU0dvTldvX3hfVzNQTmNMZVBJNnc3SjBhYVUwMmlpbHB5aVJiV1NFZHNYSGpuVjA0N3B1eUpfdWE1MG9RSFVOd0ZDSmx3cmdYeE13Z082ZjNzWVJVc3dUak8wa2V2NFlYeVhUVzRHWUZFUWNsbVN4ckVwSmM5M1RJak9pNVZfMFdRNWtfNlZ3WFkzS2p0UTJSZ25EWnptaVN6RDZ1SXFjeFJzMzVBWGl1dw?oc=5",
+    "date": "24 déc.",
+    "impact": "flat"
+   },
+   {
+    "titre": "Vendre son appartement : Quels diagnostics immobiliers et documents de copropriété fournir à l’acheteur ?",
+    "resume": "Un rappel est fait sur l'obligation de fournir divers diagnostics et documents de copropriété lors de la vente d'un appartement.",
+    "source": "MySweetImmo",
+    "url": "https://www.mysweetimmo.com/2026/12/24/diagnostics-obligatoires-vente-appartement/",
     "date": "24 déc.",
     "impact": "flat"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
-  "niche": []
+  "niche": [
+   {
+    "titre": "Dépôt de garantie jamais versé par l'acheteur et vente manquée : demander réparation au notaire",
+    "resume": "La responsabilité d'un notaire peut être engagée si une vente échoue à cause d'un dépôt de garantie non versé.",
+    "source": "Reda KOHEN",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZjBjRnVJYkJfNGI2M0hYSThGOEhFR1FIeVl2MHNWZWpvV0lKbWdvUlVyYkg1cjE1VlpTNFhGMHRSY1JTZGwyT3NncEhMdEtvSHNBbjdOVF9RSmpkUTZnZGJGRF9sRUp2UG00czJxdlRMNjBVcG1lVEhtZTJxd1o3MENmZ3VyNUVzLUpJS2VMdjhKbDF1cUpZQjdJVlJKdw?oc=5",
+    "date": "25 déc.",
+    "pourquoi": "Cela souligne l'importance de la vigilance juridique sur le processus de transaction pour sécuriser ses investissements.",
+    "impact": "flat"
+   },
+   {
+    "titre": "\"Un poumon de fraîcheur\" : la mise en vente d'un espace vert classé \"Jardin remarquable\" inquiète et mobilise plus de 900 signataires",
+    "resume": "La mise en vente d'un espace vert classé suscite l'inquiétude locale et une mobilisation citoyenne.",
+    "source": "France 3 Régions",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPeGdFUk9IWDQzdERYTWUxTXVWeHpfWGI0YVA4MFpLUzBHVDI0cUVHYVlKUURUX2dLd1AwTjhDdHlNNDQ5UTZGYVRiMkFUWUNrSGtZN2IyVV9VRFlOUFZQVDdhS3FjVGFwbENBamdNWnZxWnNhUnBJR1RCeWdIN0FhTnVHWVZJVlJ1aWNmWm90aHRQNExKcmtNZURPQXhHbWxtQ0VfS3ZnNy10YlZYNjRWVFFsSUxPZzJJN2NWVkpGUzFId2ZXM3JvMGYzLWxBNE9zblplck9reGdwMHlGMDBlZEgwdzFOM183MTlUVVVrejRrWmRndnhBMzV5b3dUODl5MEhCclFoTXBZR2pEcUNfMXhTRzd2UXBsdEprakh3?oc=5",
+    "date": "25 déc.",
+    "pourquoi": "Cela illustre les risques de blocage ou de réputation lors de projets sur des terrains sensibles ou classés.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Caution limitée à un montant ou à 50 % du prêt, la banque réclame davantage : vérifier le plafond et faire recalculer la somme",
+    "resume": "Des banques peuvent réclamer des sommes supérieures au plafond de cautionnement initialement prévu.",
+    "source": "Reda KOHEN",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjVTcGJnTWp5QTlaWExKS3dCQy1FdTZJQkRjcFZmN1p6U1hLUlhUenlqc2Y4alY0N2YxZlNsVTMxN2MwbThSVlF4WmJCdmRsY0FqNWp6RTNxelQ2YUFNMXl2VTN1dmZJc2F1UUdkUWlKWFRpSWZ2Y1NGQWtnS0dSTjBpX19NQzZqZURiNWJ3bGpDcVVKZ2JUSE5YYjRnZ21pSG1nUldXQXRTMDQza2hLamRn?oc=5",
+    "date": "25 déc.",
+    "pourquoi": "Il est crucial pour les investisseurs de vérifier précisément les limites de leurs engagements de caution.",
+    "impact": "flat"
+   }
+  ]
  }
 }
