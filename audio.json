@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T10:38:03+00:00",
+ "updatedAt": "2026-12-25T18:44:06+00:00",
  "radios": [
   {
    "label": "franceinfo",
@@ -136,13 +136,13 @@
   {
    "label": "NRJ",
    "cat": "Musique",
-   "name": "NRJ",
-   "url": "https://scdn.nrjaudio.fm/adwz2/fr/30001/mp3_128.mp3",
+   "name": "Nrj Hits",
+   "url": "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits",
    "logo": "logos/nrj.png",
-   "homepage": "",
-   "codec": "MP3",
+   "homepage": "https://www.nrj.fr/webradios/mur-des-radios/nrj-hits",
+   "codec": "AAC+",
    "bitrate": 128,
-   "uuid": "5b277ab5-f696-4b46-ad43-cf7780431605",
+   "uuid": "36eba167-5c51-4421-98f0-d2cda24be928",
    "logoSource": "https://thumb.wikimedia.org/wikipedia/fr/thumb/c/ca/Nrj2014.png/330px-Nrj2014.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
  ],
@@ -482,6 +482,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "6 Crypto Predictions for 2027 | David Hoffman",
+     "date": "2026-12-25T11:30:00+00:00",
+     "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01MAN7V39FTHACFEDKRVWX1DHS.mp3",
+     "duration": "1362",
+     "desc": "What will define crypto in 2027? David Hoffman shares six predictions on AI’s growing influence, Bitcoin’s biggest challenge, Ethereum’s outlook, and which assets and sectors are positioned to win. --- 📣SPOTIFY PREMIUM RSS FEED | USE CODE: SPOTIFY24 https://ba…"
+    },
+    {
      "title": "Is the Government Going to Ban Open Weight Models? | Jacob Robinson",
      "date": "2026-12-21T11:30:00+00:00",
      "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01MAC2VQA96FZJVN57BEB58SWV.mp3",
@@ -515,13 +522,6 @@
      "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01M9HRJFQSVKFF4GYPF51WW474.mp3",
      "duration": "4534",
      "desc": "Bitcoin is entering wartime mode. Ryan and David unpack the historic crypto selloff, AI’s threat to cryptography, Bitcoin’s controversial survival plan, and Ethereum’s opportunity to challenge its dominance. --- 📣NEAR | PRIVATE MONEY SUMMIT https://bankless.cc…"
-    },
-    {
-     "title": "Bitcoin’s Next Steps: New Signatures, Freezing Coins, & Bigger Blocks | Rob Hamilton",
-     "date": "2026-12-09T11:30:00+00:00",
-     "audio": "https://pscrb.fm/rss/p/episode.flightcast.com/01M9D42ZH8YVDZA5BB4DHJZAP8.mp3",
-     "duration": "4967",
-     "desc": "AI may be a more immediate threat to Bitcoin than quantum computers. Rob Hamilton, CEO of AnchorWatch and organizer of the Bitcoin Red Team, joins David Hoffman to unpack why Bitcoin developers are mobilizing around new signature schemes, how a post-quantum mi…"
     }
    ]
   },
@@ -590,6 +590,13 @@
    "spotify": "",
    "episodes": [
     {
+     "title": "[REDIFF] « Loups-Garous » : 25 ans après la sortie du jeu culte, son co-créateur raconte comment tout a commencé",
+     "date": "2026-12-25T15:00:00+00:00",
+     "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b25023f66247488f92359f2/media.mp3",
+     "duration": "33:17",
+     "desc": "[Première diffusion le 1 janvier 2026] « Les Loups-Garous de Thiercelieux » est un des jeux de société français les plus vendus dans le monde, il s’est écoulé à 7 millions d’exemplaires. Dans ce jeu à rôle caché, les joueurs sont séparés en deux équipes : les …"
+    },
+    {
      "title": "[REDIFF] Artemis II : le vertige du retour vers la Lune",
      "date": "2026-12-24T15:00:00+00:00",
      "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b25019366247488f92359f1/media.mp3",
@@ -623,13 +630,6 @@
      "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b25604366247488f92359f4/media.mp3",
      "duration": "25:39",
      "desc": "Le 19 novembre, Marie-Eve Atys est décédée subitement aux urgences après s’être sentie mal à son domicile. Sa famille met en cause l’intervention des secours et sa prise en charge à l'hôpital de Gonesse (Val-d’Oise). Elle a déposé plainte contre X. Ce cas n’es…"
-    },
-    {
-     "title": "Grand Paris Express, le « supermétro » francilien super en retard",
-     "date": "2026-12-17T16:02:51+00:00",
-     "audio": "https://sphinx.acast.com/p/acast/s/code-source/e/6b24071abb44d610488552c1/media.mp3",
-     "duration": "21:33",
-     "desc": "C’est le futur supermétro francilien : le Grand Paris Express. Un métro automatisé, dépassant les 100 km/h en vitesse de pointe, avec notamment une grande boucle autour de Paris. Le Grand Paris Express doit permettre, à terme, de relier les banlieues d’Île-de-…"
     }
    ]
   },
