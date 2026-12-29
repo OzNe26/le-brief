@@ -1,143 +1,143 @@
 {
  "general": {
-  "updatedAt": "2026-12-29T02:35:09+00:00",
-  "resume": "Les tensions internationales sont vives après que les États-Unis ont mené des frappes militaires sur Cuba, provoquant de nombreuses condamnations mondiales. En France, le ministère de l'Économie a annoncé avoir été victime d'une cyberattaque ayant entraîné un vol de données sur le site du cadastre. Par ailleurs, la guerre à Gaza se poursuit et le bilan humain aurait atteint le seuil des 75 000 morts.",
+  "updatedAt": "2026-12-29T14:55:23+00:00",
+  "resume": "La tension internationale est montée d'un cran après des frappes américaines sur Cuba, tandis que la Finlande a annoncé l'achat de radars suite à l'incursion d'un missile russe. En France, l'actualité est marquée par l'évasion d'un important narcotrafiquant et des perturbations majeures sur le réseau TGV. Le secteur technologique voit Apple et Tesla confrontés à des bugs, alors que la Corée du Nord est accusée de cyberattaques massives.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Les frappes de Donald Trump sur Cuba condamnées à travers le monde, de nombreux appels au dialogue",
-    "resume": "Les États-Unis ont bombardé des cibles militaires dans le port de La Havane à Cuba, une action condamnée par de nombreux pays et l'ONU.",
+    "titre": "Des milliers de Cubains rassemblés à La Havane pour protester contre l'attaque des États-Unis",
+    "resume": "Des milliers de Cubains ont manifesté à La Havane suite à des bombardements américains sur le port de la capitale, une action justifiée par Donald Trump mais dénoncée par l'ONU.",
     "source": "France 24",
-    "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-des-milliers-de-cubains-rassembl%C3%A9s-%C3%A0-la-havane-pour-protester-contre-l-attaque-des-%C3%A9tats-unis",
     "date": "29 déc.",
     "impact": "flat",
     "categorie": "Monde"
    },
    {
-    "titre": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
-    "resume": "Le ministère de l'Économie français a signalé une intrusion et un vol de données personnelles sur le site cadastre.gouv.fr, entraînant l'interruption du service.",
-    "source": "Le Monde",
-    "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
-    "date": "28 déc.",
+    "titre": "Quelques jours après avoir abattu un missile russe qui avait pénétré son espace aérien, la Finlande annonce qu'elle va se doter d'un système radar antidrones",
+    "resume": "La Finlande va acquérir un système radar antidrones pour 80 millions d'euros, quelques jours après avoir abattu un missile de croisière russe dans son espace aérien.",
+    "source": "BFMTV",
+    "url": "https://www.bfmtv.com/economie/entreprises/defense/quelques-jours-apres-avoir-abattu-un-missile-russe-qui-avait-perpetre-son-espace-aerien-la-finlande-annonce-qu-elle-va-se-doter-d-un-systeme-radar-antidrones_AD-202612290203.html",
+    "date": "29 déc.",
+    "impact": "flat",
+    "categorie": "Monde"
+   },
+   {
+    "titre": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d'une erreur des magistrats, a disparu",
+    "resume": "Un important narcotrafiquant condamné à 12 ans de prison, Mouez Kattoursi, s'est volatilisé après avoir été libéré par erreur et assigné à résidence.",
+    "source": "franceinfo",
+    "url": "https://www.franceinfo.fr/societe/justice/le-narcotrafiquant-mouez-kattoursi-remis-en-liberte-a-la-suite-d-une-erreur-de-la-justice-a-disparu_8347511.html#xtor=RSS-3-[lestitres]",
+    "date": "29 déc.",
     "impact": "flat",
     "categorie": "France"
    },
    {
-    "titre": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
-    "resume": "Selon le ministère de la Santé du Hamas, le bilan de la guerre dans la bande de Gaza a dépassé les 75 000 morts.",
-    "source": "France 24",
-    "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
-    "date": "28 déc.",
+    "titre": "Les renseignements sud-coréens estiment que la Corée du Nord a dérobé 6,5 milliards d'euros à des entreprises étrangères via des cyberattaques en 2026",
+    "resume": "Les services de renseignement sud-coréens estiment que la Corée du Nord a dérobé 6,5 milliards d'euros à des entreprises étrangères via des cyberattaques en 2026.",
+    "source": "BFMTV",
+    "url": "https://www.bfmtv.com/economie/international/les-renseignements-sud-coreens-estiment-que-la-coree-du-nord-a-derobe-6-5-milliards-d-euros-a-des-entreprises-etrangeres-via-des-cyberattaques-en-2026_AN-202612290191.html",
+    "date": "29 déc.",
     "impact": "flat",
-    "categorie": "Monde"
+    "categorie": "Tech"
    },
    {
-    "titre": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie",
-    "resume": "Vladimir Poutine a reconnu la responsabilité de la Russie dans l'intrusion d'un missile en Finlande, évoquant un problème technique.",
-    "source": "RFI",
-    "url": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie",
-    "date": "28 déc.",
+    "titre": "Vous n’avez plus de stockage sur votre iPhone ? Un bug des AirPods Pro est peut-être responsable",
+    "resume": "Un bug lié aux mises à jour des AirPods Pro 3 entraîne une accumulation massive de données système sur certains iPhone, saturant leur stockage.",
+    "source": "Numerama",
+    "url": "https://www.numerama.com/tech/2409385-vous-navez-plus-de-stockage-sur-votre-iphone-un-bug-des-airpods-pro-est-peut-etre-responsable.html",
+    "date": "29 déc.",
     "impact": "flat",
-    "categorie": "Monde"
+    "categorie": "Tech"
    },
    {
-    "titre": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
-    "resume": "Suite aux frappes américaines, les autorités aériennes mondiales ont interdit le survol de Cuba, perturbant fortement le trafic aérien.",
-    "source": "Le Monde International",
-    "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
-    "date": "28 déc.",
+    "titre": "\"C'est toujours le consommateur qui paye à la fin\": une nouvelle taxe qui arrive le 1er janvier en Alsace agace les professionnels",
+    "resume": "Une nouvelle taxe au kilomètre pour les poids lourds sera instaurée en Alsace au 1er janvier, provoquant la colère des professionnels qui craignent une répercussion sur les prix.",
+    "source": "BFMTV",
+    "url": "https://rmc.bfmtv.com/actualites/societe/transports/c-est-toujours-le-consommateur-qui-paye-a-la-fin-une-nouvelle-taxe-qui-arrive-le-1er-janvier-en-alsace-agace-les-professionnels_AV-202612290208.html",
+    "date": "29 déc.",
     "impact": "flat",
-    "categorie": "Monde"
-   },
-   {
-    "titre": "RER B : La circulation reste interrompue pour une durée indéterminée au sud de Paris",
-    "resume": "La circulation du RER B au sud de Paris reste interrompue pour une durée indéterminée suite à un incendie en gare de Massy-Palaiseau.",
-    "source": "20 Minutes",
-    "url": "https://www.20minutes.fr/societe/4272486-20261228-rer-b-circulation-reste-interrompue-duree-indeterminee-sud-paris?at_medium=display&at_campaign=149",
-    "date": "28 déc.",
-    "impact": "flat",
-    "categorie": "France"
+    "categorie": "Économie"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview"
  },
  "crypto": {
-  "updatedAt": "2026-12-29T02:35:09+00:00",
-  "resume": "Le marché crypto termine l'année 2026 sous pression, marqué par une forte baisse annuelle du Bitcoin et l'arrêt des achats stratégiques de MicroStrategy. Malgré ce contexte difficile, les ETF Bitcoin ont enregistré des entrées de capitaux et certaines plateformes mettent en place des mesures de sécurité post-quantique. La régulation progresse également avec de nouvelles lois et licences en Azerbaïdjan et au Vietnam.",
+  "updatedAt": "2026-12-29T14:55:23+00:00",
+  "resume": "Le Bitcoin tente de rebondir autour des 50 000 dollars après une année 2026 difficile marquée par une forte baisse. Alors que la Russie criminalise le minage non déclaré, le Kazakhstan intègre sa production à une réserve d'État. En parallèle, les réseaux Ethereum et Solana se préparent aux futures menaces informatiques en testant des défenses post-quantiques.",
   "chiffres": [
    {
     "label": "Bitcoin (BTC)",
-    "valeur": "≈ 48 500 $",
-    "variation": "−1,59 % (24 h)",
+    "valeur": "≈ 48 255 $",
+    "variation": "−1,57 % (24 h)",
     "sens": "baisse"
    },
    {
     "label": "Ethereum (ETH)",
-    "valeur": "≈ 1 538 $",
-    "variation": "−2,57 % (24 h)",
+    "valeur": "≈ 1 547 $",
+    "variation": "−1,76 % (24 h)",
     "sens": "baisse"
    },
    {
     "label": "Solana (SOL)",
-    "valeur": "≈ 59,03 $",
-    "variation": "−1,27 % (24 h)",
+    "valeur": "≈ 59,48 $",
+    "variation": "−1,06 % (24 h)",
     "sens": "baisse"
    },
    {
     "label": "XRP (XRP)",
-    "valeur": "≈ 0,76 $",
-    "variation": "−3,28 % (24 h)",
+    "valeur": "≈ 0,75 $",
+    "variation": "−2,68 % (24 h)",
     "sens": "baisse"
    }
   ],
   "items": [
    {
-    "titre": "Crypto : 2026 est-elle la pire année de l’histoire ? Le bilan en chiffres",
-    "resume": "L'année 2026 se clôture sur un bilan très négatif pour le marché crypto, avec une perte de valeur significative pour le Bitcoin et un nombre record de piratages.",
-    "source": "Cointribune",
-    "url": "https://www.cointribune.com/crypto-2026-est-elle-la-pire-annee-de-lhistoire-le-bilan-en-chiffres/",
-    "date": "28 déc.",
+    "titre": "Que s'est-il passé sur Bitcoin en 2026 ?",
+    "resume": "Le Bitcoin enregistre une perte de près de 45 % sur l'année 2026, tandis que les ETF américains connaissent leurs premières sorties nettes annuelles.",
+    "source": "Cryptoast",
+    "url": "https://cryptoast.fr/bitcoin-bilan-2026-etf-strategy-minage-quantique/",
+    "date": "29 déc.",
     "impact": "baisse"
    },
    {
-    "titre": "Strategy n’achète pas de Bitcoin pour la première fois depuis octobre",
-    "resume": "MicroStrategy a interrompu sa série d'achats hebdomadaires de Bitcoin pour la première fois depuis octobre, préférant racheter ses propres actions.",
-    "source": "CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcUFISGxQMGlTODVtN2NWQlRSR1A0RHlVTV9FaC1vcmlOR2VVVmhueTZkNFVGTXpZb3l1emlmR0ppTk9GYkJyc0JZeEJPNGtFdTY0emVsLXo1LVVtV01XWDQyQkJ6VUZDeXQ3aWZSZG5SaEt5dG11MjFmV1lyRnl6R1E3Y1FaQ2FaTXhHREhsWDdpVFdfVXc?oc=5",
-    "date": "28 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Les ETF Bitcoin attirent 282 millions de dollars la veille de Noël et effacent les sorties de la semaine",
-    "resume": "Les fonds indiciels (ETF) adossés au Bitcoin ont attiré 282 millions de dollars la veille de Noël, compensant les sorties de fonds de la semaine.",
-    "source": "CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlNxZER4aWtRSXBXQ25IaHd2NS1kZU04U3M0VTdBVlhrZlh5Wk1GVWdfZ3ByTE5oTUVaVHNpUEhSQ0YtWjFVQ2w4eHZIc1B5d2xTNXZENlZlQXpBNU4tZ2tQTk52ZzJHc1h2aGJZVjNITkE4U1lQLTltY2FsNWh3RDdmd2ktb2NGV01mN19YSEY?oc=5",
-    "date": "28 déc.",
+    "titre": "Le Bitcoin dépasse 49.000$ alors que les marchés asiatiques rebondissent",
+    "resume": "Le cours du Bitcoin a dépassé les 49 000 dollars, soutenu par un rebond des marchés asiatiques.",
+    "source": "Investing.com France",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONWJEek1Lc1B2SVUwcmlXcHJPU3FLbEpfbVIzN2JkQlB6VnFCUDlPTU5wMHZCeVpYTldROGJKT2VjUUFmTmtSNW4zRy1wWnZwQ2FIR1o4eVBUdTFfQkQ2cUJzbTBUMlhjYUNSMHFhZDRnZ0c4b2tMZ3NqSWlLLW1ZUnZITkY0eXFETUFnVXFVR0RLeDFma1dVd0c3YS12SWxWM0ZCWUtXQ3M2NWozS2htUS1oV3J0dlNsbnJ4LUFubldUck9EZWRj?oc=5",
+    "date": "29 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "Lido retire 400 millions de dollars en Ethereum à un opérateur après une faille de sécurité",
-    "resume": "La plateforme Lido a retiré 400 millions de dollars en Ethereum à un opérateur suite à la découverte d'une faille de sécurité.",
-    "source": "CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN1l3TnRTRE9PemNGLUpkdm1zSkZHcTVlS0tJZWxWdExqQnM2blBvTERiOXRiR1poMF9naGJHSG11eHF4RUVISzdYQ1ZuQW9vM2QtTGkzSlFwNnZyOTdLbHJySXgwRWVNMG83R2dwM0xSc0R6M2ZremVvSC1TZ0ZkMmV5RTVuU1JuZnpWMXphbzJLMzBvc3RCRg?oc=5",
+    "titre": "Miner du Bitcoin sans se déclarer peut coûter 5 ans de prison en Russie",
+    "resume": "La Russie a promulgué une loi punissant le minage de cryptomonnaies non déclaré de peines allant jusqu'à 5 ans de prison.",
+    "source": "Cryptoast",
+    "url": "https://cryptoast.fr/miner-du-bitcoin-sans-se-declarer-peut-couter-5-ans-de-prison-en-russie/",
     "date": "29 déc.",
     "impact": "flat"
    },
    {
-    "titre": "Corée du Sud : contrôles quantiques pour listings crypto",
-    "resume": "La Corée du Sud prévoit d'imposer des contrôles de sécurité post-quantique pour l'enregistrement de nouvelles cryptomonnaies sur les plateformes.",
-    "source": "FinanceFeeds",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeVNSdzRhS3J4VTdldlljMHJxVWl5Vzd1MFpwOFZ5d2ZUQmk2VXlGVDRVQ3NGOHhGUnRyUVhjQlhSa0JYSUZnbVg4WlFhQlA5MlU4Uzc5UmRXTW44eFFDLW9sODFLQUNBZGxoMnVqSjRMVGc3N09jelZYSXFBQlFSOHZVV3hXQzBaN3BnTmg2dGdUTE5iUS1yMEZiUQ?oc=5",
-    "date": "28 déc.",
+    "titre": "Ethereum teste sa défense post-quantique avec plus de 45 000 validateurs",
+    "resume": "Ethereum teste actuellement sa résistance post-quantique avec la participation de plus de 45 000 validateurs.",
+    "source": "Cryptoast",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSTllDOEROSVJqQzNqck1HbVd4c2FFc2EtdFRFdF9CRTZpd01OOVFaR2UtNVpzWHhsYUNoS1RwQU1PcVloSnh1R0s0R0s4WnpKZlZadFBJVmJSZ3hEY01OYVRJUElhdHNaMWg4bUlFQQ?oc=5",
+    "date": "29 déc.",
     "impact": "flat"
    },
    {
-    "titre": "L'Azerbaïdjan adopte une loi interdisant les paiements en crypto, ouvrant un marché régulé",
-    "resume": "L'Azerbaïdjan a adopté une législation interdisant les paiements en cryptomonnaies tout en créant un cadre pour un marché régulé.",
-    "source": "Cryptopolitan",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVc2NlA3VlFlNjJrWlJ1S3R2V0dyYm5pc08yWDhraWdEY0FZMUxUMlhLTEVQblJYYzg1amc0dDhmMFhxUHFDSlgzTWljb2tfckk1NW1pYnpSUkZpR3FXRFFTSEdsX3NGQmtZVHVrck5PbTNDUFR4bXB1NGJ5Z3A3VGJqWGljdnByOFBkV3hKc3JMdHpod0VSUi05bUtZSGY1SFYtWklR?oc=5",
-    "date": "28 déc.",
+    "titre": "Mt. Gox déplace 34 358 bitcoins : faut-il s’inquiéter ?",
+    "resume": "La plateforme Mt. Gox a déplacé plus de 34 000 bitcoins, ravivant les craintes d'une pression vendeuse sur le marché.",
+    "source": "EduBourse",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nUGZyRG0zWkRsSDV0Qnc3U2xadElZeV9jZjVnM2l6c0dnMXBpTG5kb2I1SFp4MVpLRU4xczluWE5QMXBVYnlSSTdMeWZWUEg4OEtOdmYwLUxqRjRoaWJZSVFnVzRyZGJsZUs5Q0lB?oc=5",
+    "date": "29 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Crypto : Les actions tokenisées sur Solana dépassent 2,4 millions de porteurs",
+    "resume": "Solana domine le marché des actions tokenisées avec plus de 2,4 millions de détenteurs, bien que le cours du SOL ne semble pas en profiter.",
+    "source": "Cointribune",
+    "url": "https://www.cointribune.com/crypto-les-actions-tokenisees-sur-solana-depassent-24-millions-de-porteurs/",
+    "date": "29 déc.",
     "impact": "flat"
    }
   ],
@@ -145,109 +145,109 @@
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Bitcoin n'avait jamais connu ça : la difficulté de minage finit l'année en baisse",
-    "resume": "La difficulté de minage du Bitcoin enregistre sa première baisse annuelle en 2026.",
-    "source": "Cryptoast",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUM0TFRtcTJHMDcwOGRHNmlRTkQybzZVQXEzcGk5Qzg2ajBERjd1R1dhQjVrWi1nVTVLMGxDVUwxZjU1RERabGdEY3IzbGZ5Tnlac3pSdXBrOWlkZHM5SUJ1LVR3V1BOYm9sdlZQMzhPRDV3VTYxbV9jN3E1VGR0VFJjN1MzM1lOQWdfNHZuUlI5UFpSU2xtQnYyM1RwV2F0?oc=5",
-    "date": "28 déc.",
-    "pourquoi": "Cela indique une capitulation ou un arrêt des machines par les mineurs face à la baisse des cours, ce qui pourrait réduire la pression de vente à court terme.",
-    "impact": "flat"
-   },
-   {
-    "titre": "SBI ouvrira le stablecoin en yen JPYSC aux portefeuilles Ethereum le 6 janvier",
-    "resume": "SBI rendra son stablecoin en yen JPYSC compatible avec les portefeuilles Ethereum le 6 janvier.",
-    "source": "CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWHhPNjh2UFBYdVNiRTlrQWdLM1dSYnVIMWlLUWZyc0d0ektNUV91cVhyUFVtTUNSTTNLNTVKcEFROWs4T1JiMTFxR1hwVWR6angtdkxycHk0ZXIxUGtlZy0ycXhJUWtHYlZvZTZCMmtXQjhIdl9QeEh0b240R21IY0Y3RnNBUVdnbHc3T2w5aGhMal9PZ19YQmpIakQ?oc=5",
+    "titre": "Les ETF Bitcoin prolongent leur reprise de Noël avec 449 millions de dollars d’entrées en 3 jours",
+    "resume": "Les ETF Bitcoin ont enregistré 449 millions de dollars d'entrées en trois jours.",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0weURLWnF0d2MzV1pFbHhTYWplbzdEZlhlRGJ3MUJ3amdna05IS1F0dWdITHA3bVZsazVuNThCbE8zTW1pUzc3bERVTmpMeTJveDlTeWdRTUtEOWtLbV9aTVJEMnNrZTU1cTlQMW1DZw?oc=5",
     "date": "29 déc.",
-    "pourquoi": "Cette intégration pourrait augmenter l'adoption et la liquidité sur la blockchain Ethereum, reliant la finance traditionnelle japonaise à la DeFi.",
+    "pourquoi": "Cela indique un regain d'intérêt institutionnel à court terme qui pourrait soutenir le cours du Bitcoin.",
     "impact": "hausse"
    },
    {
-    "titre": "Comment réduire votre impôt crypto 2026 avant fin d'année",
-    "resume": "Des stratégies pour réduire l'impôt sur les cryptomonnaies avant la fin de l'année 2026 sont évoquées.",
-    "source": "FinanceFeeds",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KU3NzVm1WOWlxSXZaVE1iVEtJeDlvaUlWTzV2c0tWRGNZTFpwN0tHZ19WdzdnM2pkWkI1cmI3TWpWZW5lYW11T3lWT1J3cGpGYUc0ZGx4MFQ5WWNZamhkaUlmcWJCUGN5MFRuZlNzd0hfLXZJQjB5RHl4NA?oc=5",
-    "date": "28 déc.",
-    "pourquoi": "Cela peut inciter les investisseurs à vendre des actifs en perte pour optimiser leur fiscalité, influençant temporairement les volumes et les cours.",
-    "impact": "baisse"
+    "titre": "Bitcoin : Strategy suspend ses achats et rachète ses STRC",
+    "resume": "Strategy a suspendu ses achats de bitcoins à Noël pour racheter 242,6 millions de dollars de ses propres titres (STRC).",
+    "source": "Cointribune",
+    "url": "https://www.cointribune.com/bitcoin-strategy-suspend-ses-achats-et-rachete-ses-strc/",
+    "date": "29 déc.",
+    "pourquoi": "Ce changement d'allocation de capital par un acteur majeur est à surveiller, car il pourrait signaler une pause dans sa stratégie d'accumulation agressive.",
+    "impact": "flat"
+   },
+   {
+    "titre": "Tron (TRX) enregistre 200 000 nouveaux comptes par jour, mais il y a un bémol",
+    "resume": "Le réseau Tron enregistre 200 000 nouveaux comptes par jour, mais ce chiffre est gonflé car chaque réception de fonds crée une nouvelle adresse.",
+    "source": "BeInCrypto FR",
+    "url": "https://fr.beincrypto.com/tron-ajoute-deux-cent-mille-comptes-catch/",
+    "date": "29 déc.",
+    "pourquoi": "Il faut relativiser la croissance affichée de l'activité sur TRX pour éviter une surévaluation.",
+    "impact": "flat"
    }
   ]
  },
  "actions": {
-  "updatedAt": "2026-12-29T02:35:09+00:00",
-  "resume": "Wall Street a clôturé en légère baisse, affectée par des tensions géopolitiques liées à Cuba et des restrictions dans le secteur des semi-conducteurs. En Europe, la Bourse de Paris a terminé sur une note positive, poursuivant sa tendance haussière. Les investisseurs restent attentifs aux prochaines décisions de la Fed concernant les taux d'intérêt.",
+  "updatedAt": "2026-12-29T14:55:23+00:00",
+  "resume": "Les bourses mondiales, incluant Paris et Tokyo, progressent légèrement, les investisseurs relativisant les tensions géopolitiques à Cuba. L'attention se porte sur la Réserve fédérale américaine (Fed), dont les prochaines décisions sur les taux sont attendues. Le prix de l'or se maintient à la hausse tandis que les rendements obligataires en zone euro augmentent.",
   "chiffres": [
    {
     "label": "Nvidia (NVDA)",
-    "valeur": "≈ 139 $",
-    "variation": "−1,92 % (séance)",
-    "sens": "baisse"
+    "valeur": "≈ 142 $",
+    "variation": "+0,01 % (séance)",
+    "sens": "flat"
    },
    {
     "label": "Apple (AAPL)",
-    "valeur": "≈ 343 $",
-    "variation": "−0,64 % (séance)",
+    "valeur": "≈ 344 $",
+    "variation": "−0,55 % (séance)",
     "sens": "baisse"
    },
    {
     "label": "Microsoft (MSFT)",
-    "valeur": "≈ 462 $",
-    "variation": "−0,96 % (séance)",
+    "valeur": "≈ 464 $",
+    "variation": "−0,62 % (séance)",
     "sens": "baisse"
    },
    {
     "label": "Tesla (TSLA)",
-    "valeur": "≈ 381 $",
-    "variation": "−3,09 % (séance)",
+    "valeur": "≈ 386 $",
+    "variation": "−1,95 % (séance)",
     "sens": "baisse"
    }
   ],
   "items": [
    {
-    "titre": "Wall Street finit en baisse, plombée par la tech et Cuba",
-    "resume": "Les indices américains ont terminé la séance en repli, pénalisés par les valeurs technologiques et l'incertitude géopolitique.",
+    "titre": "Le Cac 40 poursuit timidement sa séquence de huit séances d'affilée en hausse, les marchés ne s'attardent pas sur les frappes américaines à Cuba",
+    "resume": "Le CAC 40 poursuit sa tendance haussière pour la huitième séance consécutive, le marché parisien ignorant l'impact des frappes américaines à Cuba.",
     "source": "Investir Les Echos",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc0NhVWEzd05qS2dSVUhyUjBxR2NQZW93aUFVNnB6YlVQdk82STZ4ZTJVUWt4Tmh2UDYtQ3Q2VmJkOXRscUwyYVFKdjlIbkpMUktkQWhHTVZWMzZHSjFTYW9IbXkzWmJVTUIyMFR4aERQUHFZaEZYSUNVajh1ZUZNZEdMaWlZOVVqWTZXSVhkNmFCNDh2d2dtdFBodmxTUGdyMV9ydGZwaWh6NWdtOWI1ODF1WlB2MnRIVkpiQlJuQ0N1UUNn?oc=5",
-    "date": "28 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Wall Street recule, les restrictions sur les puces chinoises pèsent sur la tech",
-    "resume": "Le secteur des puces électroniques a souffert à Wall Street suite à des restrictions chinoises, pesant sur l'ensemble de la tech.",
-    "source": "BENIN WEB TV",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM2RqX282elRUVDVNM3loMGs1Wnd1M2E5OWJnOVdGTWFlcFF4cmpWeEhpYU5yWHBlZ2NGNFprQmlkWFBJSnEzbl9lREZuRzhZbDdjbGdEM0VTNkhvaW5CdWk5a0xsN1hLZHd3Y1VtekJpck5sVV8yOTNySkc4X1NIUTZ3UkxPQkJsd0lOT0tfYkJlRTlIQ2VpYUlqeS1VSVZqQW1WbA?oc=5",
-    "date": "28 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "7e séance de hausse pour le CAC 40 : le journal de la bourse du lundi 28 décembre 2026",
-    "resume": "Le CAC 40 a enregistré sa septième séance consécutive de hausse, affichant une bonne dynamique avant la fin de l'année.",
-    "source": "MoneyVox",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQakZiNjI4VEJjTDJOTHRTUzREaWM3RTl3NkpfWXFGclI1cDdyVFBQN2dyRFZnckFsYS1mVFJscWhFTGxHSUM1VElQbUt6ekxRY2R5RWRoMXFYRWR3NTlXQ3hhZF9ZS05oM3JXYk1sMWVDWlRscEVuRFJKOVJnTTRRR0RRU2RQZ2c1NlZCQ1I1U0d2VVF5N0tiWVFldlVoUGMzSWhEeng3OEJQbGFtWXlMOGRtU0lLLXdFek8xTHo1WlNsUGVoS3MyZjhDc3MwZw?oc=5",
-    "date": "28 déc.",
+    "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQY1ZGdldhQUVkRGdoWTZVUjFyS3loMW5HbjA2aWdNY3pVOTRXS0RkcUJST2tnYVVqUXQzXzJNaXY4S3I5RGdRSTg1Y0VKT0dkaHFJNFdsSVphd3FNQWtLUWRabTdYaEE4Q2FGTmlsT3dJYkd2Rkw3VTladEs0a0JNWmdOOHo1REFocGVkSV9XclQ3VEc5bVpWLUwxZ2Frc0EtenVYdEZGTzRRemtxOG0zT1BJNGh2enE2WFR6amJUaTYwRU1NS3VwN2VkQkRaTU95dGY0aGs4VWN6eXpuOGJhWGI0R3k2REtJSmQ3N1V3ckxzTkMxMktIVGMwZ3YyaVpCX1BhaXVOT1JLLV83amNlTWtlbjlGYnN5TzFDREhvTFk0QmxyUXZkenJhZw?oc=5",
+    "date": "29 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "Les investisseurs examinent le compte rendu de la Fed avant la clôture de l'année sur les marchés américains",
-    "resume": "Les marchés américains attendent la publication du compte rendu de la Réserve fédérale pour affiner leurs prévisions sur les taux.",
-    "source": "IDNFinancials",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMDg5aEQzQkJJTDRmTWU1eVozN0Vud1ZuWmhueExDUzhCb2tNV3ZoNDNuT1ozT2VxellnVVhOWl9MY1VwQ1M0SUpDTnl0aUNDU3I1SzlPdHI4dE9Ydm8zMHc0bG9XejRERjlfMm1EeGtsTTQ2UGVrVFhiejMxUG52ZTcweTQyMFVhWGhGMDV6SksyX3BmTG1qZDl5YzNVMUZNQUFpT19zSHpZM1F4ZFFGTGVVOERmYmthSFhsa1RmNFVDUk42ZEpTUlhVTDFXdnY5eFdVb1U4QkxQUDVGM0Zkel9FakVObklQVE9hUmFoOG9hNHNSbWZhbUpvbVNuQTNW?oc=5",
+    "titre": "Fed : avant les minutes, une hausse de taux en janvier jugée à 85 %",
+    "resume": "Avant la publication des minutes de la Fed, les investisseurs anticipent à 85 % une nouvelle hausse des taux directeurs en janvier.",
+    "source": "XTB.com",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd2tvQ3ZRZGNWcVNvODVmbWpVMkRIUXQxWW5OUl9YZUhJSl94ZmhuZlZrVXVQMUZMZTFfQlFLT29CUEZqWU53OGNfVjUxeUdqYkNTMWpmN0dNcF9fa2xNb19RTXpOdG1FSkdySzJ1UUt3M0hMUk1YRE9sMjNZM25nckVuUWo0dEk?oc=5",
     "date": "29 déc.",
     "impact": "flat"
    },
    {
-    "titre": "L’or progresse malgré les risques géopolitiques, mais les paris sur la Fed limitent les gains",
-    "resume": "Le cours de l'or progresse, soutenu par son statut de valeur refuge face aux risques géopolitiques, malgré la pression des taux américains.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/commodities-news/lor-progresse-malgre-les-risques-geopolitiques-mais-les-paris-sur-la-fed-limitent-les-gains-3746964",
+    "titre": "Action AMD à 484 $ : Un rallye tardif des puces efface une baisse de 3 %",
+    "resume": "L'action AMD a effacé une baisse initiale pour clôturer en forte hausse, portée par un rebond tardif du secteur des semi-conducteurs.",
+    "source": "FinanceFeeds",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYzAzYV85M3VPYkJSTDVwSVJpMFJWUUx2dUxTQXRHakJNblhrUzQtM1BlMU9HNDJyejlBQ0EyYk03VFh2ZTZMZTZpeHZSd2JSMVNUM3JQcUVwa05TbElEVGd2VzVNZGQ4MWR3Mm1ZVnc5NFNXWFF5YU5n?oc=5",
     "date": "29 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "Le PDG de CrowdStrike George Kurtz cède 5,2 M$ d’actions",
-    "resume": "Le PDG de CrowdStrike a vendu pour 5,2 millions de dollars d'actions de son entreprise.",
+    "titre": "Les rendements obligataires en zone euro progressent vers des sommets d’un mois",
+    "resume": "Les rendements des obligations en zone euro grimpent et atteignent des niveaux inégalés depuis un mois.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-crowdstrike-george-kurtz-cede-52-m-dactions-93CH-3746956",
+    "url": "https://fr.investing.com/news/forex-news/les-rendements-obligataires-en-zone-euro-progressent-vers-des-sommets-dun-mois-3747077",
+    "date": "29 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Le prix de l'or repasse la barre des 3 600 dollars US l'once après le recul du dollar américain",
+    "resume": "Le cours de l'or dépasse de nouveau les 3 600 dollars l'once, profitant de l'affaiblissement du dollar américain.",
+    "source": "IDNFinancials",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUjc4OWtmbkdpX2lCXzh5TDFxT0JNeERjUVhmSHBzWGlDSE1LWnV6eXpSR1Y2OHhTZTdaT1RhZDY1TnZWUXhldlB0eGR4NWtNY1VybVA5NUpmTWRsbUZRSlo1TnJLVTBxd2h2SDU3azluY1JGckFESEhWeHRxRThXMV9MTFFCS0dNVVJ5MkhqOVdwSngtbjFNSWZfM2tVek1DcVBmQUx2QVdZRk1XTngwWmcxNTJ2Zm15ME1aVUE4SEdJNktVNFRwbkhPWVNubGtCTEJyZTlvN0ZFS1BiTzFHMw?oc=5",
+    "date": "29 déc.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "L’action Nvidia à l’épreuve du jour de l’An après la décision de Trump sur la Chine",
+    "resume": "Le titre Nvidia est sous surveillance alors que de nouvelles décisions politiques américaines concernant la Chine pourraient impacter le secteur.",
+    "source": "Invezz",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMGRwRHR3bGN1UzV3clV3S2I0a3A3amZIdVdaMkJCakN1ejlKQ050V0VySUlGNjJrYzRsVGdEUTRjWmlBTllVM29JZXNwcmNseDd5a1lwYmZXd1hjZ25YdnItVGxPb25JUnJLaWhtYktCNVZKU0ZqNzN3UlhHcTFfa0lzU0xRTG1uQmNZUXQ2YnVCT0xvLTNQa0JldjUtVnpPNFMyZHBER0F0YnEtX0FsemJwRzE3d2h4SjVjd2NzWjlFMVk?oc=5",
     "date": "29 déc.",
     "impact": "flat"
    }
@@ -256,116 +256,116 @@
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "Singapour inculpe Megaspeed pour contrebande présumée de puces Nvidia",
-    "resume": "Singapour inculpe une société pour contrebande présumée de puces Nvidia.",
+    "titre": "Les actions Barratt s’envolent après la prise de participation de Michael Burry",
+    "resume": "L'action du constructeur Barratt grimpe suite à l'entrée de l'investisseur Michael Burry au capital.",
     "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/stock-market-news/singapour-inculpe-megaspeed-pour-contrebande-presumee-de-puces-nvidia-3746971",
+    "url": "https://fr.investing.com/news/stock-market-news/les-actions-barratt-senvolent-apres-la-prise-de-participation-de-michael-burry-3747067",
     "date": "29 déc.",
-    "pourquoi": "Cela souligne les tensions sur la chaîne d'approvisionnement des semi-conducteurs et les risques réglementaires pour les acteurs du secteur de l'IA.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Thales : la menace quantique ouvre un nouveau marché de plusieurs milliards",
-    "resume": "Thales estime que la menace quantique crée un nouveau marché de plusieurs milliards.",
-    "source": "Le Revenu",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVU9GNTdSVE55NTl6RUpmdUpydHUtNC1SaFZ6S1FlYkdHVnhBTjRJc1RPSUZhQjhUUTNFTkxnZmFXc1N2Tlhld0xMRlBCdWp6eWl0WWVlMlJoR0d4dnphdjZ1emZhYllhZTdydmtLaWRNYTFFZ0RSUERGcW9CN0RzWmxZbms4dThkNFZXbHhSaXhHS2Iya2RuR1VvU0h5VkxkZURmQm9oZzRaQW15a1hjRDRqMlZ1UUh1WUFiUGVKSVhzUkJSM000MERUaUg?oc=5",
-    "date": "28 déc.",
-    "pourquoi": "Cette perspective pourrait dynamiser le secteur de la cybersécurité et de la défense à long terme.",
+    "pourquoi": "Cela signale un intérêt d'un investisseur influent pour le secteur immobilier britannique, à surveiller pour d'éventuels mouvements similaires.",
     "impact": "hausse"
    },
    {
-    "titre": "Le titre de Trump Media & Technology Group atteint un plus bas sur 52 semaines à 0,95 $",
-    "resume": "L'action Trump Media & Technology Group a atteint un nouveau plus bas historique à 0,95 $.",
-    "source": "Investing.com FR",
-    "url": "https://fr.investing.com/news/company-news/le-titre-de-trump-media--technology-group-atteint-un-plus-bas-sur-52-semaines-a-095--93CH-3746776",
-    "date": "28 déc.",
-    "pourquoi": "Ce signal montre une défiance persistante des investisseurs envers ce titre spécifique.",
+    "titre": "Trois hausses de la BCE font monter les prêts immobiliers en Europe, surtout dans les pays baltes",
+    "resume": "Les hausses de taux de la BCE renchérissent le coût des prêts immobiliers en Europe, particulièrement dans les pays baltes.",
+    "source": "Euronews.com",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbVBaQ3MxZnlvMTZKSGtUSDhfTGRFVHc2R21ValRMLXlWVmhHbThwUTB2cGtkbFRFeC1tT1ZKN25iU1ZCdFByUmNqRmxuSGR6czRsSWJVZGdDcVEzLVVpWDBDMXpqeVpPcUVtQkFsbnR3RXgwSnA5RWp0UDdTM2tDS0QzelNiME5uZ0FpNEpTWDM1UHJoSFVxMmRxaHlsVVpmRUJHbnBzWTgzNTN6dERtQzA0RXBld0Y5alVtV2VPaFFkQQ?oc=5",
+    "date": "29 déc.",
+    "pourquoi": "Cette donnée macroéconomique impacte directement le secteur bancaire et la demande immobilière européenne.",
     "impact": "baisse"
+   },
+   {
+    "titre": "Le titre d’Amper bondit après deux contrats Navantia remportés par Elinsa",
+    "resume": "Le titre Amper bondit après que sa filiale Elinsa a remporté deux contrats auprès de Navantia.",
+    "source": "Investing.com FR",
+    "url": "https://fr.investing.com/news/stock-market-news/le-titre-damper-bondit-apres-deux-contrats-navantia-remportes-par-elinsa-93CH-3747069",
+    "date": "29 déc.",
+    "pourquoi": "Une petite capitalisation progresse grâce à des succès commerciaux spécifiques, illustrant le dynamisme du secteur industriel espagnol.",
+    "impact": "hausse"
    }
   ]
  },
  "immo": {
-  "updatedAt": "2026-12-29T02:35:09+00:00",
-  "resume": "Le taux d'usure pour les crédits immobiliers de 20 ans et plus grimpe à 5,53 %, offrant une opportunité de déblocage pour certains dossiers. Parallèlement, le marché français connaît une baisse des prix sans précédent depuis 2008, sans toutefois relancer le volume des ventes. La vigilance est de mise suite à une cyberattaque confirmée sur Magnolia.fr, compromettant des données d'assurance de prêts.",
+  "updatedAt": "2026-12-29T14:55:23+00:00",
+  "resume": "En France, le marché immobilier en 2026 se clôture avec des acheteurs obtenant en moyenne 4,6 % de rabais sur les prix affichés. Le taux d'endettement maximal pour un crédit restera fixé à 35 % en 2027, tandis que 300 000 logements devraient sortir du statut de passoire thermique au 1er janvier grâce à un nouveau calcul du DPE. Par ailleurs, une proposition politique vise à supprimer les droits de mutation, communément appelés frais de notaire.",
   "chiffres": [],
   "items": [
    {
-    "titre": "Crédit immobilier : Le taux d’usure grimpe à 5,53 % sur 20 ans et plus, certains dossiers pourraient se débloquer",
-    "resume": "Le taux d'usure pour les prêts de longue durée augmente à 5,53 %, ce qui pourrait permettre l'acceptation de dossiers de financement précédemment bloqués.",
-    "source": "MySweetImmo",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVlp3Uko2M0plaXlVcGFrcHdGczczQWY4ZFl2dm1sQmlHNk03MGFRZVhzaWRwYVZKaFEzSVRLb1ZmcXNwb1BZZ3VRNzJJZ2pDNkNfWU1OTDJaX09nbEk0NkhGZFdsTG8zSnRJWDlGaHpMUGlINmZrSmZPTHd2QTQyYl8tLTlzSWtO?oc=5",
-    "date": "28 déc.",
+    "titre": "Crédit immobilier : le taux d’endettement maximal de 35 % maintenu en 2027",
+    "resume": "Le Haut Conseil de stabilité financière a décidé de maintenir le taux d'endettement maximal à 35 % pour l'octroi de crédits immobiliers en 2027.",
+    "source": "Le Revenu",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVzBNRkxQczkzOG04SzZNTV9ma0Nxem1EendfWkN2UjFLVWh6d1hnZXhkY0xKTHRYblI5ampNenZ3bDdDVUhsczdjWHZDSmZHVEFyQXBZMmEwc1I1VDZxSkN2ZVo1UTFYdFhyTUhVd3pxZ1hSc0hKTk9DNGxNQXBWUjZtSU1tdjBuS3dZYlhKUVhLZVluNGtIdmZQTk9zcy1FaXU4dy1hOV83OUFLWE1YVGFHbVFnLTJZM1A5VFpIaHh4SThhLVNaaXdpYU82bzA?oc=5",
+    "date": "29 déc.",
+    "impact": "flat"
+   },
+   {
+    "titre": "Immobilier : fin 2026, les acheteurs obtiennent en moyenne 4,6 % de rabais sur le prix affiché",
+    "resume": "À la fin de l'année 2026, les négociations permettent aux acquéreurs de réduire le prix de vente affiché de 4,6 % en moyenne.",
+    "source": "JeChange",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWnJKMjdoSWJwNEhyb3JhYXlCamJuYTFLN2o3c1FnREVyVUVJcHcycm9MOEw1d3J5YUEtY1I4Q3RtYXlwR2dtdmxDalFsZC1uZ0NVZ2N5NWMzY3Y4U0N1V3hTZUROLVRubjJKT1VvUTVoTU9sOWhtaGRZYTJXYVpmQno5azdoc2trTE5GSjhGYUVrR3J5V3J4d0JjVm5LMlExVG41WmdmQlU4MzFqSklVRll3ek1kSEY5LVZ6N1BlWHE?oc=5",
+    "date": "29 déc.",
+    "impact": "baisse"
+   },
+   {
+    "titre": "Près d'un tiers des logements aura un DPE C: au 1er janvier, 300.000 logements sortiront du statut de passoire thermique en raison d'un changement du mode de calcul",
+    "resume": "Un changement dans le mode de calcul du Diagnostic de Performance Énergétique (DPE) au 1er janvier va permettre à 300 000 logements de ne plus être considérés comme des passoires thermiques.",
+    "source": "BFM",
+    "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQeGEyOFNuVXQxNTVfaXNabTRvNlR4TDBROFlIMlZtY1NWMnZLQUVWc21RMkdSM3RyUTNhbW1VS0JQWWhic1otWHJiTXpaanMyUVc3OTEtX093Z1FOVGRNVUh3MWkwR191ZTgwSFdzNjVBLWtOUzRaSGtQVHlqMU5DWjZXRWZPWktsOHVkd2hvd0w4X0l6Q2NSRDRScTFLNjQ4Q2V3d3NLMHlwbHJ6Z2ZGNnJtbi1BNGUwMzhDNkhYY3BPTGpmc21iUlJ6SVBwQTRyTm41bERiZjE5Z1lWdHU1ZE1nV1lfTk5janIwWUxFeDNKMzVpQjNCbnFSSDZzdXl5OEltODlyNEdVaUFDUUxxeE9SWTRhMGxhcE1MeVMxQWVKUXdPVms0MWkxWmRSS0VkaDVvbEhSZFFaSHczZThFTWJjT1A1TnFXMmc0NG0zR0FLQnllcGc?oc=5",
+    "date": "29 déc.",
     "impact": "hausse"
    },
    {
-    "titre": "Immobilier : une baisse des prix sans précédent depuis 2008, pourquoi les ventes ne repartent-elles pas en France ?",
-    "resume": "La France enregistre une baisse historique des prix immobiliers, similaire à celle de 2008, mais les transactions peinent à redémarrer.",
-    "source": "Econostrum.info",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vdWtjTENZN3RlOTcwVGxJSlFJUFY5Zm9nR0oxV3BqWVU1TmNHNWJPa3BlQndJaElFM1V0WXlxdnFxVUhIRmdxNmhyRnhMUXFHbmd1ZkttdU9NNS1uTEJHLU95MlBaeF92eEpsV2ItSUxsakhaNm5yX0ln?oc=5",
-    "date": "28 déc.",
-    "impact": "baisse"
+    "titre": "Frais de notaire : David Lisnard veut «supprimer les droits de mutation», ce qu'il promet aussi aux propriétaires",
+    "resume": "David Lisnard, président de l'Association des maires de France, propose la suppression des droits de mutation pour alléger les frais d'acquisition.",
+    "source": "Capital.fr",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMklMZGE1Qm1Rb3V6SFpsT21ubDh0UUNMbWhJZGpTZllnRzdKS09OMU9pUFJsWXFZV0x4cmJ0b1Bxb2RpLU5qd3pITV9jXzUxR0JWc0g1ZTVBekpJOTRHb0pxbzFRZlhtaGF6NURFWW9qUWRXSjJ3dHBkZnBUcXVKRUFfQTVEWmJjN1p2UGZKZ3dZNHdtWWpVakgwSWR2b3h4NTh4SDZrUGJlZzJOX0IzVERJblM2SmNkakpjS3hDUklDX2VHeWdWRjhnMXJITmw1N1JRMERtZkZiM1N4VnNLa256bVY?oc=5",
+    "date": "29 déc.",
+    "impact": "hausse"
    },
    {
-    "titre": "Magnolia.fr confirme une cyberattaque : des dossiers d’assurance de prêts immobiliers compromis",
-    "resume": "Le courtier Magnolia.fr a subi une cyberattaque, exposant des informations sensibles liées aux dossiers d'assurance emprunteur.",
-    "source": "Cyberattaque.org",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLUJGMWRfM3FGbDZmYzQyN0ZBbHJnX2h1R29fZDNid1N3eGh5ZS01VjJvUnh6OWNlS05yd0FlaGJBR1BURmpqeWtBNWRhYWNqdHdEMXJ2Ry02TF9tazVtclZHMHpoc3BhV2tkVkZDVzUzc3gteWdsVVBKUUlIZVF5dGkyQUF5SlpDd05WY2hQeG1zcmViVGlUWDRoUDFzMmpnMnRQalhYT2J0c2xXRll2WUZZbTdUX2V1amhVOVBqYw?oc=5",
-    "date": "28 déc.",
+    "titre": "Immobilier à Grenoble : Les plafonds de loyers changent au 1er janvier",
+    "resume": "À Grenoble, de nouveaux plafonds de loyers entreront en vigueur à partir du 1er janvier, encadrant davantage le marché locatif.",
+    "source": "MySweetImmo",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKSUM2TGxMbG5JUjVyUm9WODlqelpGaExwYXBuenZSVXpFYncyT09UU3ZfU2pZak9pVFFublNpOHljRXM4WWtWblM1VWY1TkU0SDFIejBBbDVsdG40Zk9GeGdGUkdOcW02WllsUzBERmVNUENVbV91Z1hTZ0s?oc=5",
+    "date": "29 déc.",
     "impact": "flat"
    },
    {
-    "titre": "Logements vacants : la surtaxe entre en vigueur au 1er janvier",
-    "resume": "À Paris, une surtaxe sur les logements vacants entrera en vigueur au 1er janvier, augmentant la pression fiscale sur ces biens.",
-    "source": "Ville de Paris",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMGJ4dktIdHNOWmc2d2R6SXFoa1ZEX3FxUW9SQVdZMDRJZWpRLUVQX25QMFQ3MGJtMkRsTEZocXprN2N4a3lqa2M5eGNwODZsYWE1S2hPcmhVTkMtdUxpSzduM2U1NURfNmpCRXc5aXYzT2NaUlZ1X056dkFfWHRNY21PV0pQVFJYbVZTNEJ0bUdoZnB2Wk1sRW5ZR0VDR0pwWkE0bEwzRHVBMFJaNDJNTUZBOVZlU0VuV1dfWVk2TUFOV0tLQlJr?oc=5",
-    "date": "28 déc.",
+    "titre": "Achat immobilier : Emménager avant d’obtenir son crédit et acheter à un prix fixé d’avance",
+    "resume": "Le leasing immobilier est présenté comme une solution pour emménager avant l'obtention d'un crédit, bien que cette option représente un coût supplémentaire.",
+    "source": "MySweetImmo",
+    "url": "https://www.mysweetimmo.com/2026/12/29/leasing-immobilier-prix-achat-fixe-credit-lifento-hestia/",
+    "date": "29 déc.",
     "impact": "flat"
-   },
-   {
-    "titre": "DPE 2027 : 300 000 logements électriques pourraient sortir des",
-    "resume": "Les nouvelles normes DPE prévues pour 2027 pourraient exclure du marché locatif environ 300 000 logements chauffés à l'électricité.",
-    "source": "Dosya Haber",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa19VZ3hNdDQ2Mi1tQThydVFuYmtnMXluWmo4blVLNWZmQ3lwQm9rdzR1eHZrM0xWdElzWXNKUlNqVFNjdzlETnlvdFhNTjJhR0lvc3dkRi1OSjM1ZUx1SDU1XzZNaHBZekpXbGpvNG4wNkVOY0hWaEZPTnBlVXNSbVpLWlY4b2pYXzdDaGJtV1p2eVFtT05CU2VOajdzR0Q3U19fZUd3?oc=5",
-    "date": "28 déc.",
-    "impact": "baisse"
-   },
-   {
-    "titre": "Prix immobilier 2027 : les prévisions de baisse",
-    "resume": "Les prévisions pour l'année 2027 anticipent une poursuite de la baisse des prix sur le marché immobilier.",
-    "source": "EduBourse",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sMU1CbVpzZVduZHpsX0VnRmxJYTFhbXZvZFNVVGVncEtKbS1ZWWtpWVE3V21qRDRLVUs1RXJ5ZWJKMlJtaFR6bnhUbVRsYWluOEdOUjU1aWtsTnlYNmo1QVlVc2o?oc=5",
-    "date": "28 déc.",
-    "impact": "baisse"
    }
   ],
   "par": "ia",
   "modele": "gemini-3.1-flash-live-preview",
   "niche": [
    {
-    "titre": "\"J'aimerais profiter de mon argent\" : ces retraités vendent une partie de leur maison sans la quitter",
-    "resume": "Des retraités optent pour la vente d'une partie de leur propriété tout en continuant d'y résider.",
-    "source": "TF1 Info",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUDV3X1NKYVRhWkNDMDM2WFpyZm8xNUkxNTR3TS1oUG9WRnMwenA2ZFJhVGtHVmV2YlhTd0piaFpXc2VxQzBoUmNwYzRhMW1kUkZ0OFJGamh0NXRaQl9ESC1icmNrWUVFemFSMkRWcnNQZlR1eUZIUDdvWUNDcEZ0MlhtT0lKRDJnbTVKRkloMnc2Vm11YUl3R0oxamlFekVrZ2F0YmpqV2tVbXBfazZUeURYY1ZVU1FqOXhEamVBQmFPVkdKTndHcnF5YlZEQmw4Vmt0X0NTcjg1b3R5ZmROUklpRkRQYTU3YkE?oc=5",
-    "date": "28 déc.",
-    "pourquoi": "Cela signale le développement de solutions de monétisation du patrimoine pour les seniors, comme le viager ou la nue-propriété, à surveiller pour des acquisitions ciblées.",
-    "impact": "flat"
-   },
-   {
-    "titre": "Cadastre piraté, vos données de propriétaire volées : empêcher un escroc de vendre votre bien ou faire annuler la vente",
-    "resume": "Des données cadastrales ont été piratées, créant un risque d'usurpation d'identité pour la vente frauduleuse de biens.",
-    "source": "Reda KOHEN",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQenh6N2RBZ3ZiWG1RMmRYaEd1OW9NUkF5Ml9pQVlhUl9na29pYkpyN3FCY19rM2lPOTNsUmRWT2M3ajk4eHpxaTNKNXluM2xESDdscFRHbm4tbVQxTDJQX0QyRE1CSjdzZmRmazlwWjVWeE5wUG1Gd3FoYTZZaWJaLWxvS3J0elUwcS1NZnBzNnhSMmtTLTloWHZGTnZRUXl0T1NKNEZGSTk3SHlkemlsUW5BSEx2NHVsaGFUNmhn?oc=5",
+    "titre": "Immobilier à Lodève : 10,4 % de rendement brut, mais combien reste-t-il après charges et travaux ? - www.actual-immo.fr",
+    "resume": "Un rendement brut de 10,4 % est annoncé pour un investissement à Lodève.",
+    "source": "www.actual-immo.fr",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yc0d6NXhLcUxmRXNzYzRJblRfTXZVUjJrUHBsWVpBX1ZWLXpCUU9BSHBZUW9MMkdQTllPUWxpWXRTY29VTFdkaTlLZkpmX1dHdzdJdmJYZW4?oc=5",
     "date": "29 déc.",
-    "pourquoi": "Pour l'investisseur, cela souligne l'importance de sécuriser ses titres de propriété et de surveiller les tentatives de fraude.",
-    "impact": "flat"
+    "pourquoi": "Cela signale des opportunités de rendement élevé dans des villes secondaires, mais nécessite de bien vérifier les charges et travaux réels pour calculer le rendement net.",
+    "impact": "hausse"
    },
    {
-    "titre": "Immobilier : l’IA retouche 5,87 % des annonces sans mention claire",
-    "resume": "L'intelligence artificielle modifie près de 6 % des annonces immobilières sans que cela soit explicitement mentionné.",
-    "source": "Dosya Haber",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX1JXemNndEN0S3dQdWJlOXZ6S0x1WnN1X2xCR3ozOFllS3lDR0V1ZHliU1pYc1UwQjRaZmVtT3NzRUUxRE9aN2g2R1Z1MlVxWlhWZ21IYlZxbFI4dkphUjFJWFAwMVRvR1NIbTdQemVFWWQ5OVBHOVhNNWNPR1c3ekI1QmpPZ1JEQnFBQ1hQVW5NYkd0eTh1TldfSHRjVmVZM29YeUZVdTI?oc=5",
-    "date": "28 déc.",
-    "pourquoi": "Il faut redoubler de vigilance lors de l'analyse visuelle des biens en ligne, car les photos peuvent ne pas refléter la réalité.",
+    "titre": "Prix immobiliers : comment la carte scolaire influence la valeur des logements ?",
+    "resume": "La carte scolaire continue d'avoir une influence significative sur la valeur des logements.",
+    "source": "Journal de l'Agence",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkdWV0VmcDlqS2MwQXk3ek0xTEdMTlpZOXJKYnVRWmhBMVVHdEVLNVphMXZSMzU1ZmltQ252dzdXVFZFOFVuZnhNUjdsb3BaLVhhd2lkWTItbmVBV2tGZVo3MGIzNlZ6SVp4bmpWajIzRkdEcUNRbUNHVFNSRk1UcG5ZY1dfZVAwM21waUM3aGtYbjNXRl92V1FsV1p2MHpoeHlVekkydkg1dWsyUGNXdzRoRVFvaDhr?oc=5",
+    "date": "29 déc.",
+    "pourquoi": "Pour un investisseur, la proximité d'écoles réputées reste un facteur clé de valorisation patrimoniale et de demande locative.",
+    "impact": "hausse"
+   },
+   {
+    "titre": "Maison vendue trop bas après une mauvaise estimation immobilière : obtenir une indemnité de l’agence ou du notaire",
+    "resume": "Un vendeur a obtenu une indemnité suite à une mauvaise estimation de son bien par une agence ou un notaire.",
+    "source": "Reda KOHEN",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSS1ITDAxUmQ4NENkc0xOMG0zOW9faFhycUVyVFVBbS1sd3RhUmthMEJiMkN6blFEU0pXdjJsZmxTT1k3ZkUtWXFfenNFLUY5X3pFYk51STh3VkYtTHFQU3BxRF9lWVJHdENjejNnOEhYSXdzR0JFMGJ4czBURVNZTFo4RnJtMHh2eTMtSGZMR1NHMDh0Y2xJWk5oOFNRcnZVYVFsWDZORU52b1lxTzJsN2QzZzZRdF9RWjFuWkZoYVc?oc=5",
+    "date": "29 déc.",
+    "pourquoi": "Cela souligne la responsabilité professionnelle des experts de l'immobilier et peut sécuriser les vendeurs contre des sous-évaluations.",
     "impact": "flat"
    }
   ]
